@@ -1,0 +1,79 @@
+name: Step 02 regression and live checks
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths: ['step-02-two-benchmark-records/**', '.github/workflows/ambient-recovery.yml']
+  workflow_dispatch:
+  push:
+    branches: [recovery/step-02, main]
+    paths: ['step-02-two-benchmark-records/**', '.github/workflows/ambient-recovery.yml']
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    defaults:
+      run:
+        working-directory: step-02-two-benchmark-records
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --no-audit --no-fund
+      - run: npm ci --prefix sources --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run regression
+      - run: npm run build
+      - run: git diff --exit-code -- benchmarks/README.md benchmarks/scorecard.md
+      - uses: actions/upload-artifact@v4
+        with:
+          name: benchmark-evidence
+          path: step-02-two-benchmark-records/benchmarks/
+  public-boundaries:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions: {}
+    steps:
+      - name: Verify hosted authentication and debug boundaries without secrets
+        shell: bash
+        run: |
+          set -eu
+          check() {
+            code=$(curl -sS --max-time 15 -X "$1" -o /dev/null -w '%{http_code}' "$2")
+            echo "$1 $2 returned $code (expected $3)"
+            test "$code" = "$3"
+          }
+          check POST https://ambient-step-02-worker.aiagentixz.workers.dev/ask 401
+          check GET https://ambient-step-02-worker.aiagentixz.workers.dev/source 401
+          check GET https://ambient-step-02-worker.aiagentixz.workers.dev/ledger 404
+          check POST https://ambient-step-02-sources.aiagentixz.workers.dev/mcp 401
+  live:
+    needs: [regression, public-boundaries]
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/recovery/step-02' || github.ref == 'refs/heads/main') && vars.STEP02_LIVE == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    environment: step-02-live
+    defaults:
+      run:
+        working-directory: step-02-two-benchmark-records
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Check existing deployment
+        run: npm run test:live
+        env:
+          WORKER_URL: https://ambient-step-02-worker.aiagentixz.workers.dev
+          SUNRISE_KEY: ${{ secrets.SUNRISE_KEY }}
+          CRESCENT_KEY: ${{ secrets.CRESCENT_KEY }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}

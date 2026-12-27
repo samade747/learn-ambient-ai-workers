@@ -1,0 +1,34 @@
+{
+  "scenario": "reference-day@v1",
+  "key": "reference-day@v1",
+  "inputs": "Sunrise Bakery synthetic exports v1 plus level0.json at the ten specified times",
+  "permissions": "Read only Sunrise business mail, calendar, documents and bank rows available at question time. No private events, writes, sends or notifications.",
+  "instruction": "Answer each direct question using only arrived evidence. Cite the sources. Preserve payroll and the approved payment run.",
+  "deadline_ms": 10000,
+  "date": "2026-12-23",
+  "access": "Public synthetic trace",
+  "notes": "Local scripted route. Inference cost only. Human minutes and hosting unmeasured.",
+  "label": "measured",
+  "version": "recorded-plan-v1",
+  "raw": "raw/2026-12-23.json",
+  "duty": "answer-questions",
+  "provider": "local-replay",
+  "model_id": "recorded-plan-v1",
+  "route": "scripted",
+  "runs": 1,
+  "tokens": {
+    "input": 0,
+    "output": 0,
+    "cached_input": 0
+  },
+  "retries": 0,
+  "latency_ms": {
+    "median": 7.0,
+    "p95": 29
+  },
+  "reviewer_minutes": null,
+  "accepted": 10,
+  "critical_defects": 0,
+  "variable_cost_usd": 0,
+  "cost_per_accepted_task_usd": 0
+}
