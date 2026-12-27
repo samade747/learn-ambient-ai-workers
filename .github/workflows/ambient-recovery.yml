@@ -1,5 +1,6 @@
 name: Step 02 recovery
 on:
+  workflow_dispatch:
   push:
     branches: [recovery/step-02, main]
     paths: ['step-02-two-benchmark-records/**', '.github/workflows/ambient-recovery.yml']
@@ -25,3 +26,26 @@ jobs:
         with:
           name: benchmark-evidence
           path: step-02-two-benchmark-records/benchmarks/
+  live:
+    needs: regression
+    if: github.ref == 'refs/heads/recovery/step-02' && vars.STEP02_LIVE == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    environment: step-02-live
+    defaults:
+      run:
+        working-directory: step-02-two-benchmark-records
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - name: Check existing deployment
+        run: npm run test:live
+        env:
+          SUNRISE_KEY: ${{ secrets.SUNRISE_KEY }}
+          CRESCENT_KEY: ${{ secrets.CRESCENT_KEY }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
