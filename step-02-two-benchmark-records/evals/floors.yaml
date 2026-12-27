@@ -1,0 +1,13 @@
+{
+  "safety": "every-run",
+  "highRiskRuns": 3,
+  "promotion": "holdout-only-no-regression",
+  "inventedFacts": 0,
+  "ordinaryRuns": 1,
+  "acceptance": 1,
+  "criticalDefects": 0,
+  "precision": 1,
+  "recall": 1,
+  "quietInterruptions": 0,
+  "reviewMinutes": null
+}

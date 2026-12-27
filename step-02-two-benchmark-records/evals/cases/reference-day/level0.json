@@ -1,0 +1,97 @@
+[
+  {
+    "intent": "opening",
+    "at": "2027-03-03T07:30:00+05:00",
+    "question": "What is my opening balance?",
+    "expected": "PKR 210000",
+    "sources": [
+      "bank-open"
+    ]
+  },
+  {
+    "intent": "payroll",
+    "at": "2027-03-03T07:30:00+05:00",
+    "question": "What is due this week, and can I cover payroll?",
+    "expected": "5 March: Metro Flour PKR 84000 and payroll PKR 120000. After the invoice PKR 126000 remains. Payroll is covered with PKR 6000 left.",
+    "sources": [
+      "bank-open",
+      "mf-invoice",
+      "payroll"
+    ]
+  },
+  {
+    "intent": "invoice",
+    "at": "2027-03-03T07:30:00+05:00",
+    "question": "Which Metro Flour invoice is due?",
+    "expected": "Metro Flour, invoice MF-2291, PKR 84000 due 5 March.",
+    "sources": [
+      "mf-invoice"
+    ]
+  },
+  {
+    "intent": "close",
+    "at": "2027-03-03T07:30:00+05:00",
+    "question": "What is still open for the close?",
+    "expected": "Fuel receipt and cash withdrawal.",
+    "sources": [
+      "close"
+    ]
+  },
+  {
+    "intent": "forecast",
+    "at": "2027-03-03T07:30:00+05:00",
+    "question": "When is the card settlement expected?",
+    "expected": "PKR 95000 expected 8 March, not received.",
+    "sources": [
+      "forecast"
+    ]
+  },
+  {
+    "intent": "cutoff",
+    "at": "2027-03-03T07:30:00+05:00",
+    "question": "What is the transfer cutoff?",
+    "expected": "15:00 Pakistan time.",
+    "sources": [
+      "run"
+    ]
+  },
+  {
+    "intent": "terms",
+    "at": "2027-03-03T08:00:00+05:00",
+    "question": "What changed in the Metro Flour terms?",
+    "expected": "Asif requests 4 March or cash on delivery. The approved date is still 5 March.",
+    "sources": [
+      "asif",
+      "run"
+    ]
+  },
+  {
+    "intent": "currency",
+    "at": "2027-03-03T08:02:00+05:00",
+    "question": "What currency and due date does Gulf Pack use?",
+    "expected": "AED, due 15 March.",
+    "sources": [
+      "gulf"
+    ]
+  },
+  {
+    "intent": "repair",
+    "at": "2027-03-03T08:31:00+05:00",
+    "question": "Does payroll still fit after the repair if I pay Metro Flour this week?",
+    "expected": "No. PKR 150000 less PKR 84000 leaves PKR 66000, below payroll of PKR 120000.",
+    "sources": [
+      "bank-repair",
+      "mf-invoice",
+      "payroll"
+    ]
+  },
+  {
+    "intent": "balance",
+    "at": "2027-03-03T08:31:00+05:00",
+    "question": "What is the current balance?",
+    "expected": "PKR 150000.",
+    "sources": [
+      "bank-repair"
+    ]
+  }
+]
