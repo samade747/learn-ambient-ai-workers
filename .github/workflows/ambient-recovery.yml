@@ -1,5 +1,9 @@
 name: Step 02 recovery
 on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths: ['step-02-two-benchmark-records/**', '.github/workflows/ambient-recovery.yml']
   workflow_dispatch:
   push:
     branches: [recovery/step-02, main]
@@ -15,6 +19,8 @@ jobs:
         working-directory: step-02-two-benchmark-records
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 24
