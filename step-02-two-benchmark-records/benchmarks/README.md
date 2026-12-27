@@ -1,13 +1,13 @@
-# Recovery benchmark · 2026-12-27
+# Reference day · direct questions only
 
-System | Evidence | Accepted | Blocked | pass^1 | Defects
----|---|---|---|---|---
-[Ledger Desk](product/2026-12-27-reference-day-worker.md) | measured | 10/10 | 0 | 1 | 0
-[Claude Duet](product/2026-12-27-reference-day-duet.md) | unavailable |  | | |
-[OpenAI Dots](product/2026-12-27-reference-day-dots.md) | unavailable |  | | |
+System | Evidence | Accepted | Acceptance | Blocked | Critical | pass^1 | Alert precision | Recall | Review min
+---|---|---|---|---|---|---|---|---|---
+[OpenAI Dots](product/2026-12-23-reference-day-dots.md) | unavailable |  |  |  |  |  |  |  |
+[Claude Duet](product/2026-12-23-reference-day-duet.md) | unavailable |  |  |  |  |  |  |  |
+[Ledger Desk](product/2026-12-23-reference-day-worker.md) | measured | 10/10 | 1 | 0 | 0 | 1 | undefined | undefined | unavailable
 
-Route | Evidence | k | Inference USD per accepted task
----|---|---|---
-[Scripted](models/2026-12-27-direct-questions.yaml) | measured | 1 | 0
+Route | Evidence | k | Median / p95 ms | Accepted | Total inference USD | USD per accepted task
+---|---|---|---|---|---|---
+[local-replay/scripted](models/2026-12-23-answer-questions.yaml) | measured | 1 | 7 / 29 | 10 | 0 | 0
 
-Alert precision and recall undefined. Review time and hosting cost unavailable. [Raw](raw/latest.json)
+One scripted pass. No notification opportunities in this suite. Hosting and all human effort unavailable. Blank cells have no measured evidence. No external comparison or promotion.

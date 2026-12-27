@@ -1,4 +1,4 @@
-name: Step 02 recovery
+name: Step 02 regression and live checks
 on:
   pull_request:
     branches: [main]
@@ -24,10 +24,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: npm ci --no-audit --no-fund
+      - run: npm ci --prefix sources --no-audit --no-fund
+      - run: npm run typecheck
       - run: npm test
-      - run: npm run evals
-      - run: npm run gate
+      - run: npm run regression
+      - run: npm run build
+      - run: git diff --exit-code -- benchmarks/README.md benchmarks/scorecard.md
       - uses: actions/upload-artifact@v4
         with:
           name: benchmark-evidence
@@ -52,7 +55,7 @@ jobs:
           check POST https://ambient-step-02-sources.aiagentixz.workers.dev/mcp 401
   live:
     needs: [regression, public-boundaries]
-    if: github.ref == 'refs/heads/recovery/step-02' && vars.STEP02_LIVE == 'true'
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/recovery/step-02' || github.ref == 'refs/heads/main') && vars.STEP02_LIVE == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     environment: step-02-live
@@ -66,10 +69,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Check existing deployment
         run: npm run test:live
         env:
+          WORKER_URL: https://ambient-step-02-worker.aiagentixz.workers.dev
           SUNRISE_KEY: ${{ secrets.SUNRISE_KEY }}
           CRESCENT_KEY: ${{ secrets.CRESCENT_KEY }}
           DATABASE_URL: ${{ secrets.DATABASE_URL }}

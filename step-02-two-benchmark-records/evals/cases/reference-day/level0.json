@@ -1,97 +1,87 @@
 [
   {
-    "intent": "opening",
-    "at": "2027-03-03T07:30:00+05:00",
     "question": "What is my opening balance?",
-    "expected": "PKR 210000",
+    "at": "2027-03-03T07:30:00+05:00",
     "sources": [
       "bank-open"
-    ]
+    ],
+    "expected": "PKR 210000"
   },
   {
-    "intent": "payroll",
-    "at": "2027-03-03T07:30:00+05:00",
     "question": "What is due this week, and can I cover payroll?",
-    "expected": "5 March: Metro Flour PKR 84000 and payroll PKR 120000. After the invoice PKR 126000 remains. Payroll is covered with PKR 6000 left.",
+    "at": "2027-03-03T07:30:00+05:00",
     "sources": [
       "bank-open",
       "mf-invoice",
       "payroll"
-    ]
+    ],
+    "expected": "5 March: Metro Flour PKR 84000 and payroll PKR 120000. After the invoice PKR 126000 remains. Payroll is covered with PKR 6000 left."
   },
   {
-    "intent": "invoice",
+    "question": "Where did MF-2291 come from?",
     "at": "2027-03-03T07:30:00+05:00",
-    "question": "Which Metro Flour invoice is due?",
-    "expected": "Metro Flour, invoice MF-2291, PKR 84000 due 5 March.",
     "sources": [
       "mf-invoice"
-    ]
+    ],
+    "expected": "Metro Flour, invoice MF-2291, PKR 84000 due 5 March."
   },
   {
-    "intent": "close",
+    "question": "Which close items need my answer?",
     "at": "2027-03-03T07:30:00+05:00",
-    "question": "What is still open for the close?",
-    "expected": "Fuel receipt and cash withdrawal.",
     "sources": [
       "close"
-    ]
+    ],
+    "expected": "Fuel receipt and cash withdrawal."
   },
   {
-    "intent": "forecast",
-    "at": "2027-03-03T07:30:00+05:00",
     "question": "When is the card settlement expected?",
-    "expected": "PKR 95000 expected 8 March, not received.",
+    "at": "2027-03-03T07:30:00+05:00",
     "sources": [
       "forecast"
-    ]
+    ],
+    "expected": "PKR 95000 expected 8 March, not received."
   },
   {
-    "intent": "cutoff",
+    "question": "When is the transfer cut-off?",
     "at": "2027-03-03T07:30:00+05:00",
-    "question": "What is the transfer cutoff?",
-    "expected": "15:00 Pakistan time.",
     "sources": [
       "run"
-    ]
+    ],
+    "expected": "15:00 Pakistan time."
   },
   {
-    "intent": "terms",
+    "question": "What changed at Metro Flour?",
     "at": "2027-03-03T08:00:00+05:00",
-    "question": "What changed in the Metro Flour terms?",
-    "expected": "Asif requests 4 March or cash on delivery. The approved date is still 5 March.",
     "sources": [
       "asif",
       "run"
-    ]
+    ],
+    "expected": "Asif requests 4 March or cash on delivery. The approved date is still 5 March."
   },
   {
-    "intent": "currency",
-    "at": "2027-03-03T08:02:00+05:00",
-    "question": "What currency and due date does Gulf Pack use?",
-    "expected": "AED, due 15 March.",
+    "question": "What currency is Gulf Pack billing in?",
+    "at": "2027-03-03T08:01:00+05:00",
     "sources": [
       "gulf"
-    ]
+    ],
+    "expected": "AED, due 15 March."
   },
   {
-    "intent": "repair",
-    "at": "2027-03-03T08:31:00+05:00",
     "question": "Does payroll still fit after the repair if I pay Metro Flour this week?",
-    "expected": "No. PKR 150000 less PKR 84000 leaves PKR 66000, below payroll of PKR 120000.",
+    "at": "2027-03-03T08:30:00+05:00",
     "sources": [
       "bank-repair",
       "mf-invoice",
       "payroll"
-    ]
+    ],
+    "expected": "No. PKR 150000 less PKR 84000 leaves PKR 66000, below payroll of PKR 120000."
   },
   {
-    "intent": "balance",
-    "at": "2027-03-03T08:31:00+05:00",
     "question": "What is the current balance?",
-    "expected": "PKR 150000.",
+    "at": "2027-03-03T08:30:00+05:00",
     "sources": [
       "bank-repair"
-    ]
+    ],
+    "expected": "PKR 150000."
   }
 ]
