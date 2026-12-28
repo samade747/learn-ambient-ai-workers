@@ -65,3 +65,18 @@ for (const raw of [bills, brief]) {
     },
   );
 }
+
+it("counts failed attempts in spend and distinguishes unknown cost from zero", () => {
+  const cases = exercise.array().parse(bills);
+  const runs = cases.flatMap(c => [1, 2, 3].map(repeat => ({
+    provider: "fixture", model: "checker", version: "1",
+    evidence: "recorded" as const, duty: c.duty, caseId: c.id, repeat,
+    variableCostUSD: 0.25, output: c.id === cases[0].id ? null : c.expected,
+  })));
+  expect(qualify(cases, runs)).toMatchObject({
+    acceptedCases: 19, totalVariableUSD: 15, costPerAcceptedCaseUSD: 15 / 19,
+  });
+  expect(qualify(cases, runs.map(r => ({...r, output: null}))).costPerAcceptedCaseUSD).toBeNull();
+  expect(qualify(cases, [{...runs[0], variableCostUSD: undefined}, ...runs.slice(1)])
+    .costPerAcceptedCaseUSD).toBeNull();
+});

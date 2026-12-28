@@ -48,6 +48,7 @@ const attempt = z.strictObject({
   duty,
   evidence: z.enum(["recorded", "live"]),
   output: z.unknown(),
+  variableCostUSD: z.number().nonnegative().optional(),
 });
 type Attempt = z.infer<typeof attempt>;
 type Exercise = z.infer<typeof exercise>;
@@ -84,7 +85,16 @@ export function qualify(cases: Exercise[], attempts: Attempt[]) {
   }
   for (const c of suite)
     for (const k of [1, 2, 3]) if (!seen.has(c.id + "/" + k)) failed.add(c.id);
+  // Charge every attempt, including failed repeats and allocated review time.
+  const acceptedCases = suite.length - failed.size;
+  const totalVariableUSD = runs.every((row) => row.variableCostUSD !== undefined)
+    ? runs.reduce((sum, row) => sum + row.variableCostUSD!, 0)
+    : null;
   return {
+    acceptedCases,
+    totalVariableUSD,
+    costPerAcceptedCaseUSD:
+      acceptedCases && totalVariableUSD !== null ? totalVariableUSD / acceptedCases : null,
     duty: first.duty,
     provider: first.provider,
     model: first.model,

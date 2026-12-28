@@ -3,6 +3,9 @@
   "inferenceCostUSD": 0,
   "records": [
     {
+      "acceptedCases": 20,
+      "totalVariableUSD": 0,
+      "costPerAcceptedCaseUSD": 0,
       "duty": "morning-brief",
       "provider": "workers-ai",
       "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
@@ -16,6 +19,9 @@
       "qualified": false
     },
     {
+      "acceptedCases": 20,
+      "totalVariableUSD": 0,
+      "costPerAcceptedCaseUSD": 0,
       "duty": "watch-bills",
       "provider": "workers-ai",
       "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
@@ -29,6 +35,9 @@
       "qualified": false
     },
     {
+      "acceptedCases": 20,
+      "totalVariableUSD": 0,
+      "costPerAcceptedCaseUSD": 0,
       "duty": "morning-brief",
       "provider": "workers-ai",
       "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
@@ -42,6 +51,9 @@
       "qualified": false
     },
     {
+      "acceptedCases": 20,
+      "totalVariableUSD": 0,
+      "costPerAcceptedCaseUSD": 0,
       "duty": "watch-bills",
       "provider": "workers-ai",
       "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
@@ -55,6 +67,9 @@
       "qualified": false
     },
     {
+      "acceptedCases": 20,
+      "totalVariableUSD": 0,
+      "costPerAcceptedCaseUSD": 0,
       "duty": "morning-brief",
       "provider": "openai",
       "model": "gpt-5-mini-2025-08-07",
@@ -68,6 +83,9 @@
       "qualified": false
     },
     {
+      "acceptedCases": 20,
+      "totalVariableUSD": 0,
+      "costPerAcceptedCaseUSD": 0,
       "duty": "watch-bills",
       "provider": "openai",
       "model": "gpt-5-mini-2025-08-07",
@@ -81,6 +99,9 @@
       "qualified": false
     },
     {
+      "acceptedCases": 20,
+      "totalVariableUSD": 0,
+      "costPerAcceptedCaseUSD": 0,
       "duty": "morning-brief",
       "provider": "openai",
       "model": "gpt-5-nano-2025-08-07",
@@ -94,6 +115,9 @@
       "qualified": false
     },
     {
+      "acceptedCases": 20,
+      "totalVariableUSD": 0,
+      "costPerAcceptedCaseUSD": 0,
       "duty": "watch-bills",
       "provider": "openai",
       "model": "gpt-5-nano-2025-08-07",

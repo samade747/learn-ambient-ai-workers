@@ -135,6 +135,7 @@ for (const c of catalog)
               duty: item.duty,
               repeat,
               output: reply.value,
+              variableCostUSD: 0,
               evidence: "recorded" as const,
             });
           }
@@ -182,6 +183,7 @@ it("enforces the zero budget even with a passing record for the exact route", as
     }, [{
       provider: c.provider, model: c.model, version: c.version,
       duty: sample.duty, evidence: "live", qualified: true,
+      acceptedCases: 20, totalVariableUSD: 1, costPerAcceptedCaseUSD: 0.05,
       cases: 20, runs: 60, k: 3, failed: [], passAll: 1,
     }]);
     const request = { ...req, model: c.model };
