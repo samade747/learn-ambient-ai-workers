@@ -38,14 +38,14 @@ type Binding = {
     options: { signal: AbortSignal },
   ) => Promise<unknown>;
 };
-export function workersAI(binding: Binding): Adapter {
+export function workersAI(binding: Binding, maxTokens = 512): Adapter {
   return {
     evidence: "live",
     async send(candidate, input, signal) {
       if (candidate.provider !== "workers-ai") throw Error("Provider mismatch");
       const res = await binding.run(
         candidate.model,
-        { messages: messages(input), max_tokens: 512 },
+        { messages: messages(input), max_tokens: maxTokens },
         { signal },
       );
       const row = z.object({ response: z.unknown(), usage: tokens }).parse(res);

@@ -260,3 +260,20 @@ it("reports gateway billing refusals separately from model output", async () => 
     .rejects.toThrow("Gateway refused");
   expect(status).toBe(402);
 });
+
+it("computes payroll coverage from the amounts even when the model disagrees", async () => {
+  const brief = exercise.parse(briefs[0]).expected;
+  if (brief.kind !== "brief") throw Error("Expected brief");
+  for (const [balance, payroll, covered] of [
+    [175, 200, false], [119999, 120000, false], [120001, 200, true],
+    [34567, 120000, false], [120000, 120000, true], [0, 1, false],
+  ] as const) {
+    const value = { ...brief, balance, payroll, payrollCovered: !covered };
+    const adapter: Adapter = {evidence:"live", async send() {return {value, usage};}};
+    const port = createPort(databaseLog(db(bindings)),
+      {"workers-ai":adapter, openai:adapter}, [], 2000, async () => true);
+    expect(await port.trial({...req, duty:"morning-brief", input:briefs[0].input}))
+      .toMatchObject({status:"accepted", modelPayrollCovered: !covered,
+        value:{...value, payrollCovered:covered}});
+  }
+});

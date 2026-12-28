@@ -44,3 +44,11 @@ Each record sums variable USD cost across all attempts, including failed repeats
 Scout got payrollCovered wrong in cases 03, 06, 07 and 14 in every repeat. It fails the brief. Both candidates qualify for bills. Llama 3.3 alone qualifies for the brief. These findings cover the pinned synthetic cases only. OpenAI remains unscored.
 
 The measured Worker version was 79fad5b7-d861-40e7-9345-33faa0be8297. The sources version was d5fd96e1-94a3-4ce9-a203-8efac337af19. Inference estimates exclude infrastructure and any free allowance.
+
+## Morning brief correction — coverage-v2
+
+Worker version 94e07dfd-975d-4520-bd4e-46156a8219bc computes payroll coverage from validated, same-currency amounts. Equality counts as covered. The original model flag is kept separately in trial responses. This cannot correct wrong amounts.
+
+[Retest results](evals/results/coverage-v2.json) compare the same 60 live Scout attempts before and after calculation. The raw model still failed 03, 06, 07 and 14. The Worker passed 20/20 cases across all three repeats. This qualifies the combined result only. No serving budget was enabled.
+
+For this retest scripts/trials.mjs used model index 1, TRIAL_REVISION=coverage-v2 and a separate private TRIAL_FILE. Score with scripts/score-coverage.mjs using that file and the verification DATABASE_URL. The 60 one-time reservations at 650 microdollars each add $0.039 to the original $0.96 ceiling. Scout output is capped at 256 tokens for the retest. The two scores share one estimated inference cost of $0.00654216.

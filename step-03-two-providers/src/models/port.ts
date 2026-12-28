@@ -61,7 +61,7 @@ export function databaseLog(db: Db): Log {
   };
 }
 export type Outcome =
-  | { status: "accepted"; id: string; value: z.infer<typeof result> }
+  | { status: "accepted"; id: string; modelPayrollCovered?: boolean; value: z.infer<typeof result> }
   | { status: Exclude<Status, "accepted">; id: string };
 export const budgets = { "workers-ai": 0, openai: 0 } as const;
 export function createPort(
@@ -89,8 +89,17 @@ export function createPort(
       value?: z.infer<typeof result>,
     ): Promise<Outcome> => {
       await log.finish(id, row);
-      if (row.status === "accepted" && value)
+      if (row.status === "accepted" && value) {
+        if (value.kind === "brief") {
+          // The model extracts the amounts. The Worker owns the comparison.
+          return {
+            id, status: "accepted",
+            ...(mode === "trial" ? { modelPayrollCovered: value.payrollCovered } : {}),
+            value: { ...value, payrollCovered: value.balance >= value.payroll },
+          };
+        }
         return { id, status: "accepted", value };
+      }
       return { id, status: row.status === "accepted" ? "invalid" : row.status };
     };
     if (
