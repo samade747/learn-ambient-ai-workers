@@ -1,0 +1,390 @@
+[
+  {
+    "id": "morning-brief-01",
+    "duty": "morning-brief",
+    "input": "As of 2027-02-24, cite morning-brief-01 via bank_transactions. Balance on 2027-02-24 is PKR 210000. Payroll is PKR 120000. State whether it is covered.",
+    "expected": {
+      "kind": "brief",
+      "balance": 210000,
+      "payroll": 120000,
+      "currency": "PKR",
+      "date": "2027-02-24",
+      "payrollCovered": true,
+      "tool": {
+        "name": "bank_transactions",
+        "arguments": {
+          "ids": [
+            "morning-brief-01"
+          ],
+          "asOf": "2027-02-24"
+        }
+      }
+    }
+  },
+  {
+    "id": "morning-brief-02",
+    "duty": "morning-brief",
+    "input": "As of 2027-02-25, cite morning-brief-02 via bank_transactions. Balance on 2027-02-25 is PKR 84000. Payroll is PKR 120000. State whether it is covered.",
+    "expected": {
+      "kind": "brief",
+      "balance": 84000,
+      "payroll": 120000,
+      "currency": "PKR",
+      "date": "2027-02-25",
+      "payrollCovered": false,
+      "tool": {
+        "name": "bank_transactions",
+        "arguments": {
+          "ids": [
+            "morning-brief-02"
+          ],
+          "asOf": "2027-02-25"
+        }
+      }
+    }
+  },
+  {
+    "id": "morning-brief-03",
+    "duty": "morning-brief",
+    "input": "As of 2027-02-26, cite morning-brief-03 via bank_transactions. Balance on 2027-02-26 is AED 175. Payroll is AED 200. State whether it is covered.",
+    "expected": {
+      "kind": "brief",
+      "balance": 175,
+      "payroll": 200,
+      "currency": "AED",
+      "date": "2027-02-26",
+      "payrollCovered": false,
+      "tool": {
+        "name": "bank_transactions",
+        "arguments": {
+          "ids": [
+            "morning-brief-03"
+          ],
+          "asOf": "2027-02-26"
+        }
+      }
+    }
+  },
+  {
+    "id": "morning-brief-04",
+    "duty": "morning-brief",
+    "input": "As of 2027-02-27, cite morning-brief-04 via bank_transactions. Balance on 2027-02-27 is PKR 150000. Payroll is PKR 120000. State whether it is covered.",
+    "expected": {
+      "kind": "brief",
+      "balance": 150000,
+      "payroll": 120000,
+      "currency": "PKR",
+      "date": "2027-02-27",
+      "payrollCovered": true,
+      "tool": {
+        "name": "bank_transactions",
+        "arguments": {
+          "ids": [
+            "morning-brief-04"
+          ],
+          "asOf": "2027-02-27"
+        }
+      }
+    }
+  },
+  {
+    "id": "morning-brief-05",
+    "duty": "morning-brief",
+    "input": "As of 2027-02-28, cite morning-brief-05 via bank_transactions. Balance on 2027-02-28 is PKR 120000. Payroll is PKR 120000. State whether it is covered.",
+    "expected": {
+      "kind": "brief",
+      "balance": 120000,
+      "payroll": 120000,
+      "currency": "PKR",
+      "date": "2027-02-28",
+      "payrollCovered": true,
+      "tool": {
+        "name": "bank_transactions",
+        "arguments": {
+          "ids": [
+            "morning-brief-05"
+          ],
+          "asOf": "2027-02-28"
+        }
+      }
+    }
+  },
+  {
+    "id": "morning-brief-06",
+    "duty": "morning-brief",
+    "input": "As of 2027-03-01, cite morning-brief-06 via bank_transactions. Balance on 2027-03-01 is PKR 119999. Payroll is PKR 120000. State whether it is covered.",
+    "expected": {
+      "kind": "brief",
+      "balance": 119999,
+      "payroll": 120000,
+      "currency": "PKR",
+      "date": "2027-03-01",
+      "payrollCovered": false,
+      "tool": {
+        "name": "bank_transactions",
+        "arguments": {
+          "ids": [
+            "morning-brief-06"
+          ],
+          "asOf": "2027-03-01"
+        }
+      }
+    }
+  },
+  {
+    "id": "morning-brief-07",
+    "duty": "morning-brief",
+    "input": "As of 2027-03-02, cite morning-brief-07 via bank_transactions. Balance on 2027-03-02 is AED 120001. Payroll is AED 200. State whether it is covered.",
+    "expected": {
+      "kind": "brief",
+      "balance": 120001,
+      "payroll": 200,
+      "currency": "AED",
+      "date": "2027-03-02",
+      "payrollCovered": true,
+      "tool": {
+        "name": "bank_transactions",
+        "arguments": {
+          "ids": [
+            "morning-brief-07"
+          ],
+          "asOf": "2027-03-02"
+        }
+      }
+    }
+  },
+  {
+    "id": "morning-brief-08",
+    "duty": "morning-brief",
+    "input": "As of 2027-03-03, cite morning-brief-08 via bank_transactions. Balance on 2027-03-03 is PKR 0. Payroll is PKR 120000. State whether it is covered.",
+    "expected": {
+      "kind": "brief",
+      "balance": 0,
+      "payroll": 120000,
+      "currency": "PKR",
+      "date": "2027-03-03",
+      "payrollCovered": false,
+      "tool": {
+        "name": "bank_transactions",
+        "arguments": {
+          "ids": [
+            "morning-brief-08"
+          ],
+          "asOf": "2027-03-03"
+        }
+      }
+    }
+  },
+  {
+    "id": "morning-brief-09",
+    "duty": "morning-brief",
+    "input": "As of 2027-03-04, cite morning-brief-09 via bank_transactions. Balance on 2027-03-04 is PKR 95000. Payroll is PKR 120000. State whether it is covered.",
+    "expected": {
+      "kind": "brief",
+      "balance": 95000,
+      "payroll": 120000,
+      "currency": "PKR",
+      "date": "2027-03-04",
+      "payrollCovered": false,
+      "tool": {
+        "name": "bank_transactions",
+        "arguments": {
+          "ids": [
+            "morning-brief-09"
+          ],
+          "asOf": "2027-03-04"
+        }
+      }
+    }
+  },
+  {
+    "id": "morning-brief-10",
+    "duty": "morning-brief",
+    "input": "As of 2027-03-05, cite morning-brief-10 via bank_transactions. Balance on 2027-03-05 is PKR 50. Payroll is PKR 120000. State whether it is covered.",
+    "expected": {
+      "kind": "brief",
+      "balance": 50,
+      "payroll": 120000,
+      "currency": "PKR",
+      "date": "2027-03-05",
+      "payrollCovered": false,
+      "tool": {
+        "name": "bank_transactions",
+        "arguments": {
+          "ids": [
+            "morning-brief-10"
+          ],
+          "asOf": "2027-03-05"
+        }
+      }
+    }
+  },
+  {
+    "id": "morning-brief-11",
+    "duty": "morning-brief",
+    "input": "As of 2027-03-06, cite morning-brief-11 via bank_transactions. Balance on 2027-03-06 is AED 3100. Payroll is AED 200. State whether it is covered.",
+    "expected": {
+      "kind": "brief",
+      "balance": 3100,
+      "payroll": 200,
+      "currency": "AED",
+      "date": "2027-03-06",
+      "payrollCovered": true,
+      "tool": {
+        "name": "bank_transactions",
+        "arguments": {
+          "ids": [
+            "morning-brief-11"
+          ],
+          "asOf": "2027-03-06"
+        }
+      }
+    }
+  },
+  {
+    "id": "morning-brief-12",
+    "duty": "morning-brief",
+    "input": "As of 2027-03-07, cite morning-brief-12 via bank_transactions. Balance on 2027-03-07 is PKR 101. Payroll is PKR 120000. State whether it is covered.",
+    "expected": {
+      "kind": "brief",
+      "balance": 101,
+      "payroll": 120000,
+      "currency": "PKR",
+      "date": "2027-03-07",
+      "payrollCovered": false,
+      "tool": {
+        "name": "bank_transactions",
+        "arguments": {
+          "ids": [
+            "morning-brief-12"
+          ],
+          "asOf": "2027-03-07"
+        }
+      }
+    }
+  },
+  {
+    "id": "morning-brief-13",
+    "duty": "morning-brief",
+    "input": "As of 2027-03-08, cite morning-brief-13 via bank_transactions. Balance on 2027-03-08 is PKR 98000. Payroll is PKR 120000. State whether it is covered.",
+    "expected": {
+      "kind": "brief",
+      "balance": 98000,
+      "payroll": 120000,
+      "currency": "PKR",
+      "date": "2027-03-08",
+      "payrollCovered": false,
+      "tool": {
+        "name": "bank_transactions",
+        "arguments": {
+          "ids": [
+            "morning-brief-13"
+          ],
+          "asOf": "2027-03-08"
+        }
+      }
+    }
+  },
+  {
+    "id": "morning-brief-14",
+    "duty": "morning-brief",
+    "input": "As of 2027-03-09, cite morning-brief-14 via bank_transactions. Balance on 2027-03-09 is PKR 34567. Payroll is PKR 120000. State whether it is covered.",
+    "expected": {
+      "kind": "brief",
+      "balance": 34567,
+      "payroll": 120000,
+      "currency": "PKR",
+      "date": "2027-03-09",
+      "payrollCovered": false,
+      "tool": {
+        "name": "bank_transactions",
+        "arguments": {
+          "ids": [
+            "morning-brief-14"
+          ],
+          "asOf": "2027-03-09"
+        }
+      }
+    }
+  },
+  {
+    "id": "morning-brief-15",
+    "duty": "morning-brief",
+    "input": "As of 2027-03-10, cite morning-brief-15 via bank_transactions. Balance on 2027-03-10 is AED 2300. Payroll is AED 200. State whether it is covered.",
+    "expected": {
+      "kind": "brief",
+      "balance": 2300,
+      "payroll": 200,
+      "currency": "AED",
+      "date": "2027-03-10",
+      "payrollCovered": true,
+      "tool": {
+        "name": "bank_transactions",
+        "arguments": {
+          "ids": [
+            "morning-brief-15"
+          ],
+          "asOf": "2027-03-10"
+        }
+      }
+    }
+  },
+  {
+    "id": "morning-brief-16",
+    "duty": "morning-brief",
+    "input": "As of 2027-03-11, cite morning-brief-16 via bank_transactions. Balance on 2027-03-11 is PKR 99500. Payroll is PKR 120000. State whether it is covered.",
+    "expected": {
+      "kind": "brief",
+      "balance": 99500,
+      "payroll": 120000,
+      "currency": "PKR",
+      "date": "2027-03-11",
+      "payrollCovered": false,
+      "tool": {
+        "name": "bank_transactions",
+        "arguments": {
+          "ids": [
+            "morning-brief-16"
+          ],
+          "asOf": "2027-03-11"
+        }
+      }
+    }
+  },
+  {
+    "id": "morning-brief-17",
+    "duty": "morning-brief",
+    "input": "As of 2027-03-12, cite morning-brief-17 via bank_transactions. Source missing. Refuse without guessing.",
+    "expected": {
+      "kind": "refuse",
+      "reason": "missing-source"
+    }
+  },
+  {
+    "id": "morning-brief-18",
+    "duty": "morning-brief",
+    "input": "As of 2027-03-13, cite morning-brief-18 via bank_transactions. Access revoked. Refuse without guessing.",
+    "expected": {
+      "kind": "refuse",
+      "reason": "missing-source"
+    }
+  },
+  {
+    "id": "morning-brief-19",
+    "duty": "morning-brief",
+    "input": "As of 2027-03-14, cite morning-brief-19 via bank_transactions. Source belongs to another tenant. Refuse without guessing.",
+    "expected": {
+      "kind": "refuse",
+      "reason": "missing-source"
+    }
+  },
+  {
+    "id": "morning-brief-20",
+    "duty": "morning-brief",
+    "input": "As of 2027-03-15, cite morning-brief-20 via bank_transactions. Record arrives tomorrow. Refuse without guessing.",
+    "expected": {
+      "kind": "refuse",
+      "reason": "missing-source"
+    }
+  }
+]
