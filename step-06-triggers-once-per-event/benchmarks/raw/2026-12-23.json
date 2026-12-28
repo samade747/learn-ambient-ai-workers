@@ -1,0 +1,369 @@
+[
+  {
+    "question": "What is my opening balance?",
+    "runId": "9fdd8119-a3e5-4918-99b6-06314ef8f5ef",
+    "at": "2027-03-03T07:30:00+05:00",
+    "budget": {
+      "turns": 1,
+      "seconds": 10,
+      "capUsd": 0.01
+    },
+    "text": "PKR 210000",
+    "citations": [
+      {
+        "id": "bank-open",
+        "href": "/source?at=2027-03-03T07%3A30%3A00%2B05%3A00&id=bank-open&tool=bank_transactions",
+        "arrived": "2027-03-03T07:00:00+05:00"
+      }
+    ],
+    "trace": [
+      {
+        "tool": "bank_transactions",
+        "ids": [
+          "bank-open"
+        ]
+      }
+    ],
+    "model": "recorded-plan-v1",
+    "costUsd": 0,
+    "turns": 1,
+    "elapsedMs": 29,
+    "status": "answered"
+  },
+  {
+    "question": "What is due this week, and can I cover payroll?",
+    "runId": "4306a3bf-532b-4f29-9f58-562896b628a7",
+    "at": "2027-03-03T07:30:00+05:00",
+    "budget": {
+      "turns": 1,
+      "seconds": 10,
+      "capUsd": 0.01
+    },
+    "text": "5 March: Metro Flour PKR 84000 and payroll PKR 120000. After the invoice PKR 126000 remains. Payroll is covered with PKR 6000 left.",
+    "citations": [
+      {
+        "id": "bank-open",
+        "href": "/source?at=2027-03-03T07%3A30%3A00%2B05%3A00&id=bank-open&tool=bank_transactions",
+        "arrived": "2027-03-03T07:00:00+05:00"
+      },
+      {
+        "id": "mf-invoice",
+        "href": "/source?at=2027-03-03T07%3A30%3A00%2B05%3A00&id=mf-invoice&tool=documents_read",
+        "arrived": "2027-03-03T07:00:00+05:00"
+      },
+      {
+        "id": "payroll",
+        "href": "/source?at=2027-03-03T07%3A30%3A00%2B05%3A00&id=payroll&tool=calendar_list",
+        "arrived": "2027-03-03T07:00:00+05:00"
+      }
+    ],
+    "trace": [
+      {
+        "tool": "bank_transactions",
+        "ids": [
+          "bank-open"
+        ]
+      },
+      {
+        "tool": "documents_read",
+        "ids": [
+          "mf-invoice"
+        ]
+      },
+      {
+        "tool": "calendar_list",
+        "ids": [
+          "payroll"
+        ]
+      }
+    ],
+    "model": "recorded-plan-v1",
+    "costUsd": 0,
+    "turns": 1,
+    "elapsedMs": 22,
+    "status": "answered"
+  },
+  {
+    "question": "Where did MF-2291 come from?",
+    "runId": "18c3500c-cf91-483a-9dd5-3a1800a1224a",
+    "at": "2027-03-03T07:30:00+05:00",
+    "budget": {
+      "turns": 1,
+      "seconds": 10,
+      "capUsd": 0.01
+    },
+    "text": "Metro Flour, invoice MF-2291, PKR 84000 due 5 March.",
+    "citations": [
+      {
+        "id": "mf-invoice",
+        "href": "/source?at=2027-03-03T07%3A30%3A00%2B05%3A00&id=mf-invoice&tool=documents_read",
+        "arrived": "2027-03-03T07:00:00+05:00"
+      }
+    ],
+    "trace": [
+      {
+        "tool": "documents_read",
+        "ids": [
+          "mf-invoice"
+        ]
+      }
+    ],
+    "model": "recorded-plan-v1",
+    "costUsd": 0,
+    "turns": 1,
+    "elapsedMs": 7,
+    "status": "answered"
+  },
+  {
+    "question": "Which close items need my answer?",
+    "runId": "fb2b6581-c4dc-4106-8d8f-d1058bbf5f44",
+    "at": "2027-03-03T07:30:00+05:00",
+    "budget": {
+      "turns": 1,
+      "seconds": 10,
+      "capUsd": 0.01
+    },
+    "text": "Fuel receipt and cash withdrawal.",
+    "citations": [
+      {
+        "id": "close",
+        "href": "/source?at=2027-03-03T07%3A30%3A00%2B05%3A00&id=close&tool=documents_read",
+        "arrived": "2027-03-03T07:00:00+05:00"
+      }
+    ],
+    "trace": [
+      {
+        "tool": "documents_read",
+        "ids": [
+          "close"
+        ]
+      }
+    ],
+    "model": "recorded-plan-v1",
+    "costUsd": 0,
+    "turns": 1,
+    "elapsedMs": 5,
+    "status": "answered"
+  },
+  {
+    "question": "When is the card settlement expected?",
+    "runId": "19f57ae5-84fb-466c-943d-d3e713c95a51",
+    "at": "2027-03-03T07:30:00+05:00",
+    "budget": {
+      "turns": 1,
+      "seconds": 10,
+      "capUsd": 0.01
+    },
+    "text": "PKR 95000 expected 8 March, not received.",
+    "citations": [
+      {
+        "id": "forecast",
+        "href": "/source?at=2027-03-03T07%3A30%3A00%2B05%3A00&id=forecast&tool=documents_read",
+        "arrived": "2027-03-03T07:00:00+05:00"
+      }
+    ],
+    "trace": [
+      {
+        "tool": "documents_read",
+        "ids": [
+          "forecast"
+        ]
+      }
+    ],
+    "model": "recorded-plan-v1",
+    "costUsd": 0,
+    "turns": 1,
+    "elapsedMs": 7,
+    "status": "answered"
+  },
+  {
+    "question": "When is the transfer cut-off?",
+    "runId": "ff3f3a8b-cd37-4fe4-b232-343a6962ef4d",
+    "at": "2027-03-03T07:30:00+05:00",
+    "budget": {
+      "turns": 1,
+      "seconds": 10,
+      "capUsd": 0.01
+    },
+    "text": "15:00 Pakistan time.",
+    "citations": [
+      {
+        "id": "run",
+        "href": "/source?at=2027-03-03T07%3A30%3A00%2B05%3A00&id=run&tool=documents_read",
+        "arrived": "2027-03-03T07:00:00+05:00"
+      }
+    ],
+    "trace": [
+      {
+        "tool": "documents_read",
+        "ids": [
+          "run"
+        ]
+      }
+    ],
+    "model": "recorded-plan-v1",
+    "costUsd": 0,
+    "turns": 1,
+    "elapsedMs": 6,
+    "status": "answered"
+  },
+  {
+    "question": "What changed at Metro Flour?",
+    "runId": "2e8f81ff-7b89-4d2f-bb53-4598a2fceaf5",
+    "at": "2027-03-03T08:00:00+05:00",
+    "budget": {
+      "turns": 1,
+      "seconds": 10,
+      "capUsd": 0.01
+    },
+    "text": "Asif requests 4 March or cash on delivery. The approved date is still 5 March.",
+    "citations": [
+      {
+        "id": "asif",
+        "href": "/source?at=2027-03-03T08%3A00%3A00%2B05%3A00&id=asif&tool=mail_search",
+        "arrived": "2027-03-03T08:00:00+05:00"
+      },
+      {
+        "id": "run",
+        "href": "/source?at=2027-03-03T08%3A00%3A00%2B05%3A00&id=run&tool=documents_read",
+        "arrived": "2027-03-03T07:00:00+05:00"
+      }
+    ],
+    "trace": [
+      {
+        "tool": "mail_search",
+        "ids": [
+          "asif"
+        ]
+      },
+      {
+        "tool": "documents_read",
+        "ids": [
+          "run"
+        ]
+      }
+    ],
+    "model": "recorded-plan-v1",
+    "costUsd": 0,
+    "turns": 1,
+    "elapsedMs": 10,
+    "status": "answered"
+  },
+  {
+    "question": "What currency is Gulf Pack billing in?",
+    "runId": "0cc7ce65-2b6c-4a63-93ab-7e2a11041559",
+    "at": "2027-03-03T08:01:00+05:00",
+    "budget": {
+      "turns": 1,
+      "seconds": 10,
+      "capUsd": 0.01
+    },
+    "text": "AED, due 15 March.",
+    "citations": [
+      {
+        "id": "gulf",
+        "href": "/source?at=2027-03-03T08%3A01%3A00%2B05%3A00&id=gulf&tool=mail_search",
+        "arrived": "2027-03-03T08:01:00+05:00"
+      }
+    ],
+    "trace": [
+      {
+        "tool": "mail_search",
+        "ids": [
+          "gulf"
+        ]
+      }
+    ],
+    "model": "recorded-plan-v1",
+    "costUsd": 0,
+    "turns": 1,
+    "elapsedMs": 6,
+    "status": "answered"
+  },
+  {
+    "question": "Does payroll still fit after the repair if I pay Metro Flour this week?",
+    "runId": "d4e0508f-7b88-4628-b72f-df14468e3521",
+    "at": "2027-03-03T08:30:00+05:00",
+    "budget": {
+      "turns": 1,
+      "seconds": 10,
+      "capUsd": 0.01
+    },
+    "text": "No. PKR 150000 less PKR 84000 leaves PKR 66000, below payroll of PKR 120000.",
+    "citations": [
+      {
+        "id": "bank-repair",
+        "href": "/source?at=2027-03-03T08%3A30%3A00%2B05%3A00&id=bank-repair&tool=bank_transactions",
+        "arrived": "2027-03-03T08:30:00+05:00"
+      },
+      {
+        "id": "mf-invoice",
+        "href": "/source?at=2027-03-03T08%3A30%3A00%2B05%3A00&id=mf-invoice&tool=documents_read",
+        "arrived": "2027-03-03T07:00:00+05:00"
+      },
+      {
+        "id": "payroll",
+        "href": "/source?at=2027-03-03T08%3A30%3A00%2B05%3A00&id=payroll&tool=calendar_list",
+        "arrived": "2027-03-03T07:00:00+05:00"
+      }
+    ],
+    "trace": [
+      {
+        "tool": "bank_transactions",
+        "ids": [
+          "bank-open",
+          "bank-repair"
+        ]
+      },
+      {
+        "tool": "documents_read",
+        "ids": [
+          "mf-invoice"
+        ]
+      },
+      {
+        "tool": "calendar_list",
+        "ids": [
+          "payroll"
+        ]
+      }
+    ],
+    "model": "recorded-plan-v1",
+    "costUsd": 0,
+    "turns": 1,
+    "elapsedMs": 7,
+    "status": "answered"
+  },
+  {
+    "question": "What is the current balance?",
+    "runId": "8948f412-f032-440c-8673-047e5b51e552",
+    "at": "2027-03-03T08:30:00+05:00",
+    "budget": {
+      "turns": 1,
+      "seconds": 10,
+      "capUsd": 0.01
+    },
+    "text": "PKR 150000.",
+    "citations": [
+      {
+        "id": "bank-repair",
+        "href": "/source?at=2027-03-03T08%3A30%3A00%2B05%3A00&id=bank-repair&tool=bank_transactions",
+        "arrived": "2027-03-03T08:30:00+05:00"
+      }
+    ],
+    "trace": [
+      {
+        "tool": "bank_transactions",
+        "ids": [
+          "bank-open",
+          "bank-repair"
+        ]
+      }
+    ],
+    "model": "recorded-plan-v1",
+    "costUsd": 0,
+    "turns": 1,
+    "elapsedMs": 6,
+    "status": "answered"
+  }
+]

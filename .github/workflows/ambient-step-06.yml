@@ -1,0 +1,38 @@
+name: Step 06 queue safety
+on:
+  push:
+    branches: [step-06/triggers, main]
+    paths: ['step-06-triggers-once-per-event/**', '.github/workflows/ambient-step-06.yml']
+  pull_request:
+    branches: [main]
+    paths: ['step-06-triggers-once-per-event/**', '.github/workflows/ambient-step-06.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: step-06-triggers-once-per-event
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm ci --no-audit --no-fund
+      - run: npm ci --prefix sources --no-audit --no-fund
+      - run: npm run typecheck
+      - run: node evals/safety.mjs && git diff --exit-code -- benchmarks/step04.json
+      - run: node evals/step06.mjs && git diff --exit-code -- benchmarks/step06.json
+      - run: node --test scripts/check-trial-policy.mjs
+      - run: node --check cpu/runner/run.mjs
+      - run: npm ci --prefix cpu --no-audit --no-fund
+      - run: cd cpu && node_modules/.bin/vite build
+      - run: npm test
+      - run: npm run regression
+      - run: npm run report:qualification
+      - run: git diff --exit-code -- evals/results/qualification.json
+      - run: npm run build
