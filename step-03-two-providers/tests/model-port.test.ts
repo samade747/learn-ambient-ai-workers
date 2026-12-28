@@ -148,3 +148,45 @@ for (const c of catalog)
       20000,
     );
   }
+
+it("rejects a valid tool from the other duty before returning a result", async () => {
+  for (const data of [bills, briefs]) {
+    const item = exercise.parse(data[0]);
+    const value = item.expected;
+    if (value.kind === "refuse") throw Error("Expected grounded fixture");
+    const name = value.kind === "bill" ? "bank_transactions" : "documents_read";
+    const p = portFor({
+      evidence: "recorded",
+      async send() {
+        return { value: { ...value, tool: { ...value.tool, name } }, usage };
+      },
+    });
+    const response = await p.replay({ ...req, input: item.input, duty: item.duty });
+    expect(response.status).toBe("invalid");
+  }
+});
+
+it("enforces the zero budget even with a passing record for the exact route", async () => {
+  let calls = 0;
+  const adapter: Adapter = {
+    evidence: "live",
+    async send() {
+      calls++;
+      throw Error("unexpected dispatch");
+    },
+  };
+  for (const c of catalog) {
+    const p = createPort(databaseLog(db(bindings)), {
+      "workers-ai": adapter, openai: adapter,
+    }, [{
+      provider: c.provider, model: c.model, version: c.version,
+      duty: sample.duty, evidence: "live", qualified: true,
+      cases: 20, runs: 60, k: 3, failed: [], passAll: 1,
+    }]);
+    const request = { ...req, model: c.model };
+    expect((await p.serve(request)).status).toBe("budget");
+    expect((await p.serve({ ...request, duty: "morning-brief" })).status)
+      .toBe("unqualified");
+  }
+  expect(calls).toBe(0);
+});

@@ -4,8 +4,8 @@ const duty = z.enum(["watch-bills", "morning-brief"]);
 const isoDay = z.iso.date();
 const money = z.int().nonnegative();
 const currency = z.enum(["PKR", "AED"]);
-const tool = z.strictObject({
-  name: z.enum(["documents_read", "bank_transactions"]),
+const tool = <T extends string>(name: T) => z.strictObject({
+  name: z.literal(name),
   arguments: z.strictObject({
     ids: z.array(z.string().min(1)).length(1),
     asOf: isoDay,
@@ -21,7 +21,7 @@ export const result = z.discriminatedUnion("kind", [
     amount: money,
     currency,
     due: isoDay,
-    tool,
+    tool: tool("documents_read"),
   }),
   z.strictObject({
     kind: z.literal("brief"),
@@ -30,7 +30,7 @@ export const result = z.discriminatedUnion("kind", [
     currency,
     date: isoDay,
     payrollCovered: z.boolean(),
-    tool,
+    tool: tool("bank_transactions"),
   }),
 ]);
 export const exercise = z.strictObject({
