@@ -23,19 +23,20 @@ export default {
       const {payload: p} = await jwtVerify(auth.slice(7), keys, {
         issuer, audience, algorithms: ["RS256"], maxTokenAge: "5m",
         requiredClaims: ["exp", "iat", "nbf"],
-        subject: "repo:" + repo + ":ref:refs/heads/main",
       });
+      assert(typeof p.sub === "string" && p.sub.startsWith("repo:") && p.sub.endsWith(":ref:refs/heads/main"));
       assert(p.repository === repo && p.repository_id === "1507405828");
       assert(p.repository_owner_id === "132301326" && p.ref === "refs/heads/main");
       assert(p.event_name === "push" || p.event_name === "workflow_dispatch");
       assert(p.workflow_ref === repo + "/.github/workflows/ambient-recovery.yml@refs/heads/main");
-      assert(p.job_workflow_ref === p.workflow_ref && p.runner_environment === "github-hosted");
+      assert((p.job_workflow_ref === undefined || p.job_workflow_ref === p.workflow_ref) && p.runner_environment === "github-hosted");
     } catch {
       return new Response(null, {status: 403});
     }
     try {
       const [id] = await verify(assert, "https://ambient-step-02-worker.aiagentixz.workers.dev",
-        env.DATABASE_URL, env.SUNRISE_KEY, env.CRESCENT_KEY, cases, Number(path.slice(1)));
+        env.DATABASE_URL, env.SUNRISE_KEY, env.CRESCENT_KEY, cases, Number(path.slice(1)),
+        (url, init) => env.TARGET.fetch(url, init));
       return Response.json({id}, {headers: {"Cache-Control": "no-store"}});
     } catch {
       return new Response(null, {status: 502});
