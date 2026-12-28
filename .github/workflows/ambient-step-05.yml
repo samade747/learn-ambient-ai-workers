@@ -1,0 +1,37 @@
+name: Step 05 standing duties
+on:
+  push:
+    branches: [step-05/duties, main]
+    paths: ['step-05-standing-duties/**', '.github/workflows/ambient-step-05.yml']
+  pull_request:
+    branches: [main]
+    paths: ['step-05-standing-duties/**', '.github/workflows/ambient-step-05.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: step-05-standing-duties
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm ci --no-audit --no-fund
+      - run: npm ci --prefix sources --no-audit --no-fund
+      - run: npm run typecheck
+      - run: node evals/safety.mjs && git diff --exit-code -- benchmarks/step04.json
+      - run: node --test scripts/check-trial-policy.mjs
+      - run: node --check cpu/runner/run.mjs
+      - run: npm ci --prefix cpu --no-audit --no-fund
+      - run: cd cpu && node_modules/.bin/vite build
+      - run: npm test
+      - run: npm run regression
+      - run: npm run report:qualification
+      - run: git diff --exit-code -- evals/results/qualification.json
+      - run: npm run build
