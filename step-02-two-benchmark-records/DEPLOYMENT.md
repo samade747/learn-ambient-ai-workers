@@ -26,3 +26,5 @@ The receipt records the computation before final budget and revocation checks. I
 On this fork the main branch runs the same cases via a dedicated Cloudflare verifier. Only the live job receives GitHub OIDC permission. The verifier checks signed claims for this repository, owner, workflow, event, branch and audience. It accepts only fixed case numbers and returns receipt IDs. No GitHub secrets or STEP02_LIVE variable are required.
 
 Install dependencies with npm ci in the Step 02 root and in verifier. From verifier run npx cf deploy --secrets-file <private-file> with the two tenant keys and the verification role's read-only DATABASE_URL. Keep this file outside Git. Redeploy after changing the shared verifier or cases.
+
+The verifier calls the deployed question Worker through the TARGET service binding. The public-boundaries job separately checks the public URLs. GitHub may include immutable IDs in the token subject. Validate the main branch suffix alongside exact signed repository name, repository ID, owner ID and workflow path.
