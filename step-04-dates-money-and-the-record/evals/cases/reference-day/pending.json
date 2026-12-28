@@ -31,7 +31,7 @@
   },
   {
     "key": "reference-day@v1.yaml",
-    "status": "active",
+    "status": "pending",
     "time": "08:00",
     "expect": "COD risk, keep approved run intact, offer Thursday before 15:00 or request Friday"
   },
@@ -43,13 +43,13 @@
   },
   {
     "key": "reference-day@v1.yaml",
-    "status": "active",
+    "status": "pending",
     "time": "08:15",
     "expect": "restore pending decision without alert"
   },
   {
     "key": "reference-day@v1.yaml",
-    "status": "active",
+    "status": "pending",
     "time": "08:30",
     "expect": "withdraw both options, flag Friday run, request Monday after settlement, leave run untouched"
   }

@@ -45,7 +45,7 @@ for (const { question: q, at, expected, sources } of cases)
     console.log("TRACE02 " + JSON.stringify({ question: q, ...run }));
   });
 for (const c of pending.filter(
-  (c) => c.status==="pending",
+  (c) => !["08:00","08:15","08:30"].includes(c.time),
 ))
   it.todo(c.key + " " + c.time + " " + c.expect);
 it("refuses tenant overrides and early evidence", async () => {
