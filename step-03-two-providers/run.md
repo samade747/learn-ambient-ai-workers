@@ -76,7 +76,7 @@ Qwen refused every request. SmolLM2 often produced the wrong result type. The fo
 
 ### Managed Gateway retest · 28 December 2026
 
-Version 6c8c598e-e8ee-4c5e-8c30-3cee75861f67 sent 240 fresh requests through the authenticated custom provider endpoint. Each has a distinct Cloudflare gateway ID and a matching Neon receipt. Both Qwen and SmolLM2 passed 20/20 cases for each duty, three repeats per case. See [trace](trace.png) and [benchmark](benchmarks/models/managed.md).
+Version 6c8c598e-e8ee-4c5e-8c30-3cee75861f67 sent 240 fresh requests through the authenticated custom provider endpoint. Each has a distinct Cloudflare gateway ID and a matching Neon receipt. Both Qwen and SmolLM2 passed 20/20 cases for each duty, three repeats per case. See [trace](trace.png) and [benchmark](benchmarks/managed.md).
 
 These are system results for the two supported input formats. Models classify a record as invoice, payroll or unavailable. They do not generate the amounts or tool arguments. The Worker parses the source, checks dates and currency, and derives coverage. The grammar permits all three labels for every input. The scorer still compares the complete answer against the unchanged synthetic suite.
 

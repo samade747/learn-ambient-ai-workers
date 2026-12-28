@@ -1,6 +1,6 @@
 # Step 03 qualification · synthetic inputs
 
-Three repeats per case. A case passes only when all repeats match. CPU results include deterministic extraction. Costs cover metered inference only. The separate Scout coverage retest is in [coverage-v2](../../evals/results/coverage-v2.json).
+Three repeats per case. A case passes only when all repeats match. CPU results include deterministic extraction. Costs cover metered inference only. The separate Scout coverage retest is in [coverage-v2](../evals/results/coverage-v2.json).
 
 | Candidate | Duty | Passed | p95 ms | USD per accepted case |
 |---|---|---:|---:|---:|
