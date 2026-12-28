@@ -1,0 +1,110 @@
+{
+  "description": "Expected-answer fixtures exercise the scorer and log only. No candidate model was contacted or qualified.",
+  "inferenceCostUSD": 0,
+  "records": [
+    {
+      "duty": "morning-brief",
+      "provider": "workers-ai",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "version": "llama-3.3-70b-instruct-fp8-fast",
+      "evidence": "recorded",
+      "k": 3,
+      "cases": 20,
+      "runs": 60,
+      "passAll": 1,
+      "failed": [],
+      "qualified": false
+    },
+    {
+      "duty": "watch-bills",
+      "provider": "workers-ai",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "version": "llama-3.3-70b-instruct-fp8-fast",
+      "evidence": "recorded",
+      "k": 3,
+      "cases": 20,
+      "runs": 60,
+      "passAll": 1,
+      "failed": [],
+      "qualified": false
+    },
+    {
+      "duty": "morning-brief",
+      "provider": "workers-ai",
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "version": "llama-4-scout-17b-16e-instruct",
+      "evidence": "recorded",
+      "k": 3,
+      "cases": 20,
+      "runs": 60,
+      "passAll": 1,
+      "failed": [],
+      "qualified": false
+    },
+    {
+      "duty": "watch-bills",
+      "provider": "workers-ai",
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "version": "llama-4-scout-17b-16e-instruct",
+      "evidence": "recorded",
+      "k": 3,
+      "cases": 20,
+      "runs": 60,
+      "passAll": 1,
+      "failed": [],
+      "qualified": false
+    },
+    {
+      "duty": "morning-brief",
+      "provider": "openai",
+      "model": "gpt-5-mini-2025-08-07",
+      "version": "2025-08-07",
+      "evidence": "recorded",
+      "k": 3,
+      "cases": 20,
+      "runs": 60,
+      "passAll": 1,
+      "failed": [],
+      "qualified": false
+    },
+    {
+      "duty": "watch-bills",
+      "provider": "openai",
+      "model": "gpt-5-mini-2025-08-07",
+      "version": "2025-08-07",
+      "evidence": "recorded",
+      "k": 3,
+      "cases": 20,
+      "runs": 60,
+      "passAll": 1,
+      "failed": [],
+      "qualified": false
+    },
+    {
+      "duty": "morning-brief",
+      "provider": "openai",
+      "model": "gpt-5-nano-2025-08-07",
+      "version": "2025-08-07",
+      "evidence": "recorded",
+      "k": 3,
+      "cases": 20,
+      "runs": 60,
+      "passAll": 1,
+      "failed": [],
+      "qualified": false
+    },
+    {
+      "duty": "watch-bills",
+      "provider": "openai",
+      "model": "gpt-5-nano-2025-08-07",
+      "version": "2025-08-07",
+      "evidence": "recorded",
+      "k": 3,
+      "cases": 20,
+      "runs": 60,
+      "passAll": 1,
+      "failed": [],
+      "qualified": false
+    }
+  ]
+}

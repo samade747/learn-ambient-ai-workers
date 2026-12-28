@@ -16,4 +16,4 @@ Use Workers AI and OpenAI through AI Gateway. Live budget defaults to zero until
 
 ## Baseline verification
 
-Both Workers built on Node 24. The baseline passed 58 tests with nine planned scenarios pending, plus 10 scorer checks. Run npm run qualification for the additional checker tests. The 40 synthetic cases exercise exact structured answers and missing evidence. The checker tests feed expected outputs and deliberately corrupt variants directly to the scorer. They establish no model performance. Provider adapters, live records and outbound request logging remain future work.
+Both Workers built on Node 24. The baseline passed 58 tests with nine planned scenarios pending, plus 10 scorer checks. Run npm run qualification for the additional checker tests. The 40 synthetic cases exercise exact structured answers and missing evidence. The checker tests feed expected outputs and deliberately corrupt variants directly to the scorer. They establish no model performance. See run.md for the subsequent adapter, log and replay checks.

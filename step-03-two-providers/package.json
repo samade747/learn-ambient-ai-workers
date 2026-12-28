@@ -28,7 +28,8 @@
     "regression": "node scripts/capture.mjs --fresh && node scripts/score.ts --fresh && node --test scripts/checks.mjs",
     "test:live": "node scripts/live.mjs",
     "migrate:neon": "node scripts/migrate-neon.mjs",
-    "qualification": "vitest run tests/qualification.test.ts"
+    "qualification": "vitest run tests/qualification.test.ts tests/model-port.test.ts",
+    "report:qualification": "node scripts/qualification.mjs"
   },
   "dependencies": {
     "@earendil-works/pi-ai": "1.8.0",

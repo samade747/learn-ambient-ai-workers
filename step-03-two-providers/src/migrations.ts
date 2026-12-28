@@ -1,3 +1,4 @@
+import requests from "../migrations/0005_model_requests.sql?raw";
 import answers from "../migrations/0004_ambient_answers.sql?raw";
 import m3 from "../migrations/0003_processes.sql?raw";
 // Every migration in migrations/, in order, bundled as text. The local stand-in for Postgres
@@ -8,4 +9,5 @@ export const MIGRATIONS: [string, string][] = [
   ["0001_workers", m0001],
   ["0003_processes", m3],
   ["0004_ambient_answers", answers],
+  ["0005_model_requests", requests],
 ];

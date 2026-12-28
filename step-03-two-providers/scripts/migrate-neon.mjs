@@ -10,7 +10,7 @@ assert(
 );
 assert(process.env.STEP03_BRANCH === "ambient-step-03", "Check Neon branch");
 const sql = neon(url.href);
-const files = ["0001_workers", "0003_processes", "0004_ambient_answers"];
+const files = ["0001_workers", "0003_processes", "0004_ambient_answers", "0005_model_requests"];
 // These three simple migrations use one statement per semicolon.
 const queries = files.flatMap((file) =>
   readFileSync("migrations/" + file + ".sql", "utf8")
@@ -22,7 +22,7 @@ try {
   const results = await sql.transaction([
     ...queries.map((q) => sql.query(q)),
     sql`SELECT count(*)::int AS releases FROM workers w JOIN releases r ON w.id=r.worker_id AND w.current_release=r.version WHERE w.id='brightline-ap'`,
-    sql`SELECT tenant,run_id FROM ambient_step03_answers LIMIT 0`,
+    sql`SELECT tenant,run_id FROM ambient_step02_answers LIMIT 0`,
   ]);
   assert.equal(results.at(-2)[0].releases, 1);
   console.log("Verified release and receipt schema");
