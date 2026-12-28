@@ -26,6 +26,10 @@ jobs:
       - run: npm ci --prefix sources --no-audit --no-fund
       - run: npm run typecheck
       - run: node --test scripts/check-trial-policy.mjs
+      - run: node scripts/check-live-evidence.mjs
+      - run: node --check cpu/runner/run.mjs
+      - run: npm ci --prefix cpu --no-audit --no-fund
+      - run: cd cpu && node_modules/.bin/vite build
       - run: npm test
       - run: npm run regression
       - run: npm run report:qualification

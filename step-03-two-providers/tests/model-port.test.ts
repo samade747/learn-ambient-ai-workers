@@ -3,7 +3,7 @@ import { it, expect } from "vitest";
 import { bindings } from "./bindings";
 import { db } from "../src/db";
 import { catalog } from "../src/models/catalog";
-import { workersAI, gateway, unified } from "../src/models/adapters";
+import { workersAI, unified } from "../src/models/adapters";
 import { createPort, databaseLog, type Adapter } from "../src/models/port";
 import { exercise, qualify } from "../src/models/qualify";
 import bills from "../evals/cases/qualification/watch-bills.json";
@@ -19,7 +19,7 @@ const req = {
 };
 const usage = { input: 10, output: 2 };
 const portFor = (a: Adapter, ms = 2000) =>
-  createPort(databaseLog(db(bindings)), { "workers-ai": a, openai: a }, [], ms);
+  createPort(databaseLog(db(bindings)), { "workers-ai": a, cpu: a }, [], ms);
 it("logs before dispatch and closes the row on invalid output", async () => {
   const database = db(bindings);
   const p = portFor({
@@ -77,18 +77,16 @@ it("decodes provider responses with mocked transports and no provider key", asyn
       return { response: value, usage: raw };
     },
   });
-  const second = gateway(
-    "0".repeat(32),
-    "test",
-    crypto.randomUUID(),
-    async (_, init) => {
-      expect(new Headers(init?.headers).has("Authorization")).toBe(false);
+  const second = unified({
+    CPU_KEY:"fixture",
+    CPU: {async fetch(_, init) {
+      expect(new Headers(init?.headers).get("Authorization")).toBe("Bearer fixture");
       return Response.json({
         choices: [{ message: { content: JSON.stringify(value) } }],
         usage: raw,
       });
-    },
-  );
+    }} as unknown as Fetcher,
+  }, () => {});
   for (const [adapter, c] of [
     [first, catalog[0]],
     [second, catalog[2]],
@@ -179,7 +177,7 @@ it("enforces the zero budget even with a passing record for the exact route", as
   };
   for (const c of catalog) {
     const p = createPort(databaseLog(db(bindings)), {
-      "workers-ai": adapter, openai: adapter,
+      "workers-ai": adapter, cpu: adapter,
     }, [{
       provider: c.provider, model: c.model, version: c.version,
       duty: sample.duty, evidence: "live", qualified: true,
@@ -197,7 +195,7 @@ it("enforces the zero budget even with a passing record for the exact route", as
 it("routes internal duties by tenant and records refusals without credentials", async () => {
   for (const [tenant, duty, provider] of [
     ["sunrise", "watch-bills", "workers-ai"],
-    ["crescent", "morning-brief", "openai"],
+    ["crescent", "morning-brief", "cpu"],
   ] as const) {
     const worker = bindings.AP_WORKER.getByName(tenant);
     const reply = await worker.evaluateDuty({ duty, input: "Synthetic fixture" });
@@ -217,7 +215,7 @@ it("requires a successful reservation before a live trial can dispatch", async (
     calls++;
     return {value: sample.expected, usage};
   }};
-  const providers = {"workers-ai": adapter, openai: adapter};
+  const providers = {"workers-ai": adapter, cpu: adapter};
   const log = databaseLog(db(bindings));
   expect((await createPort(log, providers, []).trial(req)).status).toBe("budget");
   let reserved = false;
@@ -244,17 +242,9 @@ it("pins all 480 trial slots to input-only fixtures within the approved dollar",
 it("reports gateway billing refusals separately from model output", async () => {
   let status = 0;
   const binding = {
-    gateway(id: string) {
-      expect(id).toBe("ambient-step-03");
-      return {
-        async run(request: {provider:string; headers:object}) {
-          expect(request.provider).toBe("openai");
-          expect(request.headers).toEqual({});
-          return new Response(null, {status:402});
-        },
-      };
-    },
-  } as unknown as Ai;
+    CPU_KEY:"fixture",
+    CPU:{async fetch(){return new Response(null,{status:402});}} as unknown as Fetcher,
+  };
   const adapter = unified(binding, code => { status = code; });
   await expect(adapter.send(catalog[2], sample.input, new AbortController().signal))
     .rejects.toThrow("Gateway refused");
@@ -271,7 +261,7 @@ it("computes payroll coverage from the amounts even when the model disagrees", a
     const value = { ...brief, balance, payroll, payrollCovered: !covered };
     const adapter: Adapter = {evidence:"live", async send() {return {value, usage};}};
     const port = createPort(databaseLog(db(bindings)),
-      {"workers-ai":adapter, openai:adapter}, [], 2000, async () => true);
+      {"workers-ai":adapter, cpu:adapter}, [], 2000, async () => true);
     expect(await port.trial({...req, duty:"morning-brief", input:briefs[0].input}))
       .toMatchObject({status:"accepted", modelPayrollCovered: !covered,
         value:{...value, payrollCovered:covered}});

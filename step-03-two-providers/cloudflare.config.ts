@@ -12,6 +12,7 @@ export default defineConfig({
     compatibilityDate: "2026-12-27",
     env: {
       ...(process.env.STEP03_DEPLOY_AI === "yes" ? { AI: bindings.ai({}) } : {}),
+      ...(process.env.STEP03_DEPLOY_AI === "yes" ? { CPU: bindings.worker({worker:"ambient-step-03-cpu"}) } : {}),
       SOURCES: bindings.worker({ worker: "ambient-step-03-sources" }),
       INVOICES: bindings.queue({ name: "ambient-step-03-invoices" }),
       COORDINATOR: bindings.durableObject({

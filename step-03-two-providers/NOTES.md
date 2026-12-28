@@ -12,7 +12,7 @@ Score bill watching and the morning brief separately. Any failed check, timeout 
 
 ## Scope
 
-Use Workers AI and OpenAI through AI Gateway. Live budget defaults to zero until approved. Verify catalog claims, versions and prices before live qualification. Keep provider keys out of the repository.
+Use Workers AI and a self-hosted CPU provider for these trials. See run.md for the managed gateway limitation. Live budget defaults to zero until approved. Verify catalog claims, versions and prices before live qualification. Keep provider keys out of the repository.
 
 ## Baseline verification
 

@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { db } from "../db";
-import { workersAI, gateway } from "./adapters";
+import { workersAI, unified } from "./adapters";
 import { createPort, databaseLog } from "./port";
 
 const request = z.strictObject({
@@ -9,10 +9,10 @@ const request = z.strictObject({
 });
 export type DutyRequest = z.infer<typeof request>;
 
-// Pinned candidates only. Neither route has qualified live evidence yet.
+// Pinned candidates only. Serving remains disabled during qualification.
 const routes = {
   "watch-bills": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-  "morning-brief": "gpt-5-mini-2025-08-07",
+  "morning-brief": "qwen-2.5-0.5b-instruct-q4-k-m",
 } as const;
 
 export function runDuty(env: Env, tenant: string | undefined, raw: DutyRequest) {
@@ -27,14 +27,11 @@ export function runDuty(env: Env, tenant: string | undefined, raw: DutyRequest) 
         return workersAI(env.AI).send(...args);
       },
     },
-    openai: {
+    cpu: {
       evidence: "live",
       async send(...args) {
-        return gateway(
-          env.AI_ACCOUNT ?? "",
-          env.AI_GATEWAY_ID ?? "",
-          env.AI_GATEWAY_TOKEN ?? "",
-        ).send(...args);
+        if (!env.AI) throw Error("AI binding required");
+        return unified(env, () => {}).send(...args);
       },
     },
   }, []);

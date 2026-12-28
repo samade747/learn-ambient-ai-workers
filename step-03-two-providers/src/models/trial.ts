@@ -26,12 +26,12 @@ export async function trial(req: Request, env: Env) {
   let gatewayStatus: number | undefined;
   const port = createPort(databaseLog(database), {
     "workers-ai": workersAI(env.AI, revision ? 256 : 512),
-    openai: unified(env.AI, code => { gatewayStatus = code; }),
+    cpu: unified(env, code => { gatewayStatus = code; }),
   }, [], 30000, async () => {
-    // 480 original slots plus 60 Scout brief retests at $0.00065 = $0.999.
+    // Reservation ceilings are separate from actual provider charges.
     const rows = await database.query(
       "INSERT INTO ambient_step03_trials(slot,reserved_micros) VALUES ($1,$2) ON CONFLICT DO NOTHING RETURNING slot",
-      [(revision ? revision + "/" : "") + [model, item, repeat].join("/"), revision ? 650 : 2000],
+      [(model >= 2 ? "cpu-v2/" : revision ? revision + "/" : "") + [model, item, repeat].join("/"), revision ? 650 : 2000],
     );
     return rows.length === 1;
   });

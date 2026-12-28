@@ -53,70 +53,17 @@ export function workersAI(binding: Binding, maxTokens = 512): Adapter {
     },
   };
 }
-export function gateway(
-  account: string,
-  gatewayId: string,
-  gatewayToken: string,
-  send: typeof fetch = fetch,
-): Adapter {
-  if (
-    !/^[a-f0-9]{32}$/.test(account) ||
-    !/^[-a-z0-9]{1,64}$/.test(gatewayId) ||
-    !gatewayToken
-  )
-    throw Error("Gateway configuration required");
-  const url =
-    "https://gateway.ai.cloudflare.com/v1/" +
-    account +
-    "/" +
-    gatewayId +
-    "/openai/chat/completions";
+export function unified(env: Pick<Env, "CPU" | "CPU_KEY">, onFailure: (code: number) => void): Adapter {
   return {
     evidence: "live",
     async send(candidate, input, signal) {
-      if (candidate.provider !== "openai") throw Error("Provider mismatch");
-      const response = await send(url, {
-        method: "POST",
-        redirect: "error",
-        signal,
-        headers: {
-          "cf-aig-authorization": "Bearer " + gatewayToken,
-          "Content-Type": "application/json",
-          "cf-aig-skip-cache": "true",
-        },
-        body: JSON.stringify({
-          model: candidate.model,
-          messages: messages(input),
-          max_completion_tokens: 512,
-          reasoning_effort: "minimal",
-          response_format: { type: "json_object" },
-        }),
+      if (candidate.provider !== "cpu") throw Error("Provider mismatch");
+      if (!env.CPU || !env.CPU_KEY) throw Error("CPU provider offline");
+      const res = await env.CPU.fetch("https://cpu.internal/v1/chat/completions", {
+        method:"POST", signal, redirect:"error",
+        headers: {Authorization:"Bearer "+env.CPU_KEY, "Content-Type":"application/json"},
+        body: JSON.stringify({model:candidate.model, messages:messages(input), max_tokens:150}),
       });
-      if (!response.ok) throw Error("Gateway failed");
-      const row = z
-        .object({
-          choices: z
-            .array(z.object({ message: z.object({ content: z.string() }) }))
-            .min(1),
-          usage: tokens,
-        })
-        .parse(await response.json());
-      return decode(row.choices[0].message.content, row.usage);
-    },
-  };
-}
-
-export function unified(ai: Ai, onFailure: (code: number) => void): Adapter {
-  return {
-    evidence: "live",
-    async send(candidate, input, signal) {
-      if (candidate.provider !== "openai") throw Error("Provider mismatch");
-      const res = await ai.gateway("ambient-step-03").run({
-        provider: "openai", endpoint: "chat/completions", headers: {},
-        query: { model: candidate.model, messages: messages(input),
-          reasoning_effort: "minimal", max_completion_tokens: 512,
-          response_format: {type: "json_object"} },
-      }, {signal, gateway: {id:"ambient-step-03", skipCache: true}});
       if (!res.ok) {
         onFailure(res.status);
         throw Error("Gateway refused");

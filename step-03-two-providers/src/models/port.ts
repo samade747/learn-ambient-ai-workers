@@ -63,7 +63,7 @@ export function databaseLog(db: Db): Log {
 export type Outcome =
   | { status: "accepted"; id: string; modelPayrollCovered?: boolean; value: z.infer<typeof result> }
   | { status: Exclude<Status, "accepted">; id: string };
-export const budgets = { "workers-ai": 0, openai: 0 } as const;
+export const budgets = { "workers-ai": 0, cpu: 0 } as const;
 export function createPort(
   log: Log,
   adapters: Record<Candidate["provider"], Adapter>,
