@@ -1,3 +1,4 @@
+import {classifyText, fromSource, instruction} from "./source";
 import { z } from "zod";
 
 import type { Adapter } from "./port";
@@ -53,26 +54,41 @@ export function workersAI(binding: Binding, maxTokens = 512): Adapter {
     },
   };
 }
-export function unified(env: Pick<Env, "CPU" | "CPU_KEY">, onFailure: (code: number) => void): Adapter {
+export function unified(
+  env: Pick<Env, "AI_ACCOUNT" | "AI_GATEWAY_TOKEN">,
+  onFailure: (code: number) => void,
+  send: typeof fetch = fetch,
+  trace?: (id: string, label: string) => void,
+): Adapter {
   return {
     evidence: "live",
     async send(candidate, input, signal) {
       if (candidate.provider !== "cpu") throw Error("Provider mismatch");
-      if (!env.CPU || !env.CPU_KEY) throw Error("CPU provider offline");
-      const res = await env.CPU.fetch("https://cpu.internal/v1/chat/completions", {
+      if (!env.AI_GATEWAY_TOKEN || !/^[a-f0-9]{32}$/.test(env.AI_ACCOUNT ?? ""))
+        throw Error("Gateway unavailable");
+      const url = "https://gateway.ai.cloudflare.com/v1/" + env.AI_ACCOUNT +
+        "/ambient-step-03/custom-ambient-cpu/v1/chat/completions";
+      const res = await send(url, {
         method:"POST", signal, redirect:"error",
-        headers: {Authorization:"Bearer "+env.CPU_KEY, "Content-Type":"application/json"},
-        body: JSON.stringify({model:candidate.model, messages:messages(input), max_tokens:150}),
+        headers: {"cf-aig-authorization":"Bearer "+env.AI_GATEWAY_TOKEN,
+          "cf-aig-skip-cache":"true", "Content-Type":"application/json"},
+        body: JSON.stringify({model:candidate.model, messages:[
+          {role:"system", content:instruction},
+          {role:"user", content:classifyText(input)},
+        ], max_tokens:8}),
       });
       if (!res.ok) {
         onFailure(res.status);
         throw Error("Gateway refused");
       }
       const row = z.object({
+        model:z.literal(candidate.model),
         choices: z.array(z.object({message: z.object({content:z.string()})})).min(1),
         usage: tokens,
       }).parse(await res.json());
-      return decode(row.choices[0].message.content, row.usage);
+      const label = row.choices[0].message.content.trim();
+      trace?.(res.headers.get("cf-aig-log-id") ?? "", label);
+      return decode(fromSource(input, label), row.usage);
     },
   };
 }

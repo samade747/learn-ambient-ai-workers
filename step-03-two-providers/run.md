@@ -59,11 +59,11 @@ A second live probe for each OpenAI model also returned 402. The four refused re
 
 ## Independent provider
 
-The active catalog now pairs Workers AI with self-hosted Qwen and SmolLM2. The managed AI Gateway custom provider returned 502 before reaching the bridge. We disabled that configuration and used a direct Cloudflare Worker service binding for the CPU trials. This does not fulfill the managed gateway item in the course checklist. The dedicated CPU runners are temporary and must be started again for new inference. Serving remains disabled.
+The active catalog now pairs Workers AI with self-hosted Qwen and SmolLM2. The universal AI Gateway binding returned 502. The initial service-binding results are preserved in [the earlier report](evals/results/live-before-gateway.json). The current adapter uses the provider-specific authenticated Managed AI Gateway URL. The dedicated CPU runners are temporary and must be started again for new inference. Serving remains disabled.
 
 The original live.json was archived as [live-before-cpu.json](evals/results/live-before-cpu.json). The [combined report](evals/results/live.json) uses the original Workers AI results and fresh CPU results. It does not double count the separate Scout retest. [Receipts](evals/results/receipts.jsonl) identify every scored request. An accepted transport status means the response passed schema and duty checks. Only qualification checks the answer against the full expected result.
 
-### Free CPU run, 28 December 2026
+### Historical service-binding CPU run, 28 December 2026
 
 Worker acfa3e08-ed9f-41a6-bfae-b59fbcb6d1d4 completed 240 new synthetic trials. All 240 had token-bearing Neon receipts. There were 192 schema-valid responses and 48 invalid ones. None of these models qualified for either duty.
 
@@ -73,3 +73,11 @@ Worker acfa3e08-ed9f-41a6-bfae-b59fbcb6d1d4 completed 240 new synthetic trials. 
 | SmolLM2 360M Instruct | 4/20 | 1/20 |
 
 Qwen refused every request. SmolLM2 often produced the wrong result type. The four required refusals in each suite count as successful only when the correct refusal was returned on every repeat. No model API charges were incurred for the CPU run. CPU runners were stopped after verification.
+
+### Managed Gateway retest · 28 December 2026
+
+Version 6c8c598e-e8ee-4c5e-8c30-3cee75861f67 sent 240 fresh requests through the authenticated custom provider endpoint. Each has a distinct Cloudflare gateway ID and a matching Neon receipt. Both Qwen and SmolLM2 passed 20/20 cases for each duty, three repeats per case. See [trace](trace.png) and [benchmark](benchmarks/models/managed.md).
+
+These are system results for the two supported input formats. Models classify a record as invoice, payroll or unavailable. They do not generate the amounts or tool arguments. The Worker parses the source, checks dates and currency, and derives coverage. The grammar permits all three labels for every input. The scorer still compares the complete answer against the unchanged synthetic suite.
+
+The CPU runners stopped after the retest. The temporary run-only gateway token expires 29 December 2026 at 12:07 UTC. Renew it before a future run and use a new isolated trial ledger. Production model serving remains off. The direct question route still uses the recorded plan.

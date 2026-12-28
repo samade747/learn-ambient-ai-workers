@@ -78,15 +78,19 @@ it("decodes provider responses with mocked transports and no provider key", asyn
     },
   });
   const second = unified({
-    CPU_KEY:"fixture",
-    CPU: {async fetch(_, init) {
-      expect(new Headers(init?.headers).get("Authorization")).toBe("Bearer fixture");
-      return Response.json({
-        choices: [{ message: { content: JSON.stringify(value) } }],
-        usage: raw,
-      });
-    }} as unknown as Fetcher,
-  }, () => {});
+    AI_GATEWAY_TOKEN:"fixture", AI_ACCOUNT:"0".repeat(32),
+  }, () => {}, async (url, init) => {
+    expect(String(url)).toContain("/ambient-step-03/custom-ambient-cpu/v1/chat/completions");
+    const headers = new Headers(init?.headers);
+    expect(headers.get("cf-aig-authorization")).toBe("Bearer fixture");
+    expect(headers.has("Authorization")).toBe(false);
+    expect(headers.get("cf-aig-skip-cache")).toBe("true");
+    return Response.json({
+      model:catalog[2].model,
+      choices: [{ message: { content: " invoice" } }],
+      usage: raw,
+    });
+  });
   for (const [adapter, c] of [
     [first, catalog[0]],
     [second, catalog[2]],
@@ -241,11 +245,8 @@ it("pins all 480 trial slots to input-only fixtures within the approved dollar",
 
 it("reports gateway billing refusals separately from model output", async () => {
   let status = 0;
-  const binding = {
-    CPU_KEY:"fixture",
-    CPU:{async fetch(){return new Response(null,{status:402});}} as unknown as Fetcher,
-  };
-  const adapter = unified(binding, code => { status = code; });
+  const adapter = unified({AI_GATEWAY_TOKEN:"fixture",AI_ACCOUNT:"0".repeat(32)},
+    code => { status = code; }, async () => new Response(null,{status:402}));
   await expect(adapter.send(catalog[2], sample.input, new AbortController().signal))
     .rejects.toThrow("Gateway refused");
   expect(status).toBe(402);

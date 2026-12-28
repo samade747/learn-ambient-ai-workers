@@ -29,7 +29,10 @@ for (const [model,c] of catalog.entries()) {
       assert(["accepted","invalid"].includes(log.status), "Incomplete inference");
       assert(Number(log.input_tokens) > 0 && Number(log.output_tokens) > 0);
       assert.equal(row.status === "accepted", !!row.value);
-      receipts.push({request:row.id, provider:c.provider, model:c.model, duty,
+      if (c.provider === "cpu") {
+        assert(row.gatewayId && ["invoice","payroll","unavailable"].includes(row.modelLabel));
+      }
+      receipts.push({gatewayId:row.gatewayId, modelLabel:row.modelLabel, request:row.id, provider:c.provider, model:c.model, duty,
         caseId:cases[row.item%20].id, repeat:row.repeat, status:log.status,
         inputTokens:log.input_tokens, outputTokens:log.output_tokens,
         latencyMs:Number(log.ms), costUSD:Number(log.cost_usd)});
@@ -47,10 +50,11 @@ for (const [model,c] of catalog.entries()) {
     } : {provider:c.provider,model:c.model,version:c.version,duty,runs:0,qualified:false,status:"not evaluated"});
   }
 }
+assert.equal(new Set(receipts.filter(r => r.provider==="cpu").map(r => r.gatewayId)).size,240);
 writeFileSync("evals/results/receipts.jsonl",receipts.map(r=>JSON.stringify(r)).join("\n")+"\n");
 const report = {
   description:"Live synthetic trials. USD estimates use logged tokens and catalog prices. Latency includes logging. No customer data.",
-  cpuRoute:"Self-hosted llama.cpp via Cloudflare service binding. No external model fee. Infrastructure excluded.",
+  cpuRoute:"Managed AI Gateway custom provider, local llama.cpp classification and deterministic source parsing. No external model fee. Infrastructure excluded.",
   records,
 };
 writeFileSync("evals/results/live.json", JSON.stringify(report,null,2)+"\n");

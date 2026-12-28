@@ -1,17 +1,10 @@
-import {getLlama,LlamaChatSession} from "node-llama-cpp";
+import {getLlama,LlamaCompletion} from "node-llama-cpp";
 import {createHash} from "node:crypto";
 import {readFileSync} from "node:fs";
 import assert from "node:assert/strict";
 
 const llama=await getLlama({gpu:false,build:"never"});
-const grammar=await llama.createGrammar({grammar:String.raw`root ::= bill | brief | refusal
-refusal ::= "{\"kind\":\"refuse\",\"reason\":\"missing-source\"}"
-bill ::= "{\"kind\":\"bill\",\"amount\":" amount ",\"currency\":" currency ",\"due\":" date ",\"tool\":" tool "}"
-brief ::= "{\"kind\":\"brief\",\"balance\":" amount ",\"payroll\":" amount ",\"currency\":" currency ",\"date\":" date ",\"payrollCovered\":" ("true" | "false") ",\"tool\":" tool "}"
-tool ::= "{\"name\":\"" ("documents_read" | "bank_transactions") "\",\"arguments\":{\"ids\":[\"" [a-z0-9-]{1,32} "\"],\"asOf\":" date "}}"
-date ::= "\"" [0-9]{4} "-" [0-9]{2} "-" [0-9]{2} "\""
-amount ::= "0" | [1-9] [0-9]{0,10}
-currency ::= "\"PKR\"" | "\"AED\""`});
+const grammar=await llama.createGrammar({grammar:'root ::= " invoice" | " payroll" | " unavailable"'});
 const engines=new Map();
 for(const [id,sha] of [
   ["qwen","74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"],
@@ -40,9 +33,9 @@ while(idle<600){
   const {id,body}=await res.json();
   const sequence=engines.get(body.model.split("-")[0]);
   assert(sequence);
-  const session=new LlamaChatSession({contextSequence:sequence,systemPrompt:body.messages[0].content});
+  const session=new LlamaCompletion({contextSequence:sequence});
   const before=sequence.tokenMeter.getState();
-  const content=await session.prompt(body.messages[1].content,{grammar,temperature:0,maxTokens:150});
+  const content=await session.generateCompletion(body.messages[0].content+body.messages[1].content,{grammar,temperature:0,maxTokens:8});
   const delta=sequence.tokenMeter.diff(before);
   session.dispose();
   const reply={model:body.model,choices:[{message:{role:"assistant",content}}],

@@ -13,6 +13,7 @@ for (const model of process.argv.slice(2).map(Number)) {
     if (n % Number(process.env.SHARDS || 1) !== Number(process.env.SHARD || 0)) continue;
     const slot = {model,item,repeat,revision};
     if (!pending(prior, slot)) continue;
+    if (model >= 2) await new Promise(resolve => setTimeout(resolve, 1200));
     const res = await fetch("https://ambient-step-03-worker.aiagentixz.workers.dev/qualification", {
       method:"POST",redirect:"error",headers:{Authorization:"Bearer "+TRIAL_KEY,"Content-Type":"application/json"},
       body:JSON.stringify(slot),signal:AbortSignal.timeout(50000),

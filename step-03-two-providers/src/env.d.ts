@@ -37,7 +37,7 @@ interface Env {SOURCES:Fetcher; SUNRISE_KEY:string; CRESCENT_KEY:string; LAB_TES
 
 interface Env {
   AI?: Ai;
-  CPU?: Fetcher;
-  CPU_KEY?: string;
+  AI_ACCOUNT?: string;
+  AI_GATEWAY_TOKEN?: string;
   TRIAL_KEY?: string;
 }

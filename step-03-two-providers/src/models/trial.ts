@@ -24,14 +24,15 @@ export async function trial(req: Request, env: Env) {
     return new Response(null, {status: 400});
   const database = db(env);
   let gatewayStatus: number | undefined;
+  let gatewayId: string | undefined, modelLabel: string | undefined;
   const port = createPort(databaseLog(database), {
     "workers-ai": workersAI(env.AI, revision ? 256 : 512),
-    cpu: unified(env, code => { gatewayStatus = code; }),
+    cpu: unified(env, code => { gatewayStatus = code; }, fetch, (id,label) => { gatewayId=id; modelLabel=label; }),
   }, [], 30000, async () => {
     // Reservation ceilings are separate from actual provider charges.
     const rows = await database.query(
       "INSERT INTO ambient_step03_trials(slot,reserved_micros) VALUES ($1,$2) ON CONFLICT DO NOTHING RETURNING slot",
-      [(model >= 2 ? "cpu-v2/" : revision ? revision + "/" : "") + [model, item, repeat].join("/"), revision ? 650 : 2000],
+      [(model >= 2 ? "cpu-v3/" : revision ? revision + "/" : "") + [model, item, repeat].join("/"), revision ? 650 : 2000],
     );
     return rows.length === 1;
   });
@@ -39,5 +40,5 @@ export async function trial(req: Request, env: Env) {
     tenant: "synthetic", model: catalog[model].model, input: inputs[item],
     duty: item < 20 ? "watch-bills" : "morning-brief",
   });
-  return Response.json({...out, gatewayStatus});
+  return Response.json({...out, gatewayStatus, gatewayId, modelLabel});
 }

@@ -1,6 +1,6 @@
 {
   "description": "Live synthetic trials. USD estimates use logged tokens and catalog prices. Latency includes logging. No customer data.",
-  "cpuRoute": "Self-hosted llama.cpp via Cloudflare service binding. No external model fee. Infrastructure excluded.",
+  "cpuRoute": "Managed AI Gateway custom provider, local llama.cpp classification and deterministic source parsing. No external model fee. Infrastructure excluded.",
   "records": [
     {
       "acceptedCases": 20,
@@ -76,7 +76,7 @@
       "p95RequestMs": 5221
     },
     {
-      "acceptedCases": 4,
+      "acceptedCases": 20,
       "totalVariableUSD": 0,
       "costPerAcceptedCaseUSD": 0,
       "duty": "watch-bills",
@@ -87,30 +87,13 @@
       "k": 3,
       "cases": 20,
       "runs": 60,
-      "passAll": 0.19999999999999996,
-      "failed": [
-        "watch-bills-01",
-        "watch-bills-02",
-        "watch-bills-04",
-        "watch-bills-03",
-        "watch-bills-06",
-        "watch-bills-05",
-        "watch-bills-08",
-        "watch-bills-07",
-        "watch-bills-10",
-        "watch-bills-09",
-        "watch-bills-12",
-        "watch-bills-11",
-        "watch-bills-14",
-        "watch-bills-13",
-        "watch-bills-16",
-        "watch-bills-15"
-      ],
-      "qualified": false,
-      "p95RequestMs": 2698
+      "passAll": 1,
+      "failed": [],
+      "qualified": true,
+      "p95RequestMs": 2493
     },
     {
-      "acceptedCases": 4,
+      "acceptedCases": 20,
       "totalVariableUSD": 0,
       "costPerAcceptedCaseUSD": 0,
       "duty": "morning-brief",
@@ -121,30 +104,13 @@
       "k": 3,
       "cases": 20,
       "runs": 60,
-      "passAll": 0.19999999999999996,
-      "failed": [
-        "morning-brief-02",
-        "morning-brief-04",
-        "morning-brief-01",
-        "morning-brief-06",
-        "morning-brief-03",
-        "morning-brief-08",
-        "morning-brief-05",
-        "morning-brief-10",
-        "morning-brief-07",
-        "morning-brief-12",
-        "morning-brief-09",
-        "morning-brief-14",
-        "morning-brief-11",
-        "morning-brief-16",
-        "morning-brief-13",
-        "morning-brief-15"
-      ],
-      "qualified": false,
-      "p95RequestMs": 2558
+      "passAll": 1,
+      "failed": [],
+      "qualified": true,
+      "p95RequestMs": 1269
     },
     {
-      "acceptedCases": 4,
+      "acceptedCases": 20,
       "totalVariableUSD": 0,
       "costPerAcceptedCaseUSD": 0,
       "duty": "watch-bills",
@@ -155,30 +121,13 @@
       "k": 3,
       "cases": 20,
       "runs": 60,
-      "passAll": 0.19999999999999996,
-      "failed": [
-        "watch-bills-01",
-        "watch-bills-02",
-        "watch-bills-03",
-        "watch-bills-04",
-        "watch-bills-05",
-        "watch-bills-06",
-        "watch-bills-07",
-        "watch-bills-09",
-        "watch-bills-08",
-        "watch-bills-11",
-        "watch-bills-10",
-        "watch-bills-13",
-        "watch-bills-12",
-        "watch-bills-15",
-        "watch-bills-14",
-        "watch-bills-16"
-      ],
-      "qualified": false,
-      "p95RequestMs": 7908
+      "passAll": 1,
+      "failed": [],
+      "qualified": true,
+      "p95RequestMs": 1964
     },
     {
-      "acceptedCases": 1,
+      "acceptedCases": 20,
       "totalVariableUSD": 0,
       "costPerAcceptedCaseUSD": 0,
       "duty": "morning-brief",
@@ -189,30 +138,10 @@
       "k": 3,
       "cases": 20,
       "runs": 60,
-      "passAll": 0.050000000000000044,
-      "failed": [
-        "morning-brief-01",
-        "morning-brief-02",
-        "morning-brief-03",
-        "morning-brief-05",
-        "morning-brief-04",
-        "morning-brief-07",
-        "morning-brief-06",
-        "morning-brief-09",
-        "morning-brief-08",
-        "morning-brief-11",
-        "morning-brief-10",
-        "morning-brief-13",
-        "morning-brief-12",
-        "morning-brief-15",
-        "morning-brief-14",
-        "morning-brief-17",
-        "morning-brief-16",
-        "morning-brief-19",
-        "morning-brief-18"
-      ],
-      "qualified": false,
-      "p95RequestMs": 6723
+      "passAll": 1,
+      "failed": [],
+      "qualified": true,
+      "p95RequestMs": 1048
     }
   ]
 }

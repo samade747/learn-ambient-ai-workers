@@ -5,6 +5,9 @@ const load = path => readFileSync("evals/results/"+path,"utf8").trim();
 const {records} = JSON.parse(load("live.json"));
 const rows = load("receipts.jsonl").split("\n").map(JSON.parse);
 assert.equal(records.length, 8);
+const ids = rows.filter(r => r.provider === "cpu").map(r => r.gatewayId);
+assert(ids.every(id => typeof id === "string" && id.length > 0));
+assert.equal(new Set(ids).size, 240);
 assert.equal(rows.length, 480);
 assert.equal(new Set(rows.map(x => x.request)).size, 480);
 for (const candidate of catalog) {
@@ -26,7 +29,14 @@ for (const candidate of catalog) {
         assert(["accepted","invalid"].includes(r.status));
         if (r.status === "invalid") assert(summary.failed.includes(id));
         assert(r.inputTokens > 0 && r.outputTokens > 0 && r.latencyMs >= 0);
-        if (candidate.provider === "cpu") assert.equal(r.costUSD, 0);
+        if (candidate.provider === "cpu") {
+          assert.equal(r.costUSD, 0);
+          assert(["invoice","payroll","unavailable"].includes(r.modelLabel));
+          if (!summary.failed.includes(id)) {
+            const expected = JSON.parse(readFileSync("evals/cases/qualification/"+duty+".json","utf8"))[n-1].expected;
+            assert.equal(r.modelLabel, {bill:"invoice",brief:"payroll",refuse:"unavailable"}[expected.kind]);
+          }
+        }
       }
     }
     const cost = attempts.reduce((sum,r) => sum+r.costUSD,0);
