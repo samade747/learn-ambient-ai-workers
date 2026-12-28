@@ -52,3 +52,9 @@ Worker version 94e07dfd-975d-4520-bd4e-46156a8219bc computes payroll coverage fr
 [Retest results](evals/results/coverage-v2.json) compare the same 60 live Scout attempts before and after calculation. The raw model still failed 03, 06, 07 and 14. The Worker passed 20/20 cases across all three repeats. This qualifies the combined result only. No serving budget was enabled.
 
 For this retest scripts/trials.mjs used model index 1, TRIAL_REVISION=coverage-v2 and a separate private TRIAL_FILE. Score with scripts/score-coverage.mjs using that file and the verification DATABASE_URL. The 60 one-time reservations at 650 microdollars each add $0.039 to the original $0.96 ceiling. Scout output is capped at 256 tokens for the retest. The two scores share one estimated inference cost of $0.00654216.
+
+### Billing recheck
+
+A second live probe for each OpenAI model also returned 402. The four refused requests are recorded in live.json. Their Neon slots were archived under refused402/ after matching failed requests with no usage, leaving 120 pending slots per model. Archived rows are audit history, not active reservations. No model output was generated. The alternative Neon gateway catalog for this branch did not include either pinned GPT-5 model.
+
+After enabling billing, run scripts/trials.mjs with PROBE=1 and indices 2 and 3 using the original private TRIAL_FILE. Check both results before continuing without PROBE. The runner stops each model on a billing refusal or reservation denial. Review any new refusal in Neon before releasing its slot. Never release a timeout or an attempt with ambiguous usage. Successful responses are never retried.

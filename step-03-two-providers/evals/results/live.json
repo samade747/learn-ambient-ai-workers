@@ -10,6 +10,16 @@
       "model": "gpt-5-nano-2025-08-07",
       "http": 402,
       "requestId": "b7c1f73b-3883-4267-8177-73f073878f61"
+    },
+    {
+      "model": "gpt-5-mini-2025-08-07",
+      "http": 402,
+      "requestId": "49f43f75-ae44-4fd8-b53d-cecb7f41cb6c"
+    },
+    {
+      "model": "gpt-5-nano-2025-08-07",
+      "http": 402,
+      "requestId": "6b9ff68b-7b0d-4de5-b3c8-07be030fc0da"
     }
   ],
   "records": [

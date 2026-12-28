@@ -25,6 +25,7 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: npm ci --prefix sources --no-audit --no-fund
       - run: npm run typecheck
+      - run: node --test scripts/trial-policy.test.mjs
       - run: npm test
       - run: npm run regression
       - run: npm run report:qualification
