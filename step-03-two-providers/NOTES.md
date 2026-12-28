@@ -1,0 +1,19 @@
+# Step 03 · Two providers
+
+Started from merged Step 02 commit 89f7ee5beae96290ffd20e7e7bf96748c8e8c79c. Local Workers use ambient-step-03 names and fresh sandbox credentials. The Neon branch ambient-step-03 is a child of ambient-step-02. Inherited table names are retained for migration compatibility. No Step 03 deployment or paid inference has occurred. Earlier benchmark records are inherited regression evidence.
+
+## Decisions
+
+| Decision | Options | Who decided | Reason | Revisit |
+| --- | --- | --- | --- | --- |
+| Qualification by duty and exact model version | One replay per case or three independent runs per case with all required checks passing | Codex on the learner's explicit delegation | A single changed digit can make payroll unsafe. Require 20 or more cases per duty at k=3, exact amounts, dates, schema, tool arguments and refusal on missing evidence. | New model, prompt, tool contract or case version |
+
+Score bill watching and the morning brief separately. Any failed check, timeout or missing run blocks that model for the affected duty. A different duty remains eligible only with its own complete passing evidence. No fallback to an unqualified route. Recorded tests validate the checker only. No production qualification follows from fixture replays. A perfect pass^3 on these fixtures does not prove future reliability.
+
+## Scope
+
+Use Workers AI and OpenAI through AI Gateway. Live budget defaults to zero until approved. Verify catalog claims, versions and prices before live qualification. Keep provider keys out of the repository.
+
+## Baseline verification
+
+Both Workers built on Node 24. The baseline passed 58 tests with nine planned scenarios pending, plus 10 scorer checks. Run npm run qualification for the additional checker tests. The 40 synthetic cases exercise exact structured answers and missing evidence. The checker tests feed expected outputs and deliberately corrupt variants directly to the scorer. They establish no model performance. Provider adapters, live records and outbound request logging remain future work.
