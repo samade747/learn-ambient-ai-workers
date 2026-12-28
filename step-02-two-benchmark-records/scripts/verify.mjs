@@ -1,23 +1,23 @@
 import { neon } from "@neondatabase/serverless";
 import { response } from "../src/contracts/benchmarks.ts";
 
-export async function verify(assert, base, database, a, b, cases, index) {
+export async function verify(assert, base, database, a, b, cases, index, transport = fetch) {
   assert(a && b && a !== b && database);
   assert.equal(cases.length, 10);
   const sql = neon(database);
-async function request(path, key, body) {
-  const url = new URL(path, base);
-  assert.equal(url.origin, base);
-  return fetch(url, {
-    method: body ? "POST" : "GET",
-    redirect: "error",
-    signal: AbortSignal.timeout(15000),
-    headers: key
-      ? { Authorization: "Bearer " + key, "Content-Type": "application/json" }
-      : {},
-    body: body && JSON.stringify(body),
-  });
-}
+  async function request(path, key, body) {
+    const url = new URL(path, base);
+    assert.equal(url.origin, base);
+    return transport(url, {
+      method: body ? "POST" : "GET",
+      redirect: "error",
+      signal: AbortSignal.timeout(15000),
+      headers: key
+        ? { Authorization: "Bearer " + key, "Content-Type": "application/json" }
+        : {},
+      body: body && JSON.stringify(body),
+    });
+  }
 
   const first = { question: cases[0].question, at: cases[0].at };
   assert.equal((await request("/ask", null, first)).status, 401);
