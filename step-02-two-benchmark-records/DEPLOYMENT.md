@@ -20,3 +20,9 @@ These are synthetic, read-only question scenarios with recorded model plans. The
 5. Set WORKER_URL to the HTTPS ambient-step-02-worker workers.dev origin without a trailing slash. Supply the same two keys and the verification connection in DATABASE_URL. Run `npm run test:live`. The verifier checks 10 Sunrise answers, a Crescent answer, citation access, cross-tenant denial, spoofed identity, unauthenticated access, disabled debug controls and matching database receipts. It never prints credentials.
 
 The receipt records the computation before final budget and revocation checks. It proves computation, not delivery. Full answer text stays in the tenant Durable Object. This schema uses server-selected tenant IDs. It does not establish database row-level security. An unavailable database prevents an answered result.
+
+## GitHub Actions live verification
+
+On this fork the main branch runs the same cases via a dedicated Cloudflare verifier. Only the live job receives GitHub OIDC permission. The verifier checks signed claims for this repository, owner, workflow, event, branch and audience. It accepts only fixed case numbers and returns receipt IDs. No GitHub secrets or STEP02_LIVE variable are required.
+
+Install dependencies with npm ci in the Step 02 root and in verifier. From verifier run npx cf deploy --secrets-file <private-file> with the two tenant keys and the verification role's read-only DATABASE_URL. Keep this file outside Git. Redeploy after changing the shared verifier or cases.

@@ -55,25 +55,36 @@ jobs:
           check POST https://ambient-step-02-sources.aiagentixz.workers.dev/mcp 401
   live:
     needs: [regression, public-boundaries]
-    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/recovery/step-02' || github.ref == 'refs/heads/main') && vars.STEP02_LIVE == 'true'
+    if: github.repository == 'samade747/learn-ambient-ai-workers' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    permissions:
+      id-token: write
     runs-on: ubuntu-latest
     timeout-minutes: 8
-    environment: step-02-live
-    defaults:
-      run:
-        working-directory: step-02-two-benchmark-records
     steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 24
-      - run: npm ci --ignore-scripts --no-audit --no-fund
-      - name: Check existing deployment
-        run: npm run test:live
-        env:
-          WORKER_URL: https://ambient-step-02-worker.aiagentixz.workers.dev
-          SUNRISE_KEY: ${{ secrets.SUNRISE_KEY }}
-          CRESCENT_KEY: ${{ secrets.CRESCENT_KEY }}
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      - name: Verify both tenants and Neon receipts with GitHub OIDC
+        run: |
+          node --input-type=module <<'JS'
+          import assert from "node:assert/strict";
+          const base = "https://ambient-step-02-verifier.aiagentixz.workers.dev";
+          const url = new URL(process.env.ACTIONS_ID_TOKEN_REQUEST_URL);
+          url.searchParams.set("audience", base);
+          const token = await fetch(url, {
+            headers: {Authorization: "Bearer " + process.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN},
+            redirect: "error"
+          });
+          assert.equal(token.status, 200);
+          const {value} = await token.json();
+          assert.ok(value);
+          const ids = new Set();
+          for (let i = 0; i < 11; i++) {
+            const res = await fetch(base + "/" + i, {
+              method: "POST", redirect: "error", headers: {Authorization: "Bearer " + value}
+            });
+            assert.equal(res.status, 200, "Case " + i + " returned " + res.status);
+            const {id} = await res.json();
+            assert.match(id, /^[a-f0-9-]{36}$/);
+            ids.add(id);
+            console.log("Verified response and PostgreSQL receipt", i + 1, id);
+          }
+          assert.equal(ids.size, 11);
+          JS
