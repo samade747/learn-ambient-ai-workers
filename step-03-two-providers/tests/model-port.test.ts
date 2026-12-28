@@ -1,3 +1,4 @@
+import { runDuty } from "../src/models/duties";
 import { it, expect } from "vitest";
 import { bindings } from "./bindings";
 import { db } from "../src/db";
@@ -189,4 +190,21 @@ it("enforces the zero budget even with a passing record for the exact route", as
       .toBe("unqualified");
   }
   expect(calls).toBe(0);
+});
+
+it("routes internal duties by tenant and records refusals without credentials", async () => {
+  for (const [tenant, duty, provider] of [
+    ["sunrise", "watch-bills", "workers-ai"],
+    ["crescent", "morning-brief", "openai"],
+  ] as const) {
+    const worker = bindings.AP_WORKER.getByName(tenant);
+    const reply = await worker.evaluateDuty({ duty, input: "Synthetic fixture" });
+    expect(reply.status).toBe("unqualified");
+    expect(await db(bindings).query(
+      "SELECT tenant,duty,provider,status FROM ambient_step03_requests WHERE request_id=$1",
+      [reply.id],
+    )).toEqual([{ tenant, duty, provider, status: "unqualified" }]);
+    const override = { duty, input: "Synthetic fixture", model: "override" };
+    expect(() => runDuty(bindings, tenant, override)).toThrow();
+  }
 });

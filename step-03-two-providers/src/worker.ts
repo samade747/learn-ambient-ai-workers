@@ -1,3 +1,4 @@
+import { runDuty, type DutyRequest } from "./models/duties";
 import { ask, answer, budget } from "./level0";
 import type { z } from "zod";
 import { shared, price } from "./coordinator";
@@ -114,6 +115,9 @@ export class ApWorker extends DurableObject<Env> {
     this.sql.exec(
       "CREATE TABLE IF NOT EXISTS usage(model TEXT, input INTEGER, output INTEGER)",
     );
+  }
+  async evaluateDuty(input: DutyRequest) {
+    return runDuty(this.env, this.ctx.id.name, input);
   }
   async respond(input: z.infer<typeof ask>) {
     const tenant = this.ctx.id.name;
