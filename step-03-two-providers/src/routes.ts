@@ -1,3 +1,4 @@
+import { trial } from "./models/trial";
 import { ask, citation } from "./level0";
 import { identity } from "./contracts/identity";
 import { read } from "./mcp";
@@ -20,6 +21,7 @@ export default {
   },
   async fetch(req: Request, env: Env): Promise<Response> {
     const url = new URL(req.url);
+    if (url.pathname === "/qualification") return trial(req, env);
     if (url.pathname === "/ask" || url.pathname === "/source") {
       const tenant = identity(req, env);
       if (!tenant) return new Response(null, { status: 401 });

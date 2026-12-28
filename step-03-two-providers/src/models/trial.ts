@@ -1,0 +1,39 @@
+import { z } from "zod";
+import { db } from "../db";
+import { catalog } from "./catalog";
+import { workersAI, unified } from "./adapters";
+import { createPort, databaseLog } from "./port";
+import inputs from "./inputs.json";
+
+const slot = z.strictObject({
+  model: z.int().min(0).max(3),
+  item: z.int().min(0).max(39),
+  repeat: z.int().min(1).max(3),
+});
+
+export async function trial(req: Request, env: Env) {
+  if (!env.TRIAL_KEY || req.headers.get("Authorization") !== "Bearer " + env.TRIAL_KEY)
+    return new Response(null, { status: 401 });
+  if (!env.AI || !env.DATABASE_URL) return new Response(null, { status: 503 });
+  const parsed = slot.safeParse(req.method === "POST" ? await req.json().catch(() => null) : null);
+  if (!parsed.success) return new Response(null, { status: 400 });
+  const {model, item, repeat} = parsed.data;
+  const database = db(env);
+  let gatewayStatus: number | undefined;
+  const port = createPort(databaseLog(database), {
+    "workers-ai": workersAI(env.AI),
+    openai: unified(env.AI, code => { gatewayStatus = code; }),
+  }, [], 30000, async () => {
+    // 480 immutable slots x $0.002 = $0.96 maximum reservation.
+    const rows = await database.query(
+      "INSERT INTO ambient_step03_trials(slot,reserved_micros) VALUES ($1,2000) ON CONFLICT DO NOTHING RETURNING slot",
+      [[model, item, repeat].join("/")],
+    );
+    return rows.length === 1;
+  });
+  const out = await port.trial({
+    tenant: "synthetic", model: catalog[model].model, input: inputs[item],
+    duty: item < 20 ? "watch-bills" : "morning-brief",
+  });
+  return Response.json({...out, gatewayStatus});
+}

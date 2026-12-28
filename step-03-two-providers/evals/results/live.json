@@ -1,0 +1,126 @@
+{
+  "description": "Live synthetic trials. USD estimates use logged tokens and catalog prices. Latency includes logging. No customer data.",
+  "gatewayRefusals": [
+    {
+      "model": "gpt-5-mini-2025-08-07",
+      "http": 402,
+      "requestId": "8875f34e-0741-4086-a3b8-2ae1b93b35e9"
+    },
+    {
+      "model": "gpt-5-nano-2025-08-07",
+      "http": 402,
+      "requestId": "b7c1f73b-3883-4267-8177-73f073878f61"
+    }
+  ],
+  "records": [
+    {
+      "acceptedCases": 20,
+      "totalVariableUSD": 0.010336127999999997,
+      "costPerAcceptedCaseUSD": 0.0005168063999999998,
+      "duty": "watch-bills",
+      "provider": "workers-ai",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "version": "llama-3.3-70b-instruct-fp8-fast",
+      "evidence": "live",
+      "k": 3,
+      "cases": 20,
+      "runs": 60,
+      "passAll": 1,
+      "failed": [],
+      "qualified": true,
+      "p95RequestMs": 4150
+    },
+    {
+      "acceptedCases": 20,
+      "totalVariableUSD": 0.011932104000000002,
+      "costPerAcceptedCaseUSD": 0.0005966052000000001,
+      "duty": "morning-brief",
+      "provider": "workers-ai",
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "version": "llama-3.3-70b-instruct-fp8-fast",
+      "evidence": "live",
+      "k": 3,
+      "cases": 20,
+      "runs": 60,
+      "passAll": 1,
+      "failed": [],
+      "qualified": true,
+      "p95RequestMs": 3361
+    },
+    {
+      "acceptedCases": 20,
+      "totalVariableUSD": 0.005906639999999996,
+      "costPerAcceptedCaseUSD": 0.0002953319999999998,
+      "duty": "watch-bills",
+      "provider": "workers-ai",
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "version": "llama-4-scout-17b-16e-instruct",
+      "evidence": "live",
+      "k": 3,
+      "cases": 20,
+      "runs": 60,
+      "passAll": 1,
+      "failed": [],
+      "qualified": true,
+      "p95RequestMs": 6804
+    },
+    {
+      "acceptedCases": 16,
+      "totalVariableUSD": 0.006542160000000002,
+      "costPerAcceptedCaseUSD": 0.0004088850000000001,
+      "duty": "morning-brief",
+      "provider": "workers-ai",
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "version": "llama-4-scout-17b-16e-instruct",
+      "evidence": "live",
+      "k": 3,
+      "cases": 20,
+      "runs": 60,
+      "passAll": 0.8,
+      "failed": [
+        "morning-brief-03",
+        "morning-brief-06",
+        "morning-brief-07",
+        "morning-brief-14"
+      ],
+      "qualified": false,
+      "p95RequestMs": 5221
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-5-mini-2025-08-07",
+      "version": "2025-08-07",
+      "duty": "watch-bills",
+      "runs": 0,
+      "qualified": false,
+      "status": "not evaluated"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-5-mini-2025-08-07",
+      "version": "2025-08-07",
+      "duty": "morning-brief",
+      "runs": 0,
+      "qualified": false,
+      "status": "not evaluated"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-5-nano-2025-08-07",
+      "version": "2025-08-07",
+      "duty": "watch-bills",
+      "runs": 0,
+      "qualified": false,
+      "status": "not evaluated"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-5-nano-2025-08-07",
+      "version": "2025-08-07",
+      "duty": "morning-brief",
+      "runs": 0,
+      "qualified": false,
+      "status": "not evaluated"
+    }
+  ]
+}

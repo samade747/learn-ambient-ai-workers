@@ -11,6 +11,7 @@ export default defineConfig({
     entrypoint: "src/worker.ts",
     compatibilityDate: "2026-12-27",
     env: {
+      ...(process.env.STEP03_DEPLOY_AI === "yes" ? { AI: bindings.ai({}) } : {}),
       SOURCES: bindings.worker({ worker: "ambient-step-03-sources" }),
       INVOICES: bindings.queue({ name: "ambient-step-03-invoices" }),
       COORDINATOR: bindings.durableObject({

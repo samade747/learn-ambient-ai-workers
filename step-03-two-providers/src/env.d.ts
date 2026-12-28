@@ -36,7 +36,8 @@ interface DurableObjectNamespace<
 interface Env {SOURCES:Fetcher; SUNRISE_KEY:string; CRESCENT_KEY:string; LAB_TEST?:string}
 
 interface Env {
-  AI?: Parameters<typeof import("./models/adapters").workersAI>[0];
+  AI?: Ai;
+  TRIAL_KEY?: string;
   AI_ACCOUNT?: string;
   AI_GATEWAY_ID?: string;
   AI_GATEWAY_TOKEN?: string;

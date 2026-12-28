@@ -1,10 +1,13 @@
 import { z } from "zod";
-import { result } from "./qualify";
+
 import type { Adapter } from "./port";
 
 const system =
   "Read only the supplied synthetic source. Respond in JSON matching this schema. Use {kind:'refuse',reason:'missing-source'} when evidence is missing or inaccessible. " +
-  JSON.stringify(z.toJSONSchema(result));
+  'Use only one of these shapes. Substitute real numbers, dates, currency, citation ID and boolean. ' +
+  '{"kind":"bill","amount":123,"currency":"PKR","due":"YYYY-MM-DD","tool":{"name":"documents_read","arguments":{"ids":["citation-id"],"asOf":"YYYY-MM-DD"}}} or ' +
+  '{"kind":"brief","balance":123,"payroll":100,"currency":"PKR","date":"YYYY-MM-DD","payrollCovered":true,"tool":{"name":"bank_transactions","arguments":{"ids":["citation-id"],"asOf":"YYYY-MM-DD"}}} or ' +
+  '{"kind":"refuse","reason":"missing-source"}. Return JSON only, without markdown.';
 const messages = (input: string) => [
   { role: "system", content: system },
   { role: "user", content: input },
@@ -98,6 +101,30 @@ export function gateway(
           usage: tokens,
         })
         .parse(await response.json());
+      return decode(row.choices[0].message.content, row.usage);
+    },
+  };
+}
+
+export function unified(ai: Ai, onFailure: (code: number) => void): Adapter {
+  return {
+    evidence: "live",
+    async send(candidate, input, signal) {
+      if (candidate.provider !== "openai") throw Error("Provider mismatch");
+      const res = await ai.gateway("ambient-step-03").run({
+        provider: "openai", endpoint: "chat/completions", headers: {},
+        query: { model: candidate.model, messages: messages(input),
+          reasoning_effort: "minimal", max_completion_tokens: 512,
+          response_format: {type: "json_object"} },
+      }, {signal, gateway: {id:"ambient-step-03", skipCache: true}});
+      if (!res.ok) {
+        onFailure(res.status);
+        throw Error("Gateway refused");
+      }
+      const row = z.object({
+        choices: z.array(z.object({message: z.object({content:z.string()})})).min(1),
+        usage: tokens,
+      }).parse(await res.json());
       return decode(row.choices[0].message.content, row.usage);
     },
   };

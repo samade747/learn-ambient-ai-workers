@@ -69,8 +69,9 @@ export function createPort(
   adapters: Record<Candidate["provider"], Adapter>,
   records: RecordOfRun[],
   timeoutMs = 10000,
+  reserveTrial?: () => Promise<boolean>,
 ) {
-  async function run(req: Request, mode: "serve" | "replay"): Promise<Outcome> {
+  async function run(req: Request, mode: "serve" | "replay" | "trial"): Promise<Outcome> {
     const id = crypto.randomUUID();
     const c = catalog.find((m) => m.model === req.model);
     if (!c) return { status: "unqualified", id };
@@ -111,8 +112,10 @@ export function createPort(
         ))
     )
       return finish({ status: "unqualified" });
-    // Live execution is intentionally closed until a provider reservation ledger is funded.
-    if (evidence === "live" && (mode === "replay" || budgets[c.provider] === 0))
+    if (mode === "trial") {
+      if (evidence !== "live" || !reserveTrial || !(await reserveTrial()))
+        return finish({ status: "budget" });
+    } else if (evidence === "live" && (mode === "replay" || budgets[c.provider] === 0))
       return finish({ status: "budget" });
     const control = new AbortController();
     let timer: ReturnType<typeof setTimeout> | undefined;
@@ -155,6 +158,7 @@ export function createPort(
     );
   }
   return {
+    trial: (req: Request) => run(req, "trial"),
     serve: (req: Request) => run(req, "serve"),
     replay: (req: Request) => run(req, "replay"),
   };

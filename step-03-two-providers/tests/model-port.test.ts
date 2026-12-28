@@ -3,7 +3,7 @@ import { it, expect } from "vitest";
 import { bindings } from "./bindings";
 import { db } from "../src/db";
 import { catalog } from "../src/models/catalog";
-import { workersAI, gateway } from "../src/models/adapters";
+import { workersAI, gateway, unified } from "../src/models/adapters";
 import { createPort, databaseLog, type Adapter } from "../src/models/port";
 import { exercise, qualify } from "../src/models/qualify";
 import bills from "../evals/cases/qualification/watch-bills.json";
@@ -209,4 +209,54 @@ it("routes internal duties by tenant and records refusals without credentials", 
     const override = { duty, input: "Synthetic fixture", model: "override" };
     expect(() => runDuty(bindings, tenant, override)).toThrow();
   }
+});
+
+it("requires a successful reservation before a live trial can dispatch", async () => {
+  let calls = 0;
+  const adapter: Adapter = { evidence: "live", async send() {
+    calls++;
+    return {value: sample.expected, usage};
+  }};
+  const providers = {"workers-ai": adapter, openai: adapter};
+  const log = databaseLog(db(bindings));
+  expect((await createPort(log, providers, []).trial(req)).status).toBe("budget");
+  let reserved = false;
+  const p = createPort(log, providers, [], 2000, async () => {
+    if (reserved) return false;
+    reserved = true;
+    return true;
+  });
+  expect((await p.trial(req)).status).toBe("accepted");
+  expect((await p.trial(req)).status).toBe("budget");
+  expect(calls).toBe(1);
+});
+
+it("pins all 480 trial slots to input-only fixtures within the approved dollar", async () => {
+  const {default: inputs} = await import("../src/models/inputs.json");
+  expect(inputs).toEqual([...bills, ...briefs].map(c => c.input));
+  expect(inputs.length * 3 * catalog.length * 2000).toBe(960000);
+  for (const model of catalog) {
+    expect(model.inputUSDPerMillion * 2048 + model.outputUSDPerMillion * 512)
+      .toBeLessThan(2000);
+  }
+});
+
+it("reports gateway billing refusals separately from model output", async () => {
+  let status = 0;
+  const binding = {
+    gateway(id: string) {
+      expect(id).toBe("ambient-step-03");
+      return {
+        async run(request: {provider:string; headers:object}) {
+          expect(request.provider).toBe("openai");
+          expect(request.headers).toEqual({});
+          return new Response(null, {status:402});
+        },
+      };
+    },
+  } as unknown as Ai;
+  const adapter = unified(binding, code => { status = code; });
+  await expect(adapter.send(catalog[2], sample.input, new AbortController().signal))
+    .rejects.toThrow("Gateway refused");
+  expect(status).toBe(402);
 });
