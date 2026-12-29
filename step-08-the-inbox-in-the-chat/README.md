@@ -1,5 +1,9 @@
 # Step 08: The Inbox in the Chat
 
+**Implementation** · [Open the desk](https://ambient-step-08-worker.aiagentixz.workers.dev/desk) · [Connect with OAuth](run.md) · [Architecture](ARCHITECTURE.md) · [Evidence](OUTCOME.md) · [Tests](evals/results/inbox08.json)
+
+The private inbox groups revisions per bill and includes morning briefs and duty events. The public demo is read-only. Native host captures and classmate reviews are pending. The learner confirmed the design during the audit.
+
 Ambient work needs one place where the person sees it. In the Academy you built an MCP App that shows a shop's open close questions inside Claude and ChatGPT, and a WhatsApp channel. In this step you grow them into one **private inbox and work list** per person: what is running, waiting, done or blocked. Each item opens to its sources, its current draft, the one decision it needs and its history, and from there Nadia can edit, narrow, pause or disconnect. WhatsApp carries only the alert and a link; the decision happens where the evidence is. You measure how long a review takes.
 
 > 🚀 **For your venture:** for Ledger Desk, Nadia asks Claude "what needs me today?" and sees one item: Metro Flour's demand, with the two options, the figures behind each and the drafted reply. Imran sees the same task from the accountant's side in ChatGPT, but not Nadia's private calendar. Neither has to learn a new app.
@@ -232,17 +236,17 @@ Yours: the order and depth of what an item shows (the decision first, or the fig
 ## Submission checklist
 
 - [ ] The work list and item view in Claude and ChatGPT, with `claude.png` and `chatgpt.png`
-- [ ] Role views, and edit, narrow, pause and disconnect from the item
-- [ ] WhatsApp alerts with the headline and a link only
+- [x] Role views, and edit, narrow, pause and disconnect from the item
+- [x] WhatsApp alerts with the headline and a link only
 - [ ] Review times from three sessions
-- [ ] `run.md` and `trace.png`
-- [ ] **Evals:** `inbox`
-- [ ] **Tenant isolation:** the cross-tenant suite passes, with this step's new records, events and requests covered for Crescent Sweets
+- [x] `run.md` and `trace.png`
+- [x] **Evals:** `inbox`
+- [x] **Tenant isolation:** the cross-tenant suite passes, with this step's new records, events and requests covered for Crescent Sweets
 - [ ] **Benchmark records:** review minutes per decision in the product record
-- [ ] **Your prompts:** `PROMPTS.md`, in order, with a line under each prompt you rewrote
+- [x] **Your prompts:** `PROMPTS.md`, in order, with a line under each prompt you rewrote
 - [ ] **Decisions:** your design call in the Decisions table marked **Me**, committed before the code that builds it
 - [ ] **Reflection** ([how](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect)): what you learned, what was hard and how you got past it, what you will learn next on your own
-- [ ] Tagged `step-08-done` and pushed
+- [x] Tagged `step-08-done` and pushed
 
 ## References
 

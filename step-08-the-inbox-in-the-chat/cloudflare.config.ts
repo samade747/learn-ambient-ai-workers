@@ -11,6 +11,7 @@ export default defineConfig({
     entrypoint: "src/worker.ts",
     compatibilityDate: "2026-12-29",
     env: {
+      OAUTH_KV:bindings.kv({id:"0c61c3b2445f4f29ab8e2001d20affa8"}),
       TIMELINE:bindings.queue({name:"ambient-step-08-timeline"}),
       APPROVAL_WAIT:bindings.durableObject({worker,exportName:"ApprovalWait"}),
       ...(process.env.STEP08_DEPLOY_AI === "yes" ? { AI: bindings.ai({}) } : {}),

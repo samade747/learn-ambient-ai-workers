@@ -12,7 +12,7 @@ export const allowed = (v: unknown) =>
     .safeParse(v).success;
 export const mayWrite = (r: string) => r === "owner";
 export const keys = (off: string[], source: string) => !off.includes(source);
-const version = { seq: z.int().nonnegative(), rev: z.int().positive() };
+const version = { task: z.string().min(1).max(512), seq: z.int().nonnegative(), rev: z.int().positive() };
 export const action = z.union([
   z.strictObject({
     ...version,
@@ -66,6 +66,7 @@ export function project(
     options: body.options,
     withdrawal: body.withdrawal,
     bill: body.bill,
+    approvedRun: body.approvedRun, currency: body.currency, risk: body.risk,
   }));
   return {
     role,
@@ -84,4 +85,46 @@ export function project(
       },
     ],
   };
+}
+
+import type { State } from "../duties/index";
+export function groupBills(rows: any[]) {
+  const groups = new Map<string,any[]>();
+  for (const row of rows) {
+    if (!groups.has(row.task)) groups.set(row.task, []);
+    groups.get(row.task)!.push(row);
+  }
+  for (const revisions of groups.values()) revisions.sort((a,b)=>a.rev-b.rev);
+  return groups;
+}
+export function workList(role:string, groups:ReturnType<typeof groupBills>, data:State, note?:string, brief?:any) {
+  const items: any[] = [];
+  const blocked = !!data.disconnected?.length || data.current.bills?.status !== "active";
+  const visible = role==="owner" || role==="accountant";
+  function add(id:string,item:any) {
+    items.push(visible ? {...item,id} : {state:item.state,rev:item.rev,title:"Work item"});
+  }
+  for (const [task,rows] of groups) {
+    const last=rows.at(-1).body;
+    let parts:string[]=[];
+    try {const key=JSON.parse(task);if(Array.isArray(key))parts=key;}catch{/* non-invoice key */}
+    const supplier=last.supplier ?? parts[0], invoice=last.invoice ?? parts[1];
+    const title=[supplier,invoice].filter(Boolean).join(" · ") || "Supplier payment review";
+    const item=project(role,rows,data.reviews?.[task] ?? {},note,blocked).items[0];
+    add(task,{...item,title,kind:"bill"});
+  }
+  if (brief && role==="owner") add("brief",{kind:"brief",title:"Morning brief",state:"done",rev:1,
+    detail:brief.open, sources:brief.sources, figures:[
+      ["Opening balance",brief.balance],["Payroll",brief.payroll],["Invoice due "+brief.due,brief.invoice]
+    ],currency:brief.currency});
+  for(const t of data.tasks){
+    const e=data.seen[t.id.slice(t.duty.length+1)];
+    if(!e || e.source==="private" || (role!=="owner" && (e.source==="calendar" || t.duty==="brief")))continue;
+    const paused=data.current[t.duty]?.status!=="active" || data.disconnected?.includes(e.source);
+    add("event:"+t.id,{kind:"event",title:e.supplier+" · "+e.kind+" · "+e.id,rev:t.version,
+      state:e.answered?"done":paused?"blocked":t.delivery==="brief"?"running":"waiting",
+      detail:[e.date,e.text].filter(Boolean).join(" · "),sources:[e.source,e.id],
+      figures:e.amount===undefined?[]:[["Amount",e.amount]],currency:"PKR"});
+  }
+  return {role,items};
 }

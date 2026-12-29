@@ -33,6 +33,7 @@ jobs:
       - run: npm ci --prefix cpu --no-audit --no-fund
       - run: cd cpu && node_modules/.bin/vite build
       - run: npm test
+      - run: npm run report:inbox && git diff --exit-code -- evals/results/inbox08.json
       - run: npm run regression
       - run: npm run report:qualification
       - run: git diff --exit-code -- evals/results/qualification.json

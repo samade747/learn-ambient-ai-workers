@@ -6,7 +6,7 @@ import { identity } from "../contracts/identity";
 import { book } from "../duties/store";
 import { step, describeDuty } from "../duties/index";
 import { pkDay } from "../money/index";
-import { action, project, headline, mayWrite, keys } from "./policy";
+import { action, groupBills, workList, headline, mayWrite, keys } from "./policy";
 import { demoView } from "./demo";
 import widget from "./app.html?raw";
 
@@ -17,7 +17,7 @@ const headers = {
   "Referrer-Policy": "no-referrer",
   "X-Content-Type-Options": "nosniff",
 };
-function actor(req: Request, env: Env) {
+export function actor(req: Request, env: Env) {
   const org = identity(req, env);
   if (org) return { org, role: "owner" };
   const key = req.headers.get("authorization");
@@ -26,7 +26,7 @@ function actor(req: Request, env: Env) {
   if (env.VIEWER_KEY && key === "Bearer " + env.VIEWER_KEY)
     return { org: "sunrise", role: "viewer" };
 }
-export async function desk(req: Request, env: Env) {
+export async function desk(req: Request, env: Env, principal?: ReturnType<typeof actor>) {
   const path = new URL(req.url).pathname;
   if (path === "/desk")
     return new Response(widget, {
@@ -38,19 +38,24 @@ export async function desk(req: Request, env: Env) {
       },
     });
   if (path === "/demo/mcp") return serveMcp(req, demoView, "demo", "demo", false);
-  const who = actor(req, env);
+  const who = principal ?? actor(req, env);
   if (!who) return new Response(null, { status: 401, headers });
   if (!env.DATABASE_URL) return new Response(null, { status: 503 });
   const { org, role } = who;
   const store = book(env.DATABASE_URL, org);
   const history = archive(env.DATABASE_URL, org);
   async function call(input?: unknown) {
-    const rows = await history.list("eight-workers-ai-day");
+    const {bills:rows,brief} = await history.work("eight-workers-ai-day");
     let { seq, data } = await store.load();
-    const rev = rows.at(-1)?.rev;
+    const groups = groupBills(rows);
+    if (data.review && groups.size===1 && !data.reviews) {
+      data.reviews = { [rows[0].task]: data.review };
+      delete data.review;
+    }
     if (input !== undefined) {
       if (!mayWrite(role)) throw Error("Forbidden");
       const a = action.parse(input);
+      const rev=groups.get(a.task)?.at(-1)?.rev;
       if (!rev || a.seq !== seq || a.rev !== rev) throw Error("Stale");
       const now = pkDay(new Date().toISOString());
       const command = (text: string) =>
@@ -68,8 +73,10 @@ export async function desk(req: Request, env: Env) {
         else set.delete(a.source);
         data.disconnected = [...set];
       } else {
-        const previous = data.review?.rev === rev ? data.review : {};
-        data.review = {
+        data.reviews ??= {};
+        const saved=data.reviews[a.task];
+        const previous = saved?.rev === rev ? saved : {};
+        data.reviews[a.task] = {
           ...previous,
           rev,
           declined: a.op === "decline",
@@ -103,13 +110,7 @@ export async function desk(req: Request, env: Env) {
     }
     const bills = data.current.bills,
       pending = data.pending.bills;
-    const view = project(
-      role,
-      rows,
-      data.review ?? {},
-      note,
-      !!off.length || bills?.status !== "active",
-    );
+    const view = workList(role, groups, data, note, brief);
     return {
       ...view,
       company: org === "sunrise" ? "Sunrise Bakery" : "Crescent Sweets",

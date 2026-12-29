@@ -1,3 +1,5 @@
+import { oauthRoute } from "./inbox/oauth";
+import { actor } from "./inbox/index";
 import { desk } from "./inbox/index";
 import { alerts } from "./alerts/http";
 import { event } from "./duties/index";
@@ -42,8 +44,9 @@ export default {
     console.log(await cron(env, new Date(controller.scheduledTime)));
     await retryReviews(env);
   },
-  async fetch(req: Request, env: Env): Promise<Response> {
+  async fetch(req: Request, env: Env, ctx?: ExecutionContext): Promise<Response> {
     const url = new URL(req.url);
+    if(ctx && ((url.pathname==="/mcp" && !actor(req,env)) || ["/authorize","/token","/register"].includes(url.pathname) || url.pathname.startsWith("/.well-known/oauth-")))return oauthRoute(req,env,ctx);
     if (!(url.pathname === "/review" && url.searchParams.has("token")) && ["/demo/mcp", "/desk", "/review", "/whatsapp", "/mcp"].includes(url.pathname))
       return desk(req, env).catch(() => new Response(null, { status: 503 }));
     if (url.pathname === "/alerts")

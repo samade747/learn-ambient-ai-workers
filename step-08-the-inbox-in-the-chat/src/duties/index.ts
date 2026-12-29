@@ -61,6 +61,7 @@ export type Duty = ReturnType<typeof template>;
 export type State = {
   disconnected?: string[];
   review?: import("../inbox/policy").Review;
+  reviews?: Record<string, import("../inbox/policy").Review>;
   current: Record<string, Duty>;
   pending: Record<string, Duty>;
   declined: Record<string, string>;

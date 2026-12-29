@@ -222,6 +222,7 @@ export async function consume(env: Env, raw: unknown, now = Date.now()) {
         );
         const body = {
           ...draft,
+          supplier: invoice.supplier, invoice: invoice.invoice,
           request: p.id,
           version: bills.version,
           decision,

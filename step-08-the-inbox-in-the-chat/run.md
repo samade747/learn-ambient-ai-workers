@@ -1,13 +1,30 @@
 # Step 08 review desk
 
-Open https://ambient-step-08-worker.aiagentixz.workers.dev/desk with the synthetic owner's access key. Open MF-2291 and compare the two revisions before editing the draft. Reload to end the session. No payment or send operation is available.
+Open [the private desk](https://ambient-step-08-worker.aiagentixz.workers.dev/desk) and enter the synthetic workspace key. Select a bill to compare revisions. The brief and incoming duty events open separately. Reload to sign out. There is no payment or send operation.
 
-For an MCP Apps client with bearer header support, use the same origin at /mcp, request inbox and open the returned resource. Use separate connections for SUNRISE_KEY, ACCOUNTANT_KEY, VIEWER_KEY and CRESCENT_KEY. Never put keys in a URL. The status-only viewer gets no financial detail. The accountant has read access without the private note.
+## Connect ChatGPT or Claude
 
-Use Node 24. Run npm ci, npm ci --prefix sources, npm run typecheck, npm test, npm run evals and npm run regression. For the focused suite run npx vitest run tests/inbox.test.ts. Use a separate Neon branch with all migrations including 0011, distinct role keys and the Step 08 bindings in cloudflare.config.ts. Seed the Workers AI day before testing.
+Use `https://ambient-step-08-worker.aiagentixz.workers.dev/mcp` with OAuth and automatic discovery. Create a separate connection from the public demo. Verify the client and callback host, enter the key only on the Worker consent page, and allow access. Ask the client to open the private work list. An owner connection allows the client to see private calendar information and use the inbox controls. Use separate connections for each role. Direct MCP clients can still send the key in the Authorization bearer header.
 
-With the private Worker environment exported, run node scripts/inbox-live.mjs mcp and node scripts/inbox-live.mjs. On the synthetic deployment only, add the mutate argument to the second command to test edits, pause, resume, scope and disconnect. This writes real revisions and test events. Verify the duty is restored afterward. See OUTCOME.md for coverage.
+For a public preview use `https://ambient-step-08-worker.aiagentixz.workers.dev/demo/mcp` without authentication. It shows a static read-only example. No database connection or edit tool is available there.
 
-## Connector demo
+## Reproduce the checks
 
-For ChatGPT or Claude screenshot testing, configure https://ambient-step-08-worker.aiagentixz.workers.dev/demo/mcp with no authentication. Ask for the MF-2291 sample inbox. This public route serves a static read-only teaching example. It cannot read Neon, edit duties or verify private account integration. The original /mcp route still requires a bearer header.
+From the Step 08 directory with Node 24 run:
+
+```sh
+npm ci
+npm ci --prefix sources
+npm run typecheck
+npm test
+npm run evals
+npm run report:inbox
+npm run regression
+npm run build
+```
+
+Use a separate Neon branch with migrations through 0011 and unique credentials. On another deployment configure your own KV namespace, issuer, callback policy, source Worker, queues and URLs. The original synthetic deployment already has the reference day. Preserve its secrets with `STEP08_DEPLOY_AI=yes node_modules/.bin/cf deploy` after checking the target.
+
+With the private environment exported, run `node scripts/oauth-live.mjs`, `node scripts/inbox-live.mjs mcp` and `node scripts/inbox-live.mjs`. The OAuth test registers a client and stops before following the callback. Run `node scripts/inbox-live.mjs mutate` only on the active synthetic duty with no pending changes. It writes real test events and review history. Check the restored scope and sources afterward.
+
+For human benchmarking follow [the session protocol](NOTES.md). Divide the sum of three review times in seconds by 180 for mean minutes per decision.

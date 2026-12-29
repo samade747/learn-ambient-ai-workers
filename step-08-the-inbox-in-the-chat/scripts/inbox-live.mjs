@@ -34,10 +34,10 @@ if(process.argv[2]==='mcp'){
  process.exit()
 }
 const owner=await get(a),item=owner.items[0]
-assert.equal(owner.items.length,1)
+assert(owner.items.some(i=>i.kind==="brief"))
 assert.equal(item.history.length,2)
 assert(item.personal&&item.draft)
-const revision=s=>({seq:s.seq,rev:s.items[0].rev})
+const revision=s=>({seq:s.seq,task:s.items[0].id,rev:s.items[0].rev})
 const update=(s,x)=>api('/review',a,{...revision(s),...x})
 const other=await get(b)
 assert.deepEqual(other.items,[])
@@ -52,6 +52,9 @@ const alert=await api('/whatsapp')
 assert.deepEqual(alert,{title:'A decision is waiting in your private inbox',link:base+'/desk'})
 console.log('Owner, accountant, viewer, tenant, override, authorization, WhatsApp passed')
 if(process.argv[2]!=='mutate')process.exit()
+assert.equal(owner.duty,"active")
+assert.equal(owner.off.length,0)
+assert(!owner.pending)
 const text='<img src=x onerror=alert(1)>'
 let s=await update(owner,{op:'edit',text})
 assert.equal(s.items[0].draft,text)

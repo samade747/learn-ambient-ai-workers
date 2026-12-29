@@ -47,5 +47,12 @@ export function archive(url: string, org: string) {
     ]);
     return rows;
   }
-  return { save, list };
+  async function work(stream:string) {
+    const [,bills,briefs]=await sql.transaction([scope(),
+      sql.query("SELECT task,rev,body FROM intake.alert_revisions WHERE stream=$1 ORDER BY task,rev",[stream]),
+      sql.query("SELECT body FROM intake.drafts JOIN intake.inbox USING(org_id,id) WHERE stream=$1 AND task='brief' ORDER BY id DESC LIMIT 1",[stream])
+    ]);
+    return {bills,brief:briefs[0]?.body};
+  }
+  return { save, list, work };
 }

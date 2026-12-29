@@ -4,6 +4,7 @@ export function demoView() {
     company: "Sunrise Bakery · Sample data",
     role: "read-only demo",
     items: [{
+      id: "sample", kind:"bill",
       title: "Metro Flour · MF-2291",
       state: "waiting", rev: 2,
       draft: "Can we defer payment until Monday’s settlement clears?",
@@ -15,7 +16,7 @@ export function demoView() {
             {due:"2027-03-05",action:"Keep approved payment date",cutoff:"15:00"}
           ] },
         { rev: 2, bill: 8400000, cash: 15000000, reserve: 12000000,
-          withdrawal: true, sources: ["Sample repair receipt", "Sample payroll reserve"],
+          approvedRun:"2027-03-05", withdrawal: {reason:"Earlier options would breach payroll."}, sources: ["Sample repair receipt", "Sample payroll reserve"],
           options: [{due:"2027-03-08",action:"Ask for Monday",conditional:true,before:12500000,after:4100000}] }
       ]
     }]

@@ -1,4 +1,12 @@
-# Step 03 · Who can read what
+# Step 08 — Private inbox architecture
+
+The web desk and MCP Apps resource share a renderer. The public demo reads a fixed fixture. The private route uses OAuth or a bearer credential. The OAuth provider keeps consent and grants in a dedicated KV namespace. Tokens carry the authorized organization and role. The access key stays out of grant properties.
+
+The database scopes each transaction to one tenant. The work list groups all bill revisions by task, includes the private morning brief for its owner, and lists discovered duty events. Viewer projections omit identifiers and details. Personal calendar reads also check the person and connection state.
+
+Draft changes require the selected task, latest revision and duty sequence. A stale edit fails before commit. The next version contains separate reviews keyed by task. Scope and pause changes require confirmation. Source disconnection blocks subsequent reads and ingestion. The local reconciliation endpoint remains separate from private desk actions.
+
+## Inherited runtime and model boundaries
 
 A caller presents a sandbox bearer credential. The Worker maps it to one bakery and calls that bakery's Lab 34 ApWorker Durable Object. Missing, ambiguous and unknown credentials fail. No tool accepts a tenant argument. The object records a run and reserves the run cap with a per-tenant coordinator. Only a recorded plan is used for level 0. The worker executes its read requests through a private service binding and renders monetary decisions in code.
 
@@ -14,13 +22,10 @@ Only src/money/ computes amounts and dates for bill options. Only src/duties/ wr
 
 ## Step 06
 
-The sources Worker sends the signed timeline to ambient-step-06-timeline. The consumer validates the envelope before database access. Only src/triggers/dedupe.ts accesses intake.event_keys. The separate Step 04 public tables keep their historical records. Trigger runs, drafts and private inbox entries share a fenced transaction. The provider and replay scenario isolate synthetic experiments. Normal deliveries and their retries share the same stream. The event adapter for discovery submits to the queue, with no direct duty execution from HTTP.
+The sources Worker sends the signed timeline to ambient-step-08-timeline. The consumer validates the envelope before database access. The trigger store and the tenant-scoped inbox reader access intake.event_keys. The separate Step 04 public tables keep their historical records. Trigger runs, drafts and private inbox entries share a fenced transaction. The provider and replay scenario isolate synthetic experiments. Normal deliveries and their retries share the same stream. The event adapter for discovery submits to the queue, with no direct duty execution from HTTP.
 
 PiHarness.instrument supplies onWake. Use the fake clock only in tests. ApprovalWait persists its wait and a Durable Object alarm. The queue consumer has no in-memory polling loop.
 
 ## Step 07
 
 The signed queue uses duty-level interruption settings after model proposals. Only verified sources may establish material risk. The lab replay adapter requires a separate secret and cannot dispatch notifications. Labels and scoring remain outside the deployed bundle. Each alert revision commits with its task link and notification in Neon. The older inbox projection is a separate idempotent write.
-
-## Step 08
-The web client and MCP Apps iframe render the same role projection. The server resolves identity from credentials, loads archived revisions and tenant-scoped duties, and limits personal notes by person. Edits use revision and sequence checks. The signed reconciliation route retains its local-only guard. Alerts contain a fixed link to /desk. Source disconnect is checked during ingestion and on source reads.

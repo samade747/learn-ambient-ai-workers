@@ -11,7 +11,7 @@ const {
 } = process.env;
 assert(
   /^https:\/\/ambient-step-08-worker\.[a-z0-9-]+\.workers\.dev$/.test(base),
-  "Expected deployed Step 03 Worker origin",
+  "Expected deployed Step 08 Worker origin",
 );
 assert(a && b && a !== b && database, "Missing live bindings");
 const sql = neon(database);

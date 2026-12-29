@@ -51,18 +51,18 @@ it("viewer read only", () => expect(mayWrite("viewer")).toBe(false));
 it("accountant read only", () => expect(mayWrite("accountant")).toBe(false));
 it("no tenant override", () =>
   expect(
-    action.safeParse({ op: "pause", tenant: "sunrise", seq: 1, rev: 2 })
+    action.safeParse({ op: "pause", task:"bill", tenant: "sunrise", seq: 1, rev: 2 })
       .success,
   ).toBe(false));
 it("forged source", () =>
   expect(
-    action.safeParse({ op: "disconnect", source: "other", seq: 2, rev: 2 })
+    action.safeParse({ op: "disconnect", task:"bill", source: "other", seq: 2, rev: 2 })
       .success,
   ).toBe(false));
 it("disconnect blocks source", () =>
   expect(keys(["mail"], "mail")).toBe(false));
 it("no send", () =>
-  expect(action.safeParse({ op: "send", seq: 1, rev: 2 }).success).toBe(false));
+  expect(action.safeParse({ op: "send", task:"bill", seq: 1, rev: 2 }).success).toBe(false));
 
 import { desk } from "../src/inbox";
 it("offers only a synthetic read tool without bindings and keeps private MCP locked", async () => {
@@ -78,3 +78,53 @@ it("offers only a synthetic read tool without bindings and keeps private MCP loc
   expect(body).toContain('"name":"inbox"');
   expect(body).not.toContain("inbox_change");
 });
+
+import { callback } from "../src/inbox/oauth";
+import { empty } from "../src/duties";
+import { groupBills,workList } from "../src/inbox/policy";
+const second = JSON.stringify(["rice-mill","RM-17",1]);
+const groups = groupBills([rev[1],{...rev[0],task:second},rev[0]]);
+const sample = {...empty(),reviews:{bill:{rev:2,draft},[second]:{rev:1,draft:"Independent"}}};
+it("groups interleaved invoices in revision order",()=>{
+ expect(groups.get("bill")?.map(r=>r.rev)).toEqual([1,2]);
+});
+it("renders each supplier and keeps edits separate",()=>{
+ const {items}=workList("owner",groups,sample);
+ expect(items.map(i=>i.draft)).toEqual([draft,"Independent"]);
+ expect(items[1].title).toBe("rice-mill · RM-17");
+});
+it("does not reuse a prior revision draft",()=>{
+ expect(workList("owner",groups,{...sample,reviews:{bill:{rev:1,draft}}}).items[0].draft).toBe("");
+});
+it("viewer summaries have no task IDs, invoice numbers, drafts or amounts",()=>{
+ for(const i of workList("viewer",groups,sample).items)
+ expect(Object.keys(i).sort()).toEqual(["rev","state","title"]);
+});
+it("keeps the personal brief and calendar out of accountant results",()=>{
+ const view=workList("accountant",groups,sample,"personal",{open:"secret"});
+ expect(view.items.length).toBe(2);
+ expect(JSON.stringify(view)).not.toMatch(/personal|secret/);
+});
+it("includes quiet morning work without creating an interruption",()=>{
+ expect(workList("owner",new Map(),empty(),undefined,{open:"review",sources:[]}).items[0].kind).toBe("brief");
+});
+it("rejects missing item identity even on a valid revision",()=>{
+ expect(action.safeParse({op:"edit",text:"hello",seq:1,rev:2}).success).toBe(false);
+ expect(action.safeParse({op:"edit",text:"hello",seq:1,rev:2,task:second}).success).toBe(true);
+});
+it("keeps the private UI independent of the sample invoice",()=>{
+ expect(html).not.toMatch(/MF-2291|Metro Flour|items\[0\]/);
+});
+it("accepts only exact supported OAuth callbacks",()=>{
+ expect(callback("https://chatgpt.com/connector_platform_oauth_redirect")).toBe(true);
+ expect(callback("https://claude.ai/api/mcp/auth_callback")).toBe(true);
+ expect(callback("https://claude.ai.example.org/api/mcp/auth_callback")).toBe(false);
+ expect(callback("https://chatgpt.com/connector_platform_oauth_redirect?next=x")).toBe(false);
+});
+
+import roleCases from "../evals/cases/inbox/roles.json";
+for (const {role,field,visible} of roleCases)
+ it(role+" projection of "+field,()=>{
+  for(const item of workList(role,groups,sample,"private note").items)
+    expect(Object.hasOwn(item,field)).toBe(visible);
+ });

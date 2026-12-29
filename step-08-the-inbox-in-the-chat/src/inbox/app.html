@@ -8,7 +8,8 @@
 <script>
 'use strict'
 const el=id=>document.getElementById(id),view=el('view'),embedded=window.parent!==window
-let key='',state,serial=0,opened=false
+let key='',state,serial=0,opened=false,selected=null,started=0
+const timings=[]
 const pending=new Map()
 function add(parent,tag,text,cls){
  const n=document.createElement(tag);if(cls)n.className=cls
@@ -36,24 +37,49 @@ function render(data){
  for(const k of ['Waiting','Running','Blocked','Done'])add(nav,'span',k+'  '+data.items.filter(i=>i.state===k.toLowerCase()).length)
  }
  if(!data.items.length){add(view,'article','Your inbox is clear.');return}
- const i=data.items[0],box=add(view,'article'),meta=add(box,'div',null,'row')
+ if(opened && selected===null && data.items.length===1)selected=data.items.at(0).id
+ const active=data.items.find(i=>i.id===selected)
+ if(opened&&!active){opened=false;render(data);return}
+ if(!opened){
+ for(const item of data.items){
+ const card=add(view,'article')
+ add(card,'span',item.state,'tag')
+ add(card,'h2',item.title)
+ if(data.role==='viewer'){add(card,'p','Status only · Viewer access');continue}
+ const last=item.history?.at(-1)
+ if(last)add(card,'p',(last.currency||'PKR')+' '+(last.bill/100).toLocaleString('en-US')+' · '+(last.withdrawal?.reason||last.risk||'Review terms'))
+ btn(card,last?'Review decision →':'View details →',()=>{selected=item.id;started=performance.now();opened=true;render(state)},'primary')
+ }
+ return
+ }
+ const i=active,box=add(view,'article'),meta=add(box,'div',null,'row')
  add(meta,'span',i.state,'tag');add(meta,'small','Revision '+i.rev,'end')
  add(box,'h2',i.title)
- if(!i.history){add(box,'p','Status only · Viewer access','muted');return}
- const last=i.history.at(-1),money=n=>(n/100).toLocaleString('en-US')
- if(!opened){
- add(box,'p','Metro Flour · MF-2291 · PKR '+money(last.bill))
- add(box,'p',last.withdrawal?'Friday’s run would leave payroll short.':'Supplier terms changed.')
- btn(box,'Review decision →',()=>{opened=true;render(state)},'primary');return
+ if(data.role==='owner' && started){
+ const timer=add(box,'div',null,'row')
+ btn(timer,'Finish timed review',()=>{
+ const seconds=Math.round(performance.now()-started)/1000
+ timings.push(seconds)
+ started=0
+ timer.replaceChildren()
+ add(timer,'p','Review times in seconds · '+timings.join(' / ')+'. Record before leaving.')
+ })
  }
- add(box,'h1',last.withdrawal?'Ask Metro Flour for Monday?':'Review Metro Flour’s new terms')
- add(box,'p','MF-2291  ·  PKR '+money(last.bill)+'  ·  Approved for Friday, 5 March','muted')
+ if(!i.history){
+ add(box,'p',i.detail)
+ for(const [label,n] of i.figures)add(box,'p',label+' · '+i.currency+' '+n.toLocaleString('en-US'))
+ add(box,'small','Sources · '+i.sources.join(' · '))
+ return
+ }
+ const last=i.history.at(-1),money=n=>(n/100).toLocaleString('en-US')
+ add(box,'h1',last.withdrawal?'Request a later payment date?':'Review supplier terms')
+ add(box,'p',(last.currency||'PKR')+' '+money(last.bill)+(last.approvedRun?' · Approved run '+last.approvedRun:''),'muted')
  const metrics=add(box,'div',null,'metrics')
- for(const [label,n] of [['Cash · PKR',last.cash],['Payroll',last.reserve],['After payment',last.cash-last.bill]]){
+ for(const [label,n] of [['Cash · '+(last.currency||'PKR'),last.cash],['Payroll',last.reserve],['After payment',last.cash-last.bill]]){
  const block=add(metrics,'div',null,'metric');add(block,'small',label);add(block,'b',money(n))
  }
- if(last.withdrawal)add(box,'p','The oven repair reduced cash. Thursday and Friday were withdrawn. Friday’s approved run is unchanged and still needs your attention.','warn')
- for(const o of last.options)add(box,'p',o.conditional?'Only after Monday’s settlement clears · PKR '+money(o.before)+' available, '+money(o.after)+' after payment.':o.action+' · '+o.due+' before '+o.cutoff)
+ if(last.withdrawal)add(box,'p',last.withdrawal.reason || 'Earlier payment options were withdrawn.','warn')
+ for(const o of last.options)add(box,'p',o.conditional?o.due+' · Only after settlement clears · '+(last.currency||'PKR')+' '+money(o.before)+' available, '+money(o.after)+' after payment.':o.action+' · '+o.due+' before '+o.cutoff)
  add(box,'h2','Draft reply · Not sent')
  if(data.role==='owner'){
  const edit=add(box,'textarea');edit.value=i.draft;edit.maxLength=800;edit.setAttribute('aria-label','Draft reply')
@@ -65,7 +91,7 @@ function render(data){
  }else add(box,'p',i.draft)
  const history=add(box,'details');add(history,'summary','Evidence & revision history')
  for(const v of i.history){
- add(history,'p','Revision '+v.rev+' · PKR '+money(v.cash)+' cash · '+v.sources.join(' · '))
+ add(history,'p','Revision '+v.rev+' · '+(v.currency||'PKR')+' '+money(v.cash)+' cash · '+v.sources.join(' · '))
  for(const o of v.options)add(history,'small',o.due+' — '+o.action+' ')
  }
  for(const line of i.log)add(history,'p',line)
@@ -90,7 +116,7 @@ function render(data){
 }
 async function load(change){
  el('msg').textContent='Loading…'
- if(change)Object.assign(change,{seq:state.seq,rev:state.items[0].rev})
+ if(change)Object.assign(change,{seq:state.seq,task:selected,rev:state.items.find(i=>i.id===selected).rev})
  try{
  if(embedded){
  const r=await rpc('tools/call',{name:change?'inbox_change':'inbox',arguments:change?{change}:{}})
