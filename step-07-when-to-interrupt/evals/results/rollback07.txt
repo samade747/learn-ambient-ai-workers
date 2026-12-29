@@ -1,0 +1,8 @@
+Rolled back revision 1 at checkpoint 1
+Rolled back revision 1 at checkpoint 2
+Rolled back revision 1 at checkpoint 3
+Rolled back revision 2 at checkpoint 1
+Rolled back revision 2 at checkpoint 2
+Rolled back revision 2 at checkpoint 3
+cpu 39 trial receipts matched, two alerts on one task, Crescent isolation passed
+workers-ai 39 trial receipts matched, two alerts on one task, Crescent isolation passed

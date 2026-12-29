@@ -1,0 +1,66 @@
+{
+  "suite": "triggers",
+  "passed": 15,
+  "cases": [
+    {
+      "title": "scheduled 07:29",
+      "status": "passed"
+    },
+    {
+      "title": "scheduled 07:30",
+      "status": "passed"
+    },
+    {
+      "title": "scheduled 09:00",
+      "status": "passed"
+    },
+    {
+      "title": "already ran",
+      "status": "passed"
+    },
+    {
+      "title": "Dubai clock",
+      "status": "passed"
+    },
+    {
+      "title": "weekend",
+      "status": "passed"
+    },
+    {
+      "title": "quiet 21:00",
+      "status": "passed"
+    },
+    {
+      "title": "quiet 06:59",
+      "status": "passed"
+    },
+    {
+      "title": "quiet 07:00",
+      "status": "passed"
+    },
+    {
+      "title": "quiet 12:00",
+      "status": "passed"
+    },
+    {
+      "title": "tenant mismatch",
+      "status": "passed"
+    },
+    {
+      "title": "private brief",
+      "status": "passed"
+    },
+    {
+      "title": "Bilal",
+      "status": "passed"
+    },
+    {
+      "title": "a valid signature cannot override source ownership",
+      "status": "passed"
+    },
+    {
+      "title": "a changed envelope fails before database access",
+      "status": "passed"
+    }
+  ]
+}
