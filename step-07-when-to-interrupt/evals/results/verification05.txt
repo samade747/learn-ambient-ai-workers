@@ -1,0 +1,17 @@
+Owner, schedule, reminder, missing evidence, replay and privacy passed
+duties isolated
+duty_tasks isolated
+duty_versions isolated
+duty_requests isolated
+duty_events isolated
+Verified response and PostgreSQL receipt 1 4d5dc206-2f01-4657-acab-3f57259b67f0
+Verified response and PostgreSQL receipt 2 63759d67-7698-4a84-896f-d8dc229dc077
+Verified response and PostgreSQL receipt 3 8f033bf9-03e2-4897-93cc-9b44d1f2079f
+Verified response and PostgreSQL receipt 4 299e6278-2e0f-48a9-8759-d3a23ecc2826
+Verified response and PostgreSQL receipt 5 386b9bf6-9475-49a0-9274-d6623c9651c3
+Verified response and PostgreSQL receipt 6 55569d6d-e84e-410e-a75e-84620c1fc510
+Verified response and PostgreSQL receipt 7 3edd5129-664c-4e19-9e3d-c3f6286d4c2d
+Verified response and PostgreSQL receipt 8 bb2b4cb4-e564-4361-873a-617fcc32dd7d
+Verified response and PostgreSQL receipt 9 39ea7b41-adcc-4882-ad72-483818900d2b
+Verified response and PostgreSQL receipt 10 f1995c45-b85d-40e4-918f-7c42a131a0b4
+Verified response and PostgreSQL receipt 11 f793fd89-2516-4413-b19a-6ed0363bbc14
