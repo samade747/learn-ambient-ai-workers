@@ -12,3 +12,5 @@ Models: Workers AI Llama and independent CPU Qwen through Cloudflare AI Gateway
 
 A permanent preference could hide a newly useful option. If the exclusion leaves no safe option the owner must review the case. No supplier email can authorize a preference.
 Learner confirmed the 30-day exclusion before implementation. The original proposal is in 60e87be.
+
+See [run](run.md) and [verification](VERIFICATION.md). The learner's route, hours, independent oracle cases, defence video and reflection remain unrecorded.

@@ -1,0 +1,43 @@
+name: Step 09 reference day
+on:
+  push:
+    branches: [step-09/reference-day, main]
+    paths: ['step-09-the-reference-day-end-to-end/**', '.github/workflows/ambient-step-09.yml']
+  pull_request:
+    branches: [main]
+    paths: ['step-09-the-reference-day-end-to-end/**', '.github/workflows/ambient-step-09.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: step-09-the-reference-day-end-to-end
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm ci --no-audit --no-fund
+      - run: npm ci --prefix sources --no-audit --no-fund
+      - run: npm run typecheck
+      - run: node evals/safety.mjs && git diff --exit-code -- benchmarks/step04.json
+      - run: node evals/step06.mjs && git diff --exit-code -- benchmarks/step06.json
+      - run: sha256sum -c alerts.sha256 && node evals/step07.mjs && git diff --exit-code -- benchmarks/step07.json
+      - run: node --test scripts/check-trial-policy.mjs
+      - run: node --check cpu/runner/run.mjs
+      - run: npm ci --prefix cpu --no-audit --no-fund
+      - run: cd cpu && node_modules/.bin/vite build
+      - run: npm test
+      - run: npm run evals
+      - run: npm run report:inbox && git diff --exit-code -- evals/results/inbox08.json
+      - run: npm run report:memory && git diff --exit-code -- evals/results/memory09.json
+      - run: node scripts/reconcile-day.mjs && git diff --exit-code -- benchmarks/day09.json
+      - run: npm run regression
+      - run: npm run report:qualification
+      - run: git diff --exit-code -- evals/results/qualification.json
+      - run: npm run build

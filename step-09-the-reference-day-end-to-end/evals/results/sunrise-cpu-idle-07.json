@@ -1,0 +1,24 @@
+{
+  "events": [
+    {
+      "status": "done",
+      "total": 7
+    }
+  ],
+  "drafts": [],
+  "runs": [
+    {
+      "id": "42bcb5a7-3f1d-4ea8-b3cc-80bb0b8e6293",
+      "report": {
+        "runs": {},
+        "calls": 0,
+        "resume": null,
+        "claimed": 7,
+        "routine": 0,
+        "received": 7,
+        "duplicates": 0,
+        "scheduledChecks": 5
+      }
+    }
+  ]
+}

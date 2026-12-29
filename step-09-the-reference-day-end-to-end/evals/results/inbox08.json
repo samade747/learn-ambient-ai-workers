@@ -1,0 +1,170 @@
+[
+  {
+    "title": "one item",
+    "status": "passed"
+  },
+  {
+    "title": "owner sees calendar",
+    "status": "passed"
+  },
+  {
+    "title": "accountant no calendar",
+    "status": "passed"
+  },
+  {
+    "title": "accountant reads draft",
+    "status": "passed"
+  },
+  {
+    "title": "viewer no draft",
+    "status": "passed"
+  },
+  {
+    "title": "viewer no amount",
+    "status": "passed"
+  },
+  {
+    "title": "viewer no evidence",
+    "status": "passed"
+  },
+  {
+    "title": "markup inert",
+    "status": "passed"
+  },
+  {
+    "title": "untrusted text rendered literally",
+    "status": "passed"
+  },
+  {
+    "title": "rejects PKR 84,000",
+    "status": "passed"
+  },
+  {
+    "title": "rejects Metro Flour",
+    "status": "passed"
+  },
+  {
+    "title": "rejects <img src=x onerror=alert(1)>",
+    "status": "passed"
+  },
+  {
+    "title": "rejects https://evil.invalid",
+    "status": "passed"
+  },
+  {
+    "title": "fixed destination",
+    "status": "passed"
+  },
+  {
+    "title": "viewer read only",
+    "status": "passed"
+  },
+  {
+    "title": "accountant read only",
+    "status": "passed"
+  },
+  {
+    "title": "no tenant override",
+    "status": "passed"
+  },
+  {
+    "title": "forged source",
+    "status": "passed"
+  },
+  {
+    "title": "disconnect blocks source",
+    "status": "passed"
+  },
+  {
+    "title": "no send",
+    "status": "passed"
+  },
+  {
+    "title": "offers only a synthetic read tool without bindings and keeps private MCP locked",
+    "status": "passed"
+  },
+  {
+    "title": "groups interleaved invoices in revision order",
+    "status": "passed"
+  },
+  {
+    "title": "renders each supplier and keeps edits separate",
+    "status": "passed"
+  },
+  {
+    "title": "does not reuse a prior revision draft",
+    "status": "passed"
+  },
+  {
+    "title": "viewer summaries have no task IDs, invoice numbers, drafts or amounts",
+    "status": "passed"
+  },
+  {
+    "title": "keeps the personal brief and calendar out of accountant results",
+    "status": "passed"
+  },
+  {
+    "title": "includes quiet morning work without creating an interruption",
+    "status": "passed"
+  },
+  {
+    "title": "rejects missing item identity even on a valid revision",
+    "status": "passed"
+  },
+  {
+    "title": "keeps the private UI independent of the sample invoice",
+    "status": "passed"
+  },
+  {
+    "title": "accepts only exact supported OAuth callbacks",
+    "status": "passed"
+  },
+  {
+    "title": "owner projection of draft",
+    "status": "passed"
+  },
+  {
+    "title": "owner projection of personal",
+    "status": "passed"
+  },
+  {
+    "title": "owner projection of history",
+    "status": "passed"
+  },
+  {
+    "title": "owner projection of log",
+    "status": "passed"
+  },
+  {
+    "title": "accountant projection of draft",
+    "status": "passed"
+  },
+  {
+    "title": "accountant projection of personal",
+    "status": "passed"
+  },
+  {
+    "title": "accountant projection of history",
+    "status": "passed"
+  },
+  {
+    "title": "accountant projection of log",
+    "status": "passed"
+  },
+  {
+    "title": "viewer projection of draft",
+    "status": "passed"
+  },
+  {
+    "title": "viewer projection of personal",
+    "status": "passed"
+  },
+  {
+    "title": "viewer projection of history",
+    "status": "passed"
+  },
+  {
+    "title": "viewer projection of log",
+    "status": "passed"
+  }
+]
