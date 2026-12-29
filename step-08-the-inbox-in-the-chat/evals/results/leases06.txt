@@ -1,1 +1,0 @@
-PASS: live lease, expiry, stale writer, atomic rollback, retry, terminal state, tenant isolation
