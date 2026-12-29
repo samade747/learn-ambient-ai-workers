@@ -1,0 +1,95 @@
+{
+  "events": [
+    {
+      "status": "done",
+      "total": 59
+    }
+  ],
+  "drafts": [
+    {
+      "id": "release-workers-ai-outage:[\"metro-lahore\",\"MF-2291\",1]:bank-repair",
+      "task": "[\"metro-lahore\",\"MF-2291\",1]",
+      "body": {
+        "bill": 8400000,
+        "cash": 15000000,
+        "risk": "Cash on delivery",
+        "unit": "minor",
+        "status": "pending",
+        "options": [
+          {
+            "id": 3,
+            "due": "2027-03-08",
+            "after": 4100000,
+            "action": "Draft: Can we defer until settlement clears?",
+            "before": 12500000,
+            "cutoff": "15:00",
+            "conditional": true,
+            "payrollCovered": true
+          }
+        ],
+        "request": "bc9252d5-ccd8-4635-9ab2-4178fcb7fd82",
+        "reserve": 12000000,
+        "sources": [
+          "bank-open",
+          "bank-repair",
+          "payroll",
+          "close",
+          "forecast",
+          "run",
+          "mf-invoice",
+          "asif"
+        ],
+        "version": 4,
+        "currency": "PKR",
+        "withdrawal": {
+          "after": 6600000,
+          "reason": "Thursday and Friday would break payroll"
+        },
+        "approvedRun": "2027-03-05",
+        "reviewApprovedRun": true
+      },
+      "notify": true
+    },
+    {
+      "id": "release-workers-ai-outage:brief:2027-03-03T00:00:00+05:00",
+      "task": "brief",
+      "body": {
+        "due": "2027-03-05",
+        "fees": 0,
+        "open": "February close due Friday 5 March. Nadia to supply fuel receipt and explain cash withdrawal.",
+        "notify": false,
+        "balance": 210000,
+        "invoice": 84000,
+        "payroll": 120000,
+        "sources": [
+          "bank-open",
+          "mf-invoice",
+          "run",
+          "payroll",
+          "close",
+          "forecast"
+        ],
+        "currency": "PKR"
+      },
+      "notify": false
+    }
+  ],
+  "runs": [
+    {
+      "id": "a537438c-e155-4efa-a9f5-a0eaa81b4442",
+      "report": {
+        "runs": {
+          "bills": 1,
+          "brief": 1
+        },
+        "calls": 1,
+        "resume": null,
+        "claimed": 59,
+        "routine": 49,
+        "received": 119,
+        "duplicates": 60,
+        "scheduledChecks": 0
+      }
+    }
+  ]
+}

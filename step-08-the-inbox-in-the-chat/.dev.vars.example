@@ -1,0 +1,3 @@
+# Provision both sandbox Workers with matching, distinct local test credentials.
+SUNRISE_KEY=
+CRESCENT_KEY=
