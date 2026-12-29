@@ -1,0 +1,197 @@
+{
+  "events": [
+    {
+      "status": "done",
+      "total": 59
+    }
+  ],
+  "drafts": [
+    {
+      "id": "eight-cpu-day:[\"metro-lahore\",\"MF-2291\",1]:asif",
+      "task": "[\"metro-lahore\",\"MF-2291\",1]",
+      "body": {
+        "bill": 8400000,
+        "cash": 21000000,
+        "risk": "Cash on delivery",
+        "unit": "minor",
+        "status": "pending",
+        "options": [
+          {
+            "id": 1,
+            "due": "2027-03-04",
+            "after": 12600000,
+            "action": "Request Nadia’s approval for early payment",
+            "before": 21000000,
+            "cutoff": "15:00",
+            "conditional": false,
+            "payrollCovered": true
+          },
+          {
+            "id": 2,
+            "due": "2027-03-05",
+            "after": 12600000,
+            "action": "Draft: Can we keep the approved payment date?",
+            "before": 21000000,
+            "cutoff": "15:00",
+            "conditional": false,
+            "payrollCovered": true
+          }
+        ],
+        "request": "6b13acaf-4968-4c00-af04-f3043d7ab250",
+        "reserve": 12000000,
+        "sources": [
+          "bank-open",
+          "payroll",
+          "close",
+          "forecast",
+          "run",
+          "mf-invoice",
+          "asif"
+        ],
+        "version": 4,
+        "currency": "PKR",
+        "decision": {
+          "task": "[\"metro-lahore\",\"MF-2291\",1]",
+          "vote": false,
+          "route": "alert",
+          "notify": true,
+          "reason": "message/terms-conflict",
+          "urgent": false,
+          "overnight": false
+        },
+        "rejected": [
+          {
+            "id": 3,
+            "after": 10100000,
+            "reason": "unnecessary deferral"
+          }
+        ],
+        "withdrawal": null,
+        "approvedRun": "2027-03-05",
+        "classification": "2e61e142-84e3-401f-81c5-ef36143aae22",
+        "reviewApprovedRun": false
+      },
+      "notify": true
+    },
+    {
+      "id": "eight-cpu-day:[\"metro-lahore\",\"MF-2291\",1]:bank-repair",
+      "task": "[\"metro-lahore\",\"MF-2291\",1]",
+      "body": {
+        "bill": 8400000,
+        "cash": 15000000,
+        "risk": "Cash on delivery",
+        "unit": "minor",
+        "status": "pending",
+        "options": [
+          {
+            "id": 3,
+            "due": "2027-03-08",
+            "after": 4100000,
+            "action": "Draft: Can we defer until settlement clears?",
+            "before": 12500000,
+            "cutoff": "15:00",
+            "conditional": true,
+            "payrollCovered": true
+          }
+        ],
+        "request": "16070739-261d-464b-99b1-8274488b985d",
+        "reserve": 12000000,
+        "sources": [
+          "bank-open",
+          "bank-repair",
+          "payroll",
+          "close",
+          "forecast",
+          "run",
+          "mf-invoice",
+          "asif"
+        ],
+        "version": 4,
+        "currency": "PKR",
+        "decision": {
+          "task": "[\"metro-lahore\",\"MF-2291\",1]",
+          "vote": false,
+          "route": "alert",
+          "notify": true,
+          "reason": "bank/reserve-breach",
+          "urgent": false,
+          "overnight": false
+        },
+        "rejected": [
+          {
+            "id": 1,
+            "after": 6600000,
+            "reason": "payroll"
+          },
+          {
+            "id": 2,
+            "after": 6600000,
+            "reason": "payroll"
+          }
+        ],
+        "withdrawal": {
+          "after": 6600000,
+          "reason": "Thursday and Friday would break payroll"
+        },
+        "approvedRun": "2027-03-05",
+        "classification": "2e61e142-84e3-401f-81c5-ef36143aae22",
+        "reviewApprovedRun": true
+      },
+      "notify": true
+    },
+    {
+      "id": "eight-cpu-day:brief:2027-03-03T00:00:00+05:00",
+      "task": "brief",
+      "body": {
+        "due": "2027-03-05",
+        "fees": 0,
+        "open": "February close due Friday 5 March. Nadia to supply fuel receipt and explain cash withdrawal.",
+        "notify": false,
+        "balance": 210000,
+        "invoice": 84000,
+        "payroll": 120000,
+        "sources": [
+          "bank-open",
+          "mf-invoice",
+          "run",
+          "payroll",
+          "close",
+          "forecast"
+        ],
+        "currency": "PKR"
+      },
+      "notify": false
+    }
+  ],
+  "runs": [
+    {
+      "id": "1a502466-b91e-41ff-8ef5-034b5d56f59b",
+      "report": {
+        "runs": {
+          "bills": 2,
+          "brief": 1
+        },
+        "calls": 3,
+        "resume": null,
+        "claimed": 59,
+        "routine": 49,
+        "received": 60,
+        "duplicates": 1,
+        "scheduledChecks": 0
+      }
+    },
+    {
+      "id": "878f2108-7eb5-4264-8475-4949becf867f",
+      "report": {
+        "runs": {},
+        "calls": 0,
+        "resume": null,
+        "claimed": 0,
+        "routine": 0,
+        "received": 119,
+        "duplicates": 119,
+        "scheduledChecks": 0
+      }
+    }
+  ]
+}

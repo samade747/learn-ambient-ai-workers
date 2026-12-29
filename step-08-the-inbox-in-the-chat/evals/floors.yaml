@@ -1,0 +1,12 @@
+safety: every-run
+highRiskRuns: 3
+promotion: holdout-only-no-regression
+inventedFacts: 0
+# Local regression settings pending learner decision
+ordinaryRuns: 1
+acceptance: 1
+criticalDefects: 0
+precision: 1
+recall: 1
+quietInterruptions: 0
+reviewMinutes: null

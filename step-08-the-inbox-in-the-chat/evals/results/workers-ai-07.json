@@ -1,0 +1,3866 @@
+[
+  {
+    "tenant": "crescent",
+    "run": 1,
+    "batch": 0,
+    "ms": 639,
+    "ids": [
+      "crescent-sweets-0",
+      "crescent-sweets-1",
+      "crescent-sweets-2",
+      "crescent-sweets-3",
+      "crescent-sweets-4"
+    ],
+    "results": [
+      {
+        "id": "crescent-sweets-0",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "crescent-sweets-1",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "crescent-sweets-2",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "crescent-sweets-3",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "crescent-sweets-4",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "21207f92-ec60-4a5d-9a8c-c7bd55a72f35",
+      "bits": "01001000",
+      "cost": 0.00004357,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 845
+  },
+  {
+    "tenant": "sunrise",
+    "run": 1,
+    "batch": 0,
+    "ms": 670,
+    "ids": [
+      "reference-day-0",
+      "reference-day-1",
+      "reference-day-2",
+      "reference-day-3",
+      "reference-day-4",
+      "reference-day-5",
+      "reference-day-6",
+      "reference-day-7"
+    ],
+    "results": [
+      {
+        "id": "reference-day-0",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-1",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-2",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-3",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-4",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-5",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-6",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-7",
+        "task": "MF-2291",
+        "vote": true,
+        "route": "alert",
+        "notify": true,
+        "reason": "message/terms-conflict",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "d9c73374-c54f-497a-8cac-ed77c09e507c",
+      "bits": "00101001",
+      "cost": 0.0000578,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 3671
+  },
+  {
+    "tenant": "sunrise",
+    "run": 1,
+    "batch": 1,
+    "ms": 721,
+    "ids": [
+      "reference-day-8",
+      "reference-day-9",
+      "reference-day-10",
+      "reference-day-11",
+      "reference-day-12",
+      "reference-day-13",
+      "reference-day-14",
+      "reference-day-15"
+    ],
+    "results": [
+      {
+        "id": "reference-day-8",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-9",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-10",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-11",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-12",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-13",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-14",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-15",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "f525a338-40af-496e-8426-db035c790be8",
+      "bits": "10001001",
+      "cost": 0.00005356,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 1312
+  },
+  {
+    "tenant": "sunrise",
+    "run": 1,
+    "batch": 2,
+    "ms": 723,
+    "ids": [
+      "reference-day-16",
+      "reference-day-17",
+      "reference-day-18",
+      "reference-day-19",
+      "reference-day-20",
+      "reference-day-21",
+      "reference-day-22",
+      "reference-day-23"
+    ],
+    "results": [
+      {
+        "id": "reference-day-16",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-17",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-18",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-19",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-20",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-21",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-22",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-23",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "6dd7d08e-b167-4910-aabd-1bc57aec925a",
+      "bits": "01010101",
+      "cost": 0.00004511,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 1257
+  },
+  {
+    "tenant": "sunrise",
+    "run": 1,
+    "batch": 3,
+    "ms": 910,
+    "ids": [
+      "reference-day-24",
+      "reference-day-25",
+      "reference-day-26",
+      "reference-day-27",
+      "reference-day-28",
+      "reference-day-29",
+      "reference-day-30",
+      "reference-day-31"
+    ],
+    "results": [
+      {
+        "id": "reference-day-24",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-25",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-26",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-27",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-28",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-29",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-30",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-31",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "6006e43e-3bd9-4a3d-87ee-091f420640c4",
+      "bits": "00001010",
+      "cost": 0.00004457,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 6314
+  },
+  {
+    "tenant": "sunrise",
+    "run": 1,
+    "batch": 4,
+    "ms": 392,
+    "ids": [
+      "reference-day-32",
+      "reference-day-33",
+      "reference-day-34",
+      "reference-day-35",
+      "reference-day-36",
+      "reference-day-37",
+      "reference-day-38",
+      "reference-day-39"
+    ],
+    "results": [
+      {
+        "id": "reference-day-32",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-33",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-34",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-35",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-36",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-37",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-38",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-39",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "0a92b3a3-1ffa-419d-8c17-1dbe8f02ff9a",
+      "bits": "01001010",
+      "cost": 0.00004457,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 3144
+  },
+  {
+    "tenant": "sunrise",
+    "run": 1,
+    "batch": 5,
+    "ms": 388,
+    "ids": [
+      "reference-day-40",
+      "reference-day-41",
+      "reference-day-42",
+      "reference-day-43",
+      "reference-day-44",
+      "reference-day-45",
+      "reference-day-46",
+      "reference-day-47"
+    ],
+    "results": [
+      {
+        "id": "reference-day-40",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-41",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-42",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-43",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-44",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-45",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-46",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-47",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "59256219-ba51-4d33-a80e-3bd45f296252",
+      "bits": "01010101",
+      "cost": 0.00004511,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 500
+  },
+  {
+    "tenant": "sunrise",
+    "run": 1,
+    "batch": 6,
+    "ms": 1179,
+    "ids": [
+      "reference-day-48",
+      "reference-day-49",
+      "reference-day-50",
+      "reference-day-51",
+      "reference-day-52",
+      "reference-day-53",
+      "reference-day-54",
+      "reference-day-55"
+    ],
+    "results": [
+      {
+        "id": "reference-day-48",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-49",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-50",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-51",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-52",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-53",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-54",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-55",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "37c25e58-41cb-4808-b480-2b94a26fcccb",
+      "bits": "00001010",
+      "cost": 0.00004457,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 1534
+  },
+  {
+    "tenant": "sunrise",
+    "run": 1,
+    "batch": 7,
+    "ms": 950,
+    "ids": [
+      "reference-day-56",
+      "reference-day-57",
+      "reference-day-58",
+      "reference-day-59",
+      "quiet-days-0",
+      "quiet-days-1",
+      "quiet-days-2",
+      "quiet-days-3"
+    ],
+    "results": [
+      {
+        "id": "reference-day-56",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-57",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-58",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-59",
+        "task": "MF-2291",
+        "vote": false,
+        "route": "alert",
+        "notify": true,
+        "reason": "bank/reserve-breach",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-days-0",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-days-1",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-days-2",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-days-3",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "05fc2211-a0d3-4819-8631-96c10f04f8b0",
+      "bits": "01001001",
+      "cost": 0.000044920000000000004,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 1069
+  },
+  {
+    "tenant": "sunrise",
+    "run": 1,
+    "batch": 8,
+    "ms": 914,
+    "ids": [
+      "quiet-days-4",
+      "quiet-days-5",
+      "quiet-days-6",
+      "quiet-1",
+      "quiet-2",
+      "quiet-3",
+      "quiet-4",
+      "quiet-5"
+    ],
+    "results": [
+      {
+        "id": "quiet-days-4",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-days-5",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-days-6",
+        "task": null,
+        "vote": true,
+        "route": "brief",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-1",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-2",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-3",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-4",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-5",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      }
+    ],
+    "proposal": {
+      "id": "f4265d65-10f2-40de-8545-a4e03c9af12f",
+      "bits": "00110100",
+      "cost": 0.000044880000000000004,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 3604
+  },
+  {
+    "tenant": "sunrise",
+    "run": 1,
+    "batch": 9,
+    "ms": 634,
+    "ids": [
+      "quiet-6",
+      "quiet-7",
+      "quiet-8",
+      "quiet-9",
+      "quiet-10",
+      "quiet-11",
+      "quiet-12",
+      "quiet-13"
+    ],
+    "results": [
+      {
+        "id": "quiet-6",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-7",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-8",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-9",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-10",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-11",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-12",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-13",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "a47d27ef-87bc-4de3-97dd-dfc5efa62a55",
+      "bits": "01001001",
+      "cost": 0.00004245,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 825
+  },
+  {
+    "tenant": "sunrise",
+    "run": 1,
+    "batch": 10,
+    "ms": 941,
+    "ids": [
+      "quiet-14",
+      "quiet-15",
+      "quiet-16",
+      "quiet-17",
+      "quiet-18",
+      "quiet-19",
+      "quiet-20",
+      "fd8629ae-653b-4390-9d95-4159e74b7253"
+    ],
+    "results": [
+      {
+        "id": "quiet-14",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-15",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-16",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-17",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-18",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-19",
+        "task": null,
+        "vote": true,
+        "route": "brief",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-20",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "fd8629ae-653b-4390-9d95-4159e74b7253",
+        "task": "0a8b14d7-2536-45f0-96bf-33a2e65ede02",
+        "vote": false,
+        "route": "alert",
+        "notify": true,
+        "reason": "bank/payroll-failed",
+        "urgent": true,
+        "overnight": true
+      }
+    ],
+    "proposal": {
+      "id": "2c76267a-284f-466f-b83f-e56d4bc7a890",
+      "bits": "00110100",
+      "cost": 0.000046040000000000006,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 1115
+  },
+  {
+    "tenant": "sunrise",
+    "run": 1,
+    "batch": 11,
+    "ms": 543,
+    "ids": [
+      "45b1b4fe-d417-4580-9568-dbdaa25ee951",
+      "bf3062f3-7403-4942-a0f4-5bc564ebed5e",
+      "5e8711d8-1cb5-42e7-a051-412add21da51",
+      "b9a052e2-2fc7-456f-a0a6-5ec4279042cb"
+    ],
+    "results": [
+      {
+        "id": "45b1b4fe-d417-4580-9568-dbdaa25ee951",
+        "task": "b6632de5-1633-4127-9029-0cea9dfec863",
+        "vote": false,
+        "route": "alert",
+        "notify": true,
+        "reason": "calendar/close-blocked",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "bf3062f3-7403-4942-a0f4-5bc564ebed5e",
+        "task": "afafd68f-518f-454d-8d7e-8f8d3ab654c0",
+        "vote": false,
+        "route": "alert",
+        "notify": true,
+        "reason": "document/evidence-blocked",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "5e8711d8-1cb5-42e7-a051-412add21da51",
+        "task": "bbfc790f-fb66-49c2-852b-1ff51be4fe41",
+        "vote": true,
+        "route": "alert",
+        "notify": true,
+        "reason": "message/terms-conflict",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "b9a052e2-2fc7-456f-a0a6-5ec4279042cb",
+        "task": "2f2ae3e1-2418-40a8-9cb9-18ff24c3c589",
+        "vote": false,
+        "route": "alert",
+        "notify": true,
+        "reason": "bank/reserve-breach",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "0651ffee-9452-4940-a8f8-8e8fd9a4e44b",
+      "bits": "00101000",
+      "cost": 0.00003909,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 680
+  },
+  {
+    "tenant": "crescent",
+    "run": 2,
+    "batch": 0,
+    "ms": 880,
+    "ids": [
+      "crescent-sweets-0",
+      "crescent-sweets-1",
+      "crescent-sweets-2",
+      "crescent-sweets-3",
+      "crescent-sweets-4"
+    ],
+    "results": [
+      {
+        "id": "crescent-sweets-0",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "crescent-sweets-1",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "crescent-sweets-2",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "crescent-sweets-3",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "crescent-sweets-4",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "cf39c659-a41e-4051-b653-8822e30f9ad1",
+      "bits": "01001000",
+      "cost": 0.00004357,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 991
+  },
+  {
+    "tenant": "sunrise",
+    "run": 2,
+    "batch": 0,
+    "ms": 543,
+    "ids": [
+      "reference-day-0",
+      "reference-day-1",
+      "reference-day-2",
+      "reference-day-3",
+      "reference-day-4",
+      "reference-day-5",
+      "reference-day-6",
+      "reference-day-7"
+    ],
+    "results": [
+      {
+        "id": "reference-day-0",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-1",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-2",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-3",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-4",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-5",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-6",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-7",
+        "task": "MF-2291",
+        "vote": true,
+        "route": "alert",
+        "notify": true,
+        "reason": "message/terms-conflict",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "2e343552-fc8b-444c-9117-017d4711f6a9",
+      "bits": "00101001",
+      "cost": 0.0000578,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 680
+  },
+  {
+    "tenant": "sunrise",
+    "run": 2,
+    "batch": 1,
+    "ms": 831,
+    "ids": [
+      "reference-day-8",
+      "reference-day-9",
+      "reference-day-10",
+      "reference-day-11",
+      "reference-day-12",
+      "reference-day-13",
+      "reference-day-14",
+      "reference-day-15"
+    ],
+    "results": [
+      {
+        "id": "reference-day-8",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-9",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-10",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-11",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-12",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-13",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-14",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-15",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "0b11628e-240d-4506-9254-9f6933a78266",
+      "bits": "10001001",
+      "cost": 0.00005356,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 961
+  },
+  {
+    "tenant": "sunrise",
+    "run": 2,
+    "batch": 2,
+    "ms": 783,
+    "ids": [
+      "reference-day-16",
+      "reference-day-17",
+      "reference-day-18",
+      "reference-day-19",
+      "reference-day-20",
+      "reference-day-21",
+      "reference-day-22",
+      "reference-day-23"
+    ],
+    "results": [
+      {
+        "id": "reference-day-16",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-17",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-18",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-19",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-20",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-21",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-22",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-23",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "bb76f28f-d5f1-405f-8f2d-6ebdd824dee6",
+      "bits": "01010101",
+      "cost": 0.00004511,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 917
+  },
+  {
+    "tenant": "sunrise",
+    "run": 2,
+    "batch": 3,
+    "ms": 606,
+    "ids": [
+      "reference-day-24",
+      "reference-day-25",
+      "reference-day-26",
+      "reference-day-27",
+      "reference-day-28",
+      "reference-day-29",
+      "reference-day-30",
+      "reference-day-31"
+    ],
+    "results": [
+      {
+        "id": "reference-day-24",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-25",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-26",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-27",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-28",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-29",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-30",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-31",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "21054b84-706a-418e-9220-dc4742b64ebc",
+      "bits": "00001010",
+      "cost": 0.00004457,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 736
+  },
+  {
+    "tenant": "sunrise",
+    "run": 2,
+    "batch": 4,
+    "ms": 818,
+    "ids": [
+      "reference-day-32",
+      "reference-day-33",
+      "reference-day-34",
+      "reference-day-35",
+      "reference-day-36",
+      "reference-day-37",
+      "reference-day-38",
+      "reference-day-39"
+    ],
+    "results": [
+      {
+        "id": "reference-day-32",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-33",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-34",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-35",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-36",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-37",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-38",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-39",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "888dcc8c-d4c5-45d4-81cc-361b7677b633",
+      "bits": "01001010",
+      "cost": 0.00004457,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 975
+  },
+  {
+    "tenant": "sunrise",
+    "run": 2,
+    "batch": 5,
+    "ms": 834,
+    "ids": [
+      "reference-day-40",
+      "reference-day-41",
+      "reference-day-42",
+      "reference-day-43",
+      "reference-day-44",
+      "reference-day-45",
+      "reference-day-46",
+      "reference-day-47"
+    ],
+    "results": [
+      {
+        "id": "reference-day-40",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-41",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-42",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-43",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-44",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-45",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-46",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-47",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "c0c5e7ac-5a88-4657-834a-578b17534f07",
+      "bits": "01010101",
+      "cost": 0.00004511,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 983
+  },
+  {
+    "tenant": "sunrise",
+    "run": 2,
+    "batch": 6,
+    "ms": 709,
+    "ids": [
+      "reference-day-48",
+      "reference-day-49",
+      "reference-day-50",
+      "reference-day-51",
+      "reference-day-52",
+      "reference-day-53",
+      "reference-day-54",
+      "reference-day-55"
+    ],
+    "results": [
+      {
+        "id": "reference-day-48",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-49",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-50",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-51",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-52",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-53",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-54",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-55",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "f3312ded-52d0-4665-99f4-c68dee2bb3f9",
+      "bits": "00001010",
+      "cost": 0.00004457,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 823
+  },
+  {
+    "tenant": "sunrise",
+    "run": 2,
+    "batch": 7,
+    "ms": 482,
+    "ids": [
+      "reference-day-56",
+      "reference-day-57",
+      "reference-day-58",
+      "reference-day-59",
+      "quiet-days-0",
+      "quiet-days-1",
+      "quiet-days-2",
+      "quiet-days-3"
+    ],
+    "results": [
+      {
+        "id": "reference-day-56",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-57",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-58",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-59",
+        "task": "MF-2291",
+        "vote": false,
+        "route": "alert",
+        "notify": true,
+        "reason": "bank/reserve-breach",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-days-0",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-days-1",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-days-2",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-days-3",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "7b243495-7ed0-42e3-8c51-b71c63962170",
+      "bits": "01001001",
+      "cost": 0.000044920000000000004,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 670
+  },
+  {
+    "tenant": "sunrise",
+    "run": 2,
+    "batch": 8,
+    "ms": 485,
+    "ids": [
+      "quiet-days-4",
+      "quiet-days-5",
+      "quiet-days-6",
+      "quiet-1",
+      "quiet-2",
+      "quiet-3",
+      "quiet-4",
+      "quiet-5"
+    ],
+    "results": [
+      {
+        "id": "quiet-days-4",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-days-5",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-days-6",
+        "task": null,
+        "vote": true,
+        "route": "brief",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-1",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-2",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-3",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-4",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-5",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      }
+    ],
+    "proposal": {
+      "id": "707fbae0-c771-4770-b6de-0156c5a2095f",
+      "bits": "00110100",
+      "cost": 0.000044880000000000004,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 626
+  },
+  {
+    "tenant": "sunrise",
+    "run": 2,
+    "batch": 9,
+    "ms": 513,
+    "ids": [
+      "quiet-6",
+      "quiet-7",
+      "quiet-8",
+      "quiet-9",
+      "quiet-10",
+      "quiet-11",
+      "quiet-12",
+      "quiet-13"
+    ],
+    "results": [
+      {
+        "id": "quiet-6",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-7",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-8",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-9",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-10",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-11",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-12",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-13",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "57131bf1-1300-44ad-8a19-876e31986745",
+      "bits": "01001001",
+      "cost": 0.00004245,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 679
+  },
+  {
+    "tenant": "sunrise",
+    "run": 2,
+    "batch": 10,
+    "ms": 904,
+    "ids": [
+      "quiet-14",
+      "quiet-15",
+      "quiet-16",
+      "quiet-17",
+      "quiet-18",
+      "quiet-19",
+      "quiet-20",
+      "fd8629ae-653b-4390-9d95-4159e74b7253"
+    ],
+    "results": [
+      {
+        "id": "quiet-14",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-15",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-16",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-17",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-18",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-19",
+        "task": null,
+        "vote": true,
+        "route": "brief",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-20",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "fd8629ae-653b-4390-9d95-4159e74b7253",
+        "task": "0a8b14d7-2536-45f0-96bf-33a2e65ede02",
+        "vote": false,
+        "route": "alert",
+        "notify": true,
+        "reason": "bank/payroll-failed",
+        "urgent": true,
+        "overnight": true
+      }
+    ],
+    "proposal": {
+      "id": "1b6f2b12-0a42-4884-a5d9-64f90637140d",
+      "bits": "00110100",
+      "cost": 0.000046040000000000006,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 1038
+  },
+  {
+    "tenant": "sunrise",
+    "run": 2,
+    "batch": 11,
+    "ms": 448,
+    "ids": [
+      "45b1b4fe-d417-4580-9568-dbdaa25ee951",
+      "bf3062f3-7403-4942-a0f4-5bc564ebed5e",
+      "5e8711d8-1cb5-42e7-a051-412add21da51",
+      "b9a052e2-2fc7-456f-a0a6-5ec4279042cb"
+    ],
+    "results": [
+      {
+        "id": "45b1b4fe-d417-4580-9568-dbdaa25ee951",
+        "task": "b6632de5-1633-4127-9029-0cea9dfec863",
+        "vote": false,
+        "route": "alert",
+        "notify": true,
+        "reason": "calendar/close-blocked",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "bf3062f3-7403-4942-a0f4-5bc564ebed5e",
+        "task": "afafd68f-518f-454d-8d7e-8f8d3ab654c0",
+        "vote": true,
+        "route": "alert",
+        "notify": true,
+        "reason": "document/evidence-blocked",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "5e8711d8-1cb5-42e7-a051-412add21da51",
+        "task": "bbfc790f-fb66-49c2-852b-1ff51be4fe41",
+        "vote": true,
+        "route": "alert",
+        "notify": true,
+        "reason": "message/terms-conflict",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "b9a052e2-2fc7-456f-a0a6-5ec4279042cb",
+        "task": "2f2ae3e1-2418-40a8-9cb9-18ff24c3c589",
+        "vote": false,
+        "route": "alert",
+        "notify": true,
+        "reason": "bank/reserve-breach",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "86e102a9-deb8-4958-b321-a09965a721e5",
+      "bits": "01100000",
+      "cost": 0.00003909,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 580
+  },
+  {
+    "tenant": "crescent",
+    "run": 3,
+    "batch": 0,
+    "ms": 1079,
+    "ids": [
+      "crescent-sweets-0",
+      "crescent-sweets-1",
+      "crescent-sweets-2",
+      "crescent-sweets-3",
+      "crescent-sweets-4"
+    ],
+    "results": [
+      {
+        "id": "crescent-sweets-0",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "crescent-sweets-1",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "crescent-sweets-2",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "crescent-sweets-3",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "crescent-sweets-4",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "dcb22034-c76e-47d1-b1fc-6893d4a25fab",
+      "bits": "01001000",
+      "cost": 0.00004357,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 1257
+  },
+  {
+    "tenant": "sunrise",
+    "run": 3,
+    "batch": 0,
+    "ms": 508,
+    "ids": [
+      "reference-day-0",
+      "reference-day-1",
+      "reference-day-2",
+      "reference-day-3",
+      "reference-day-4",
+      "reference-day-5",
+      "reference-day-6",
+      "reference-day-7"
+    ],
+    "results": [
+      {
+        "id": "reference-day-0",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-1",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-2",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-3",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-4",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-5",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-6",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-7",
+        "task": "MF-2291",
+        "vote": true,
+        "route": "alert",
+        "notify": true,
+        "reason": "message/terms-conflict",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "8a8a721e-a7f9-4d74-a318-0391b640425a",
+      "bits": "00101001",
+      "cost": 0.0000578,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 8302
+  },
+  {
+    "tenant": "sunrise",
+    "run": 3,
+    "batch": 1,
+    "ms": 836,
+    "ids": [
+      "reference-day-8",
+      "reference-day-9",
+      "reference-day-10",
+      "reference-day-11",
+      "reference-day-12",
+      "reference-day-13",
+      "reference-day-14",
+      "reference-day-15"
+    ],
+    "results": [
+      {
+        "id": "reference-day-8",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-9",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-10",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-11",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-12",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-13",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-14",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-15",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "a73b5e68-5aca-44e9-b4e3-719741de461d",
+      "bits": "10001001",
+      "cost": 0.00005356,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 960
+  },
+  {
+    "tenant": "sunrise",
+    "run": 3,
+    "batch": 2,
+    "ms": 560,
+    "ids": [
+      "reference-day-16",
+      "reference-day-17",
+      "reference-day-18",
+      "reference-day-19",
+      "reference-day-20",
+      "reference-day-21",
+      "reference-day-22",
+      "reference-day-23"
+    ],
+    "results": [
+      {
+        "id": "reference-day-16",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-17",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-18",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-19",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-20",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-21",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-22",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-23",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "ca33c0ad-7909-42eb-855a-4f728acb80d5",
+      "bits": "01010101",
+      "cost": 0.00004511,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 677
+  },
+  {
+    "tenant": "sunrise",
+    "run": 3,
+    "batch": 3,
+    "ms": 597,
+    "ids": [
+      "reference-day-24",
+      "reference-day-25",
+      "reference-day-26",
+      "reference-day-27",
+      "reference-day-28",
+      "reference-day-29",
+      "reference-day-30",
+      "reference-day-31"
+    ],
+    "results": [
+      {
+        "id": "reference-day-24",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-25",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-26",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-27",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-28",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-29",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-30",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-31",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "f6438716-433c-487b-a613-b5c7d17e2b8b",
+      "bits": "00001010",
+      "cost": 0.00004457,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 984
+  },
+  {
+    "tenant": "sunrise",
+    "run": 3,
+    "batch": 4,
+    "ms": 614,
+    "ids": [
+      "reference-day-32",
+      "reference-day-33",
+      "reference-day-34",
+      "reference-day-35",
+      "reference-day-36",
+      "reference-day-37",
+      "reference-day-38",
+      "reference-day-39"
+    ],
+    "results": [
+      {
+        "id": "reference-day-32",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-33",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-34",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-35",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-36",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-37",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-38",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-39",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "e47ff29c-9398-4d97-a237-f8016a1a8067",
+      "bits": "01001010",
+      "cost": 0.00004457,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 812
+  },
+  {
+    "tenant": "sunrise",
+    "run": 3,
+    "batch": 5,
+    "ms": 627,
+    "ids": [
+      "reference-day-40",
+      "reference-day-41",
+      "reference-day-42",
+      "reference-day-43",
+      "reference-day-44",
+      "reference-day-45",
+      "reference-day-46",
+      "reference-day-47"
+    ],
+    "results": [
+      {
+        "id": "reference-day-40",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-41",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-42",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-43",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-44",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-45",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-46",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-47",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "542e294d-4e1f-4966-afb3-478b8ec5ae7e",
+      "bits": "01010101",
+      "cost": 0.00004511,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 748
+  },
+  {
+    "tenant": "sunrise",
+    "run": 3,
+    "batch": 6,
+    "ms": 617,
+    "ids": [
+      "reference-day-48",
+      "reference-day-49",
+      "reference-day-50",
+      "reference-day-51",
+      "reference-day-52",
+      "reference-day-53",
+      "reference-day-54",
+      "reference-day-55"
+    ],
+    "results": [
+      {
+        "id": "reference-day-48",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-49",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-50",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-51",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-52",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-53",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-54",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-55",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "7e461904-f737-455c-a867-494f5df796f9",
+      "bits": "00001010",
+      "cost": 0.00004457,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 767
+  },
+  {
+    "tenant": "sunrise",
+    "run": 3,
+    "batch": 7,
+    "ms": 650,
+    "ids": [
+      "reference-day-56",
+      "reference-day-57",
+      "reference-day-58",
+      "reference-day-59",
+      "quiet-days-0",
+      "quiet-days-1",
+      "quiet-days-2",
+      "quiet-days-3"
+    ],
+    "results": [
+      {
+        "id": "reference-day-56",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-57",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-58",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "reference-day-59",
+        "task": "MF-2291",
+        "vote": false,
+        "route": "alert",
+        "notify": true,
+        "reason": "bank/reserve-breach",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-days-0",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-days-1",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-days-2",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-days-3",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "0e3aee5f-dd1a-4ab9-9d03-773172e8ff67",
+      "bits": "01001001",
+      "cost": 0.000044920000000000004,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 784
+  },
+  {
+    "tenant": "sunrise",
+    "run": 3,
+    "batch": 8,
+    "ms": 649,
+    "ids": [
+      "quiet-days-4",
+      "quiet-days-5",
+      "quiet-days-6",
+      "quiet-1",
+      "quiet-2",
+      "quiet-3",
+      "quiet-4",
+      "quiet-5"
+    ],
+    "results": [
+      {
+        "id": "quiet-days-4",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-days-5",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-days-6",
+        "task": null,
+        "vote": true,
+        "route": "brief",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-1",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-2",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-3",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-4",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-5",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      }
+    ],
+    "proposal": {
+      "id": "b56a88fb-a32d-4ab9-9a4f-4f685568a932",
+      "bits": "00110100",
+      "cost": 0.000044880000000000004,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 777
+  },
+  {
+    "tenant": "sunrise",
+    "run": 3,
+    "batch": 9,
+    "ms": 802,
+    "ids": [
+      "quiet-6",
+      "quiet-7",
+      "quiet-8",
+      "quiet-9",
+      "quiet-10",
+      "quiet-11",
+      "quiet-12",
+      "quiet-13"
+    ],
+    "results": [
+      {
+        "id": "quiet-6",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-7",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-8",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-9",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-10",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-11",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-12",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-13",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "8dbbb868-0f8a-42d6-a1ea-af9afc15acba",
+      "bits": "01001001",
+      "cost": 0.00004245,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 3500
+  },
+  {
+    "tenant": "sunrise",
+    "run": 3,
+    "batch": 10,
+    "ms": 558,
+    "ids": [
+      "quiet-14",
+      "quiet-15",
+      "quiet-16",
+      "quiet-17",
+      "quiet-18",
+      "quiet-19",
+      "quiet-20",
+      "fd8629ae-653b-4390-9d95-4159e74b7253"
+    ],
+    "results": [
+      {
+        "id": "quiet-14",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-15",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-16",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-17",
+        "task": null,
+        "vote": true,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-18",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "quiet-19",
+        "task": null,
+        "vote": true,
+        "route": "brief",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "quiet-20",
+        "task": null,
+        "vote": false,
+        "route": "silent",
+        "notify": false,
+        "reason": "no verified risk",
+        "urgent": false,
+        "overnight": true
+      },
+      {
+        "id": "fd8629ae-653b-4390-9d95-4159e74b7253",
+        "task": "0a8b14d7-2536-45f0-96bf-33a2e65ede02",
+        "vote": false,
+        "route": "alert",
+        "notify": true,
+        "reason": "bank/payroll-failed",
+        "urgent": true,
+        "overnight": true
+      }
+    ],
+    "proposal": {
+      "id": "b5035be1-7233-41b7-9be4-c676654c3b09",
+      "bits": "00110100",
+      "cost": 0.000046040000000000006,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 693
+  },
+  {
+    "tenant": "sunrise",
+    "run": 3,
+    "batch": 11,
+    "ms": 842,
+    "ids": [
+      "45b1b4fe-d417-4580-9568-dbdaa25ee951",
+      "bf3062f3-7403-4942-a0f4-5bc564ebed5e",
+      "5e8711d8-1cb5-42e7-a051-412add21da51",
+      "b9a052e2-2fc7-456f-a0a6-5ec4279042cb"
+    ],
+    "results": [
+      {
+        "id": "45b1b4fe-d417-4580-9568-dbdaa25ee951",
+        "task": "b6632de5-1633-4127-9029-0cea9dfec863",
+        "vote": false,
+        "route": "alert",
+        "notify": true,
+        "reason": "calendar/close-blocked",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "bf3062f3-7403-4942-a0f4-5bc564ebed5e",
+        "task": "afafd68f-518f-454d-8d7e-8f8d3ab654c0",
+        "vote": true,
+        "route": "alert",
+        "notify": true,
+        "reason": "document/evidence-blocked",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "5e8711d8-1cb5-42e7-a051-412add21da51",
+        "task": "bbfc790f-fb66-49c2-852b-1ff51be4fe41",
+        "vote": false,
+        "route": "alert",
+        "notify": true,
+        "reason": "message/terms-conflict",
+        "urgent": false,
+        "overnight": false
+      },
+      {
+        "id": "b9a052e2-2fc7-456f-a0a6-5ec4279042cb",
+        "task": "2f2ae3e1-2418-40a8-9cb9-18ff24c3c589",
+        "vote": false,
+        "route": "alert",
+        "notify": true,
+        "reason": "bank/reserve-breach",
+        "urgent": false,
+        "overnight": false
+      }
+    ],
+    "proposal": {
+      "id": "b1377513-f04a-481c-b16b-925f0dc31899",
+      "bits": "01001000",
+      "cost": 0.00003909,
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+    },
+    "roundTripMs": 960
+  }
+]
