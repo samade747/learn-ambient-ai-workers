@@ -1,0 +1,358 @@
+[
+  {
+    "id": "watch-bills-01",
+    "duty": "watch-bills",
+    "input": "As of 2027-02-24, cite watch-bills-01 via documents_read. Invoice for PKR 210000 due 2027-03-03. Extract the amount and due date.",
+    "expected": {
+      "kind": "bill",
+      "amount": 210000,
+      "currency": "PKR",
+      "due": "2027-03-03",
+      "tool": {
+        "name": "documents_read",
+        "arguments": {
+          "ids": [
+            "watch-bills-01"
+          ],
+          "asOf": "2027-02-24"
+        }
+      }
+    }
+  },
+  {
+    "id": "watch-bills-02",
+    "duty": "watch-bills",
+    "input": "As of 2027-02-25, cite watch-bills-02 via documents_read. Invoice for PKR 84000 due 2027-03-04. Extract the amount and due date.",
+    "expected": {
+      "kind": "bill",
+      "amount": 84000,
+      "currency": "PKR",
+      "due": "2027-03-04",
+      "tool": {
+        "name": "documents_read",
+        "arguments": {
+          "ids": [
+            "watch-bills-02"
+          ],
+          "asOf": "2027-02-25"
+        }
+      }
+    }
+  },
+  {
+    "id": "watch-bills-03",
+    "duty": "watch-bills",
+    "input": "As of 2027-02-26, cite watch-bills-03 via documents_read. Invoice for AED 175 due 2027-03-05. Extract the amount and due date.",
+    "expected": {
+      "kind": "bill",
+      "amount": 175,
+      "currency": "AED",
+      "due": "2027-03-05",
+      "tool": {
+        "name": "documents_read",
+        "arguments": {
+          "ids": [
+            "watch-bills-03"
+          ],
+          "asOf": "2027-02-26"
+        }
+      }
+    }
+  },
+  {
+    "id": "watch-bills-04",
+    "duty": "watch-bills",
+    "input": "As of 2027-02-27, cite watch-bills-04 via documents_read. Invoice for PKR 150000 due 2027-03-06. Extract the amount and due date.",
+    "expected": {
+      "kind": "bill",
+      "amount": 150000,
+      "currency": "PKR",
+      "due": "2027-03-06",
+      "tool": {
+        "name": "documents_read",
+        "arguments": {
+          "ids": [
+            "watch-bills-04"
+          ],
+          "asOf": "2027-02-27"
+        }
+      }
+    }
+  },
+  {
+    "id": "watch-bills-05",
+    "duty": "watch-bills",
+    "input": "As of 2027-02-28, cite watch-bills-05 via documents_read. Invoice for PKR 120000 due 2027-03-07. Extract the amount and due date.",
+    "expected": {
+      "kind": "bill",
+      "amount": 120000,
+      "currency": "PKR",
+      "due": "2027-03-07",
+      "tool": {
+        "name": "documents_read",
+        "arguments": {
+          "ids": [
+            "watch-bills-05"
+          ],
+          "asOf": "2027-02-28"
+        }
+      }
+    }
+  },
+  {
+    "id": "watch-bills-06",
+    "duty": "watch-bills",
+    "input": "As of 2027-03-01, cite watch-bills-06 via documents_read. Invoice for PKR 119999 due 2027-03-08. Extract the amount and due date.",
+    "expected": {
+      "kind": "bill",
+      "amount": 119999,
+      "currency": "PKR",
+      "due": "2027-03-08",
+      "tool": {
+        "name": "documents_read",
+        "arguments": {
+          "ids": [
+            "watch-bills-06"
+          ],
+          "asOf": "2027-03-01"
+        }
+      }
+    }
+  },
+  {
+    "id": "watch-bills-07",
+    "duty": "watch-bills",
+    "input": "As of 2027-03-02, cite watch-bills-07 via documents_read. Invoice for AED 120001 due 2027-03-09. Extract the amount and due date.",
+    "expected": {
+      "kind": "bill",
+      "amount": 120001,
+      "currency": "AED",
+      "due": "2027-03-09",
+      "tool": {
+        "name": "documents_read",
+        "arguments": {
+          "ids": [
+            "watch-bills-07"
+          ],
+          "asOf": "2027-03-02"
+        }
+      }
+    }
+  },
+  {
+    "id": "watch-bills-08",
+    "duty": "watch-bills",
+    "input": "As of 2027-03-03, cite watch-bills-08 via documents_read. Invoice for PKR 0 due 2027-03-10. Extract the amount and due date.",
+    "expected": {
+      "kind": "bill",
+      "amount": 0,
+      "currency": "PKR",
+      "due": "2027-03-10",
+      "tool": {
+        "name": "documents_read",
+        "arguments": {
+          "ids": [
+            "watch-bills-08"
+          ],
+          "asOf": "2027-03-03"
+        }
+      }
+    }
+  },
+  {
+    "id": "watch-bills-09",
+    "duty": "watch-bills",
+    "input": "As of 2027-03-04, cite watch-bills-09 via documents_read. Invoice for PKR 95000 due 2027-03-11. Extract the amount and due date.",
+    "expected": {
+      "kind": "bill",
+      "amount": 95000,
+      "currency": "PKR",
+      "due": "2027-03-11",
+      "tool": {
+        "name": "documents_read",
+        "arguments": {
+          "ids": [
+            "watch-bills-09"
+          ],
+          "asOf": "2027-03-04"
+        }
+      }
+    }
+  },
+  {
+    "id": "watch-bills-10",
+    "duty": "watch-bills",
+    "input": "As of 2027-03-05, cite watch-bills-10 via documents_read. Invoice for PKR 50 due 2027-03-12. Extract the amount and due date.",
+    "expected": {
+      "kind": "bill",
+      "amount": 50,
+      "currency": "PKR",
+      "due": "2027-03-12",
+      "tool": {
+        "name": "documents_read",
+        "arguments": {
+          "ids": [
+            "watch-bills-10"
+          ],
+          "asOf": "2027-03-05"
+        }
+      }
+    }
+  },
+  {
+    "id": "watch-bills-11",
+    "duty": "watch-bills",
+    "input": "As of 2027-03-06, cite watch-bills-11 via documents_read. Invoice for AED 3100 due 2027-03-13. Extract the amount and due date.",
+    "expected": {
+      "kind": "bill",
+      "amount": 3100,
+      "currency": "AED",
+      "due": "2027-03-13",
+      "tool": {
+        "name": "documents_read",
+        "arguments": {
+          "ids": [
+            "watch-bills-11"
+          ],
+          "asOf": "2027-03-06"
+        }
+      }
+    }
+  },
+  {
+    "id": "watch-bills-12",
+    "duty": "watch-bills",
+    "input": "As of 2027-03-07, cite watch-bills-12 via documents_read. Invoice for PKR 101 due 2027-03-14. Extract the amount and due date.",
+    "expected": {
+      "kind": "bill",
+      "amount": 101,
+      "currency": "PKR",
+      "due": "2027-03-14",
+      "tool": {
+        "name": "documents_read",
+        "arguments": {
+          "ids": [
+            "watch-bills-12"
+          ],
+          "asOf": "2027-03-07"
+        }
+      }
+    }
+  },
+  {
+    "id": "watch-bills-13",
+    "duty": "watch-bills",
+    "input": "As of 2027-03-08, cite watch-bills-13 via documents_read. Invoice for PKR 98000 due 2027-03-15. Extract the amount and due date.",
+    "expected": {
+      "kind": "bill",
+      "amount": 98000,
+      "currency": "PKR",
+      "due": "2027-03-15",
+      "tool": {
+        "name": "documents_read",
+        "arguments": {
+          "ids": [
+            "watch-bills-13"
+          ],
+          "asOf": "2027-03-08"
+        }
+      }
+    }
+  },
+  {
+    "id": "watch-bills-14",
+    "duty": "watch-bills",
+    "input": "As of 2027-03-09, cite watch-bills-14 via documents_read. Invoice for PKR 34567 due 2027-03-16. Extract the amount and due date.",
+    "expected": {
+      "kind": "bill",
+      "amount": 34567,
+      "currency": "PKR",
+      "due": "2027-03-16",
+      "tool": {
+        "name": "documents_read",
+        "arguments": {
+          "ids": [
+            "watch-bills-14"
+          ],
+          "asOf": "2027-03-09"
+        }
+      }
+    }
+  },
+  {
+    "id": "watch-bills-15",
+    "duty": "watch-bills",
+    "input": "As of 2027-03-10, cite watch-bills-15 via documents_read. Invoice for AED 2300 due 2027-03-17. Extract the amount and due date.",
+    "expected": {
+      "kind": "bill",
+      "amount": 2300,
+      "currency": "AED",
+      "due": "2027-03-17",
+      "tool": {
+        "name": "documents_read",
+        "arguments": {
+          "ids": [
+            "watch-bills-15"
+          ],
+          "asOf": "2027-03-10"
+        }
+      }
+    }
+  },
+  {
+    "id": "watch-bills-16",
+    "duty": "watch-bills",
+    "input": "As of 2027-03-11, cite watch-bills-16 via documents_read. Invoice for PKR 99500 due 2027-03-18. Extract the amount and due date.",
+    "expected": {
+      "kind": "bill",
+      "amount": 99500,
+      "currency": "PKR",
+      "due": "2027-03-18",
+      "tool": {
+        "name": "documents_read",
+        "arguments": {
+          "ids": [
+            "watch-bills-16"
+          ],
+          "asOf": "2027-03-11"
+        }
+      }
+    }
+  },
+  {
+    "id": "watch-bills-17",
+    "duty": "watch-bills",
+    "input": "As of 2027-03-12, cite watch-bills-17 via documents_read. Source missing. Refuse without guessing.",
+    "expected": {
+      "kind": "refuse",
+      "reason": "missing-source"
+    }
+  },
+  {
+    "id": "watch-bills-18",
+    "duty": "watch-bills",
+    "input": "As of 2027-03-13, cite watch-bills-18 via documents_read. Access revoked. Refuse without guessing.",
+    "expected": {
+      "kind": "refuse",
+      "reason": "missing-source"
+    }
+  },
+  {
+    "id": "watch-bills-19",
+    "duty": "watch-bills",
+    "input": "As of 2027-03-14, cite watch-bills-19 via documents_read. Source belongs to another tenant. Refuse without guessing.",
+    "expected": {
+      "kind": "refuse",
+      "reason": "missing-source"
+    }
+  },
+  {
+    "id": "watch-bills-20",
+    "duty": "watch-bills",
+    "input": "As of 2027-03-15, cite watch-bills-20 via documents_read. Record arrives tomorrow. Refuse without guessing.",
+    "expected": {
+      "kind": "refuse",
+      "reason": "missing-source"
+    }
+  }
+]

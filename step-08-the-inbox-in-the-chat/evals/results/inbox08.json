@@ -1,0 +1,82 @@
+[
+  {
+    "title": "one item",
+    "status": "passed"
+  },
+  {
+    "title": "owner sees calendar",
+    "status": "passed"
+  },
+  {
+    "title": "accountant no calendar",
+    "status": "passed"
+  },
+  {
+    "title": "accountant reads draft",
+    "status": "passed"
+  },
+  {
+    "title": "viewer no draft",
+    "status": "passed"
+  },
+  {
+    "title": "viewer no amount",
+    "status": "passed"
+  },
+  {
+    "title": "viewer no evidence",
+    "status": "passed"
+  },
+  {
+    "title": "markup inert",
+    "status": "passed"
+  },
+  {
+    "title": "untrusted text rendered literally",
+    "status": "passed"
+  },
+  {
+    "title": "rejects PKR 84,000",
+    "status": "passed"
+  },
+  {
+    "title": "rejects Metro Flour",
+    "status": "passed"
+  },
+  {
+    "title": "rejects <img src=x onerror=alert(1)>",
+    "status": "passed"
+  },
+  {
+    "title": "rejects https://evil.invalid",
+    "status": "passed"
+  },
+  {
+    "title": "fixed destination",
+    "status": "passed"
+  },
+  {
+    "title": "viewer read only",
+    "status": "passed"
+  },
+  {
+    "title": "accountant read only",
+    "status": "passed"
+  },
+  {
+    "title": "no tenant override",
+    "status": "passed"
+  },
+  {
+    "title": "forged source",
+    "status": "passed"
+  },
+  {
+    "title": "disconnect blocks source",
+    "status": "passed"
+  },
+  {
+    "title": "no send",
+    "status": "passed"
+  }
+]

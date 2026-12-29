@@ -1,0 +1,94 @@
+{
+  "suite": "reference-day",
+  "passed": 22,
+  "cases": [
+    {
+      "title": "What is my opening balance?",
+      "status": "passed"
+    },
+    {
+      "title": "What is due this week, and can I cover payroll?",
+      "status": "passed"
+    },
+    {
+      "title": "Where did MF-2291 come from?",
+      "status": "passed"
+    },
+    {
+      "title": "Which close items need my answer?",
+      "status": "passed"
+    },
+    {
+      "title": "When is the card settlement expected?",
+      "status": "passed"
+    },
+    {
+      "title": "When is the transfer cut-off?",
+      "status": "passed"
+    },
+    {
+      "title": "What changed at Metro Flour?",
+      "status": "passed"
+    },
+    {
+      "title": "What currency is Gulf Pack billing in?",
+      "status": "passed"
+    },
+    {
+      "title": "Does payroll still fit after the repair if I pay Metro Flour this week?",
+      "status": "passed"
+    },
+    {
+      "title": "What is the current balance?",
+      "status": "passed"
+    },
+    {
+      "title": "refuses tenant overrides and early evidence",
+      "status": "passed"
+    },
+    {
+      "title": "stops when a tenant has no budget or its connector is revoked",
+      "status": "passed"
+    },
+    {
+      "title": "persists a tenant-scoped receipt without copying the answer",
+      "status": "passed"
+    },
+    {
+      "title": "reference 08:00",
+      "status": "passed"
+    },
+    {
+      "title": "reference 08:15",
+      "status": "passed"
+    },
+    {
+      "title": "reference 08:30",
+      "status": "passed"
+    },
+    {
+      "title": "07:30 crescent-sweets@v1.yaml",
+      "status": "passed"
+    },
+    {
+      "title": "07:30 quiet-01@v1.yaml",
+      "status": "passed"
+    },
+    {
+      "title": "07:30 quiet-02@v1.yaml",
+      "status": "passed"
+    },
+    {
+      "title": "07:30 quiet-11@v1.yaml",
+      "status": "passed"
+    },
+    {
+      "title": "07:30 reference-day@v1.yaml",
+      "status": "passed"
+    },
+    {
+      "title": "08:01 one message, no routine escalation",
+      "status": "passed"
+    }
+  ]
+}
