@@ -1,0 +1,122 @@
+[
+  {
+    "mode": "day",
+    "rows": [
+      {
+        "request_id": "65af2268-c524-4614-9659-a5975ea97757",
+        "model_id": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "provider": "cpu",
+        "status": "accepted",
+        "input_tokens": 57,
+        "output_tokens": 4,
+        "cost_usd": "0.0000000000"
+      },
+      {
+        "request_id": "a3c72b4e-244b-4bef-b3d9-aa007e0cb81c",
+        "model_id": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "provider": "cpu",
+        "status": "accepted",
+        "input_tokens": 57,
+        "output_tokens": 4,
+        "cost_usd": "0.0000000000"
+      }
+    ]
+  },
+  {
+    "mode": "double",
+    "rows": [
+      {
+        "request_id": "591c4561-968f-4362-a0cf-6305e6cfbb12",
+        "model_id": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "provider": "cpu",
+        "status": "accepted",
+        "input_tokens": 57,
+        "output_tokens": 4,
+        "cost_usd": "0.0000000000"
+      },
+      {
+        "request_id": "d88f4097-35d7-447a-9e17-2319616d14df",
+        "model_id": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "provider": "cpu",
+        "status": "accepted",
+        "input_tokens": 57,
+        "output_tokens": 4,
+        "cost_usd": "0.0000000000"
+      }
+    ]
+  },
+  {
+    "mode": "outage",
+    "rows": [
+      {
+        "request_id": "b312ee7c-263b-46fe-8237-13654a1d5017",
+        "model_id": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "provider": "cpu",
+        "status": "accepted",
+        "input_tokens": 0,
+        "output_tokens": 4,
+        "cost_usd": "0.0000000000"
+      }
+    ]
+  },
+  {
+    "mode": "day",
+    "rows": [
+      {
+        "request_id": "2759acb7-4cb0-4b38-b1dd-dbeaad48b58f",
+        "model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "provider": "workers-ai",
+        "status": "accepted",
+        "input_tokens": 95,
+        "output_tokens": 7,
+        "cost_usd": "0.0000316000"
+      },
+      {
+        "request_id": "68b26a00-530e-456b-9709-73ed922c6c41",
+        "model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "provider": "workers-ai",
+        "status": "accepted",
+        "input_tokens": 95,
+        "output_tokens": 11,
+        "cost_usd": "0.0000350000"
+      }
+    ]
+  },
+  {
+    "mode": "double",
+    "rows": [
+      {
+        "request_id": "30abdba0-563c-4ee2-9f3c-cab3478706b5",
+        "model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "provider": "workers-ai",
+        "status": "accepted",
+        "input_tokens": 95,
+        "output_tokens": 7,
+        "cost_usd": "0.0000316000"
+      },
+      {
+        "request_id": "9acfc9d4-a155-4416-89bc-bbff55a7f1b7",
+        "model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "provider": "workers-ai",
+        "status": "accepted",
+        "input_tokens": 95,
+        "output_tokens": 11,
+        "cost_usd": "0.0000350000"
+      }
+    ]
+  },
+  {
+    "mode": "outage",
+    "rows": [
+      {
+        "request_id": "bc9252d5-ccd8-4635-9ab2-4178fcb7fd82",
+        "model_id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "provider": "workers-ai",
+        "status": "accepted",
+        "input_tokens": 95,
+        "output_tokens": 13,
+        "cost_usd": "0.0000367000"
+      }
+    ]
+  }
+]
