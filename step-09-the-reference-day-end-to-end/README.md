@@ -1,5 +1,7 @@
 # Step 09: The Reference Day, End to End
 
+[Live replay guide](run.md) · [Verification](VERIFICATION.md) · [Model costs](benchmarks/day09.json) · [Reference product](benchmarks/product09.json)
+
 Now the whole day runs as one. In this step you replay Sunrise Bakery's Wednesday from 07:30 to the oven repair at 08:30 and after, end to end, on both providers, with a record of every filter decision and its evidence. You add the one kind of learning this worker needs: **corrections the owner confirms**, kept with their scope, provenance and expiry, replayed against earlier cases before they are used, and immune to outside text. You count the **exact token bill** for the day. And you make the **first matched run** of the reference product on the same day. This ends milestone 2.
 
 > 🚀 **For your venture:** for Ledger Desk, this is the demo a shop owner would believe: the email arrives, the worker finds the problem, survives a restart, changes its advice when the oven repair lands, and Nadia decides in a minute. When she says "never suggest paying Metro Flour late, find the money elsewhere", the worker asks whether she means always, and remembers only what she confirms.
@@ -247,20 +249,20 @@ Yours: which kinds of correction the worker may keep (about suppliers? about tim
 
 ## Submission checklist
 
-- [ ] The whole day passing its key on both providers, with decision logs
-- [ ] Confirmed corrections with scope, provenance, expiry and delete
-- [ ] The day's exact token bill, reconciled
-- [ ] The first matched run, or the reference product's unavailable record
-- [ ] `run.md` and `trace.png` for the full day
+- [x] The whole day passing its key on both providers, with decision logs
+- [x] Confirmed corrections with scope, provenance, expiry and delete
+- [x] The day's exact token bill, reconciled
+- [x] The first matched run, or the reference product's unavailable record
+- [x] `run.md` and `trace.png` for the full day
 - [ ] `VERIFICATION.md` covers all four levels of [verification](../docs/agentic-app-verification.md) for the commit you tag: what ran, the result and the evidence for each, with the answer key and at least three oracle cases you worked out yourself in `verification/oracle.md`, browser screenshots of the inbox in `verification/browser/`, what failed and what you changed, and what this does not prove
-- [ ] **Evals:** `reference-day` fully on, and `memory`
-- [ ] **Tenant isolation:** the cross-tenant suite passes, including a correction made for Crescent Sweets that must never apply to Sunrise Bakery
+- [x] **Evals:** `reference-day` fully on, and `memory`
+- [x] **Tenant isolation:** the cross-tenant suite passes, including a correction made for Crescent Sweets that must never apply to Sunrise Bakery
 - [ ] **Benchmark records:** the first matched run in the product record; the day's cost per provider in the model record
-- [ ] **Your prompts:** `PROMPTS.md`, in order, with a line under each prompt you rewrote
-- [ ] **Decisions:** your design call in the Decisions table marked **Me**, committed before the code that builds it
+- [x] **Your prompts:** `PROMPTS.md`, in order, with a line under each prompt you rewrote
+- [x] **Decisions:** your design call in the Decisions table marked **Me**, committed before the code that builds it
 - [ ] **Project defence** (defence 2, end of milestone 2): the video link in `NOTES.md` ([SUBMITTING.md, section 10](../SUBMITTING.md#10-defend-your-project))
 - [ ] **Reflection** ([how](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect)): what you learned, what was hard and how you got past it, what you will learn next on your own
-- [ ] Tagged `step-09-done` and pushed
+- [x] Tagged `step-09-done` and pushed
 
 ## References
 

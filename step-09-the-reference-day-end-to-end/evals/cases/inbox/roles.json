@@ -1,0 +1,14 @@
+[
+  {"role":"owner","field":"draft","visible":true},
+  {"role":"owner","field":"personal","visible":true},
+  {"role":"owner","field":"history","visible":true},
+  {"role":"owner","field":"log","visible":true},
+  {"role":"accountant","field":"draft","visible":true},
+  {"role":"accountant","field":"personal","visible":false},
+  {"role":"accountant","field":"history","visible":true},
+  {"role":"accountant","field":"log","visible":true},
+  {"role":"viewer","field":"draft","visible":false},
+  {"role":"viewer","field":"personal","visible":false},
+  {"role":"viewer","field":"history","visible":false},
+  {"role":"viewer","field":"log","visible":false}
+]

@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "provider": "cpu",
+      "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+      "dates": [
+        29,
+        29
+      ],
+      "resume": 16,
+      "isolation": 11,
+      "criticalDefects": 0
+    },
+    {
+      "provider": "workers-ai",
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "dates": [
+        29,
+        29
+      ],
+      "resume": 16,
+      "isolation": 11,
+      "criticalDefects": 0
+    }
+  ],
+  "product": {
+    "scope": "two reference-day decisions per provider",
+    "criticalDefects": 0
+  }
+}

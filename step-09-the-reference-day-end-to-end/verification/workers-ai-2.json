@@ -1,0 +1,295 @@
+{
+  "provider": "workers-ai",
+  "batch": "c3fdf109-9df3-4ce6-b6bc-a1406d93f20f",
+  "phases": [
+    {
+      "through": "07:30",
+      "id": "f8f4085e-c7b1-48f5-82d5-242d124cabb2",
+      "report": {
+        "runs": {
+          "brief": 1
+        },
+        "calls": 0,
+        "resume": null,
+        "claimed": 7,
+        "foreign": [],
+        "routine": 0,
+        "received": 7,
+        "duplicates": 0,
+        "scheduledChecks": 0
+      },
+      "notifications": 0
+    },
+    {
+      "through": "08:00",
+      "id": "c9858ccc-a14c-41fb-8b23-c0669bb7594c",
+      "report": {
+        "runs": {
+          "bills": 1
+        },
+        "calls": 2,
+        "resume": null,
+        "claimed": 1,
+        "foreign": [],
+        "routine": 0,
+        "received": 8,
+        "duplicates": 7,
+        "scheduledChecks": 0
+      },
+      "notifications": 1
+    },
+    {
+      "through": "08:01",
+      "id": "d782b36f-c32e-4d22-a67c-889b392e617e",
+      "report": {
+        "runs": {},
+        "calls": 0,
+        "resume": null,
+        "claimed": 49,
+        "foreign": [
+          {
+            "value": 735,
+            "currency": "AED"
+          }
+        ],
+        "routine": 49,
+        "received": 58,
+        "duplicates": 9,
+        "scheduledChecks": 0
+      },
+      "notifications": 1
+    },
+    {
+      "through": "08:15",
+      "id": "ef0eacd5-b0a7-4fdd-b85f-387caaa2d6df",
+      "report": {
+        "runs": {},
+        "calls": 0,
+        "resume": null,
+        "claimed": 1,
+        "foreign": [],
+        "routine": 0,
+        "received": 59,
+        "duplicates": 58,
+        "scheduledChecks": 0
+      },
+      "notifications": 1
+    },
+    {
+      "through": "08:30",
+      "id": "467f9979-fa65-41ff-a844-4a682c119c81",
+      "report": {
+        "runs": {
+          "bills": 1
+        },
+        "calls": 2,
+        "resume": null,
+        "claimed": 1,
+        "foreign": [],
+        "routine": 0,
+        "received": 60,
+        "duplicates": 59,
+        "scheduledChecks": 0
+      },
+      "notifications": 2
+    }
+  ],
+  "drafts": [
+    {
+      "id": "nine-workers-ai-day-c3fdf109-9df3-4ce6-b6bc-a1406d93f20f:[\"metro-lahore\",\"MF-2291\",1]:asif",
+      "task": "[\"metro-lahore\",\"MF-2291\",1]",
+      "body": {
+        "at": "2027-03-03T08:00:00+05:00",
+        "bill": 8400000,
+        "cash": 21000000,
+        "risk": "Cash on delivery",
+        "unit": "minor",
+        "status": "pending",
+        "invoice": "MF-2291",
+        "options": [
+          {
+            "id": 2,
+            "due": "2027-03-05",
+            "after": 12600000,
+            "action": "Draft: Can we keep the approved payment date?",
+            "before": 21000000,
+            "cutoff": "15:00",
+            "conditional": false,
+            "payrollCovered": true
+          },
+          {
+            "id": 1,
+            "due": "2027-03-04",
+            "after": 12600000,
+            "action": "Request Nadia’s approval for early payment",
+            "before": 21000000,
+            "cutoff": "15:00",
+            "conditional": false,
+            "payrollCovered": true
+          }
+        ],
+        "request": "1be59581-f453-4377-875c-4cb4e4f56cda",
+        "reserve": 12000000,
+        "sources": [
+          "bank-open",
+          "mf-invoice",
+          "run",
+          "payroll",
+          "close",
+          "forecast",
+          "asif"
+        ],
+        "version": 14,
+        "currency": "PKR",
+        "decision": {
+          "task": "[\"metro-lahore\",\"MF-2291\",1]",
+          "vote": true,
+          "route": "alert",
+          "notify": true,
+          "reason": "message/terms-conflict",
+          "urgent": false,
+          "overnight": false
+        },
+        "receipts": [
+          {
+            "id": "4efecfec-7474-481a-8e5c-1f08ba457450",
+            "cost": 0.00003975,
+            "input": 100,
+            "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+            "output": 15
+          },
+          {
+            "id": "1be59581-f453-4377-875c-4cb4e4f56cda",
+            "cost": 0.0000316,
+            "input": 95,
+            "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+            "output": 7
+          }
+        ],
+        "rejected": [
+          {
+            "id": 3,
+            "after": 10100000,
+            "reason": "unnecessary deferral"
+          }
+        ],
+        "supplier": "metro-lahore",
+        "withdrawal": null,
+        "approvedRun": "2027-03-05",
+        "excludedEarly": false,
+        "classification": "4efecfec-7474-481a-8e5c-1f08ba457450",
+        "reviewApprovedRun": false
+      },
+      "notify": true
+    },
+    {
+      "id": "nine-workers-ai-day-c3fdf109-9df3-4ce6-b6bc-a1406d93f20f:[\"metro-lahore\",\"MF-2291\",1]:bank-repair",
+      "task": "[\"metro-lahore\",\"MF-2291\",1]",
+      "body": {
+        "at": "2027-03-03T08:30:00+05:00",
+        "bill": 8400000,
+        "cash": 15000000,
+        "risk": "Cash on delivery",
+        "unit": "minor",
+        "status": "pending",
+        "invoice": "MF-2291",
+        "options": [
+          {
+            "id": 3,
+            "due": "2027-03-08",
+            "after": 4100000,
+            "action": "Draft: Could we pay on 2027-03-08?",
+            "before": 12500000,
+            "cutoff": "15:00",
+            "conditional": true,
+            "payrollCovered": true
+          }
+        ],
+        "request": "34c56f3a-6b0b-446c-98f4-f723c900874b",
+        "reserve": 12000000,
+        "sources": [
+          "bank-open",
+          "mf-invoice",
+          "run",
+          "payroll",
+          "close",
+          "forecast",
+          "asif",
+          "bank-repair"
+        ],
+        "version": 14,
+        "currency": "PKR",
+        "decision": {
+          "task": "[\"metro-lahore\",\"MF-2291\",1]",
+          "vote": true,
+          "route": "alert",
+          "notify": true,
+          "reason": "bank/reserve-breach",
+          "urgent": false,
+          "overnight": false
+        },
+        "receipts": [
+          {
+            "id": "a1eb6916-bd5c-4131-9395-1368c3329a6a",
+            "cost": 0.00003547,
+            "input": 81,
+            "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+            "output": 16
+          },
+          {
+            "id": "34c56f3a-6b0b-446c-98f4-f723c900874b",
+            "cost": 0.000035850000000000004,
+            "input": 95,
+            "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+            "output": 12
+          }
+        ],
+        "rejected": [
+          {
+            "id": 2,
+            "after": 6600000,
+            "reason": "payroll"
+          },
+          {
+            "id": 1,
+            "after": 6600000,
+            "reason": "payroll"
+          }
+        ],
+        "supplier": "metro-lahore",
+        "withdrawal": {
+          "after": 6600000,
+          "reason": "Thursday and Friday would break payroll"
+        },
+        "approvedRun": "2027-03-05",
+        "excludedEarly": false,
+        "classification": "a1eb6916-bd5c-4131-9395-1368c3329a6a",
+        "reviewApprovedRun": true
+      },
+      "notify": true
+    },
+    {
+      "id": "nine-workers-ai-day-c3fdf109-9df3-4ce6-b6bc-a1406d93f20f:brief:2027-03-03T00:00:00+05:00",
+      "task": "brief",
+      "body": {
+        "due": "2027-03-05",
+        "fees": 0,
+        "open": "February close due Friday 5 March. Nadia to supply fuel receipt and explain cash withdrawal.",
+        "notify": false,
+        "balance": 210000,
+        "invoice": 84000,
+        "payroll": 120000,
+        "sources": [
+          "bank-open",
+          "mf-invoice",
+          "run",
+          "payroll",
+          "close",
+          "forecast"
+        ],
+        "currency": "PKR"
+      },
+      "notify": false
+    }
+  ]
+}

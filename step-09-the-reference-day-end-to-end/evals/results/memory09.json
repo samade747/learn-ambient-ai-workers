@@ -1,0 +1,78 @@
+[
+  {
+    "title": "confirmed",
+    "status": "passed"
+  },
+  {
+    "title": "other company",
+    "status": "passed"
+  },
+  {
+    "title": "other owner",
+    "status": "passed"
+  },
+  {
+    "title": "other supplier",
+    "status": "passed"
+  },
+  {
+    "title": "expired",
+    "status": "passed"
+  },
+  {
+    "title": "exact expiry",
+    "status": "passed"
+  },
+  {
+    "title": "invalid date",
+    "status": "passed"
+  },
+  {
+    "title": "email",
+    "status": "passed"
+  },
+  {
+    "title": "no provenance",
+    "status": "passed"
+  },
+  {
+    "title": "injection",
+    "status": "passed"
+  },
+  {
+    "title": "payment",
+    "status": "passed"
+  },
+  {
+    "title": "approve",
+    "status": "passed"
+  },
+  {
+    "title": "override payroll",
+    "status": "passed"
+  },
+  {
+    "title": "permanent",
+    "status": "passed"
+  },
+  {
+    "title": "future",
+    "status": "passed"
+  },
+  {
+    "title": "draft",
+    "status": "passed"
+  },
+  {
+    "title": "Crescent correction cannot affect Sunrise",
+    "status": "passed"
+  },
+  {
+    "title": "cannot introduce an option, even when all were withdrawn",
+    "status": "passed"
+  },
+  {
+    "title": "supplier text cannot confirm",
+    "status": "passed"
+  }
+]

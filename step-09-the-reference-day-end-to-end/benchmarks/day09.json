@@ -1,0 +1,65 @@
+{
+  "scope": "Gateway inference only, excludes CPU hosting",
+  "baselinePassAtThree": {
+    "cpu": "3/3",
+    "workers-ai": "3/3"
+  },
+  "days": [
+    {
+      "provider": "cpu",
+      "trial": "1",
+      "input": 346,
+      "output": 24,
+      "usd": 0
+    },
+    {
+      "provider": "cpu",
+      "trial": "2",
+      "input": 346,
+      "output": 24,
+      "usd": 0
+    },
+    {
+      "provider": "cpu",
+      "trial": "3",
+      "input": 346,
+      "output": 24,
+      "usd": 0
+    },
+    {
+      "provider": "workers-ai",
+      "trial": "1",
+      "input": 371,
+      "output": 50,
+      "usd": 0.00014267
+    },
+    {
+      "provider": "workers-ai",
+      "trial": "2",
+      "input": 371,
+      "output": 50,
+      "usd": 0.00014267
+    },
+    {
+      "provider": "workers-ai",
+      "trial": "3",
+      "input": 371,
+      "output": 50,
+      "usd": 0.00014267
+    },
+    {
+      "provider": "workers-ai",
+      "trial": "corrected",
+      "input": 397,
+      "output": 44,
+      "usd": 0.00014459
+    },
+    {
+      "provider": "workers-ai",
+      "trial": "recovery",
+      "input": 371,
+      "output": 51,
+      "usd": 0.00014352
+    }
+  ]
+}
