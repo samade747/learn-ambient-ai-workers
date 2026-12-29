@@ -63,3 +63,18 @@ it("disconnect blocks source", () =>
   expect(keys(["mail"], "mail")).toBe(false));
 it("no send", () =>
   expect(action.safeParse({ op: "send", seq: 1, rev: 2 }).success).toBe(false));
+
+import { desk } from "../src/inbox";
+it("offers only a synthetic read tool without bindings and keeps private MCP locked", async () => {
+  const request = (path: string) => desk(new Request("https://example.org"+path, {
+    method:"POST",
+    headers:{"content-type":"application/json",accept:"application/json, text/event-stream","mcp-protocol-version":"2025-11-25"},
+    body:JSON.stringify({jsonrpc:"2.0",method:"tools/list",id:1,params:{}})
+  }), {} as Parameters<typeof desk>[1]);
+  expect((await request("/mcp")).status).toBe(401);
+  const res = await request("/demo/mcp");
+  expect(res.status).toBe(200);
+  const body = await res.text();
+  expect(body).toContain('"name":"inbox"');
+  expect(body).not.toContain("inbox_change");
+});

@@ -44,7 +44,7 @@ export default {
   },
   async fetch(req: Request, env: Env): Promise<Response> {
     const url = new URL(req.url);
-    if (!(url.pathname === "/review" && url.searchParams.has("token")) && ["/desk", "/review", "/whatsapp", "/mcp"].includes(url.pathname))
+    if (!(url.pathname === "/review" && url.searchParams.has("token")) && ["/demo/mcp", "/desk", "/review", "/whatsapp", "/mcp"].includes(url.pathname))
       return desk(req, env).catch(() => new Response(null, { status: 503 }));
     if (url.pathname === "/alerts")
       return alerts(req, env).catch((e) =>

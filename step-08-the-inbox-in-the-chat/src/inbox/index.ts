@@ -7,6 +7,7 @@ import { book } from "../duties/store";
 import { step, describeDuty } from "../duties/index";
 import { pkDay } from "../money/index";
 import { action, project, headline, mayWrite, keys } from "./policy";
+import { demoView } from "./demo";
 import widget from "./app.html?raw";
 
 const uri = "ui://ledger-desk/inbox.html",
@@ -36,6 +37,7 @@ export async function desk(req: Request, env: Env) {
           "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'",
       },
     });
+  if (path === "/demo/mcp") return serveMcp(req, demoView, "demo", "demo", false);
   const who = actor(req, env);
   if (!who) return new Response(null, { status: 401, headers });
   if (!env.DATABASE_URL) return new Response(null, { status: 503 });
@@ -146,6 +148,11 @@ export async function desk(req: Request, env: Env) {
       );
     }
   }
+  return serveMcp(req, call, org + "-" + role, role, mayWrite(role));
+}
+
+function serveMcp(req: Request, call: (input?: unknown) => {company:string,items:unknown[]} | Promise<{company:string,items:unknown[]}>, clientId: string, role: string, writable: boolean) {
+  const demo = clientId === "demo";
   const handler = createMcpHandler(() => {
     const server = new McpServer({
       name: "ledger-desk-inbox",
@@ -156,12 +163,12 @@ export async function desk(req: Request, env: Env) {
         {
           uri,
           mimeType,
-          text: widget,
+          text: demo ? widget.replace("opened=false","opened=true").replaceAll("Private workspace","Sample workspace").replace("Private inbox","Demo inbox") : widget,
           _meta: { ui: { csp: { connectDomains: [], resourceDomains: [] } } },
         },
       ],
     }));
-    const meta = { ui: { resourceUri: uri } };
+    const meta = { "openai/outputTemplate": uri, ui: { resourceUri: uri } };
     async function result(input?: unknown) {
       try {
         const view = await call(input);
@@ -173,7 +180,7 @@ export async function desk(req: Request, env: Env) {
                 view.company +
                 " · " +
                 view.items.length +
-                " work item(s). Open the private inbox.",
+                (demo ? " sample item. MF-2291 · Review the proposed Monday deferral." : " work item(s). Open the private inbox."),
             },
           ],
           structuredContent: view,
@@ -193,7 +200,7 @@ export async function desk(req: Request, env: Env) {
     server.registerTool(
       "inbox",
       {
-        description:
+        description: demo ? "Open the read-only sample inbox for Metro Flour invoice MF-2291." :
           "Read the signed-in person’s work list, current decision and revision history.",
         inputSchema: z.strictObject({}),
         annotations: { readOnlyHint: true },
@@ -201,7 +208,7 @@ export async function desk(req: Request, env: Env) {
       },
       () => result(),
     );
-    if (mayWrite(role))
+    if (writable)
       server.registerTool(
         "inbox_change",
         {
@@ -214,6 +221,6 @@ export async function desk(req: Request, env: Env) {
     return server;
   });
   return handler.fetch(req, {
-    authInfo: { clientId: org + "-" + role, token: "scoped", scopes: [role] },
+    authInfo: { clientId, token: "scoped", scopes: [role] },
   });
 }
