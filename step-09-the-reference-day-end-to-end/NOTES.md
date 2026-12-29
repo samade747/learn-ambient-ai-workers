@@ -8,6 +8,7 @@ Models: Workers AI Llama and independent CPU Qwen through Cloudflare AI Gateway
 
 | Decision | Options | Who decided | Reason | Revisit |
 |---|---|---|---|---|
-| Retain only a supplier-specific exclusion of early payment for 30 days (design call) | Seven days or 30 days, versus storing general preferences indefinitely | Codex proposal | Cover one billing cycle. Preview the supplier, excluded option, expiry and role before explicit confirmation. Never change amounts, recipients, payroll, payment authority or deadlines. | Shorten if terms change more frequently. |
+| Retain only a supplier-specific exclusion of early payment for 30 days (design call) | Seven days or 30 days, versus storing general preferences indefinitely | Me | Cover one billing cycle. Preview the supplier, excluded option, expiry and role before explicit confirmation. Never change amounts, recipients, payroll, payment authority or deadlines. | Shorten if terms change more frequently. |
 
 A permanent preference could hide a newly useful option. If the exclusion leaves no safe option the owner must review the case. No supplier email can authorize a preference.
+Learner confirmed the 30-day exclusion before implementation. The original proposal is in 60e87be.
