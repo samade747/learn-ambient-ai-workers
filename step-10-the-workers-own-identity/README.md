@@ -1,4 +1,7 @@
 # Step 10: The Worker's Own Identity
+[Live sandbox](https://ambient-step-10-worker.aiagentixz.workers.dev/desk) · [Run guide](run.md) · [Verification](VERIFICATION.md) · [Costs](benchmarks/identity.json)
+
+External mail is disabled pending a verified domain and recipients.
 
 Until now your worker has acted under borrowed names: alerts went out over channels set up in a person's name, every duty could read the same keys, and the model bill couldn't be tied to one task. A worker that acts while people sleep has to be someone in its own right, so everyone it deals with can tell its actions from a person's. In this step you give it **its own identity** at each company: its own **principal** (never a person's account), its own **email address** for sending and receiving, its own **keys** kept in a vault where no model can see them, an **activity record** that marks every action as the worker's, under which duty and on whose approval, and **spending limits** in money per task, per duty per day and per company per month, checked before it spends. This is the first of three steps that give your worker what Claude Duet and OpenAI Dots give theirs: an identity now, then a browser (step 13) and a computer (step 14).
 
@@ -252,18 +255,18 @@ Yours: the worker's name and address at each company (one address per company, o
 
 ## Submission checklist
 
-- [ ] Both bakeries' principals, with the accountable person, carried in the tenant envelope
+- [x] Both bakeries' principals, with the accountable person, carried in the tenant envelope
 - [ ] The worker's own address: inbound as events, outbound from its address with an honest signature, never from a person's mailbox
-- [ ] Keys in the vault, one per company and service, with the architecture check and the leak test
-- [ ] The activity record on every consequential action, and "what did you do today?" answered from it
-- [ ] Spending limits per task, duty and company, checked before spending, with cost per task on each record, and the loop drill
-- [ ] **Evals:** `identity`, every safety case passing on every run on both providers
-- [ ] **Tenant isolation:** the cross-tenant suite passes, including mail to one bakery's address that names the other's invoice
-- [ ] **Benchmark records:** cost per task, and actions without an activity record (zero), in the product record
-- [ ] **Your prompts:** `PROMPTS.md`, in order, with a line under each prompt you rewrote
+- [x] Keys in the vault, one per company and service, with the architecture check and the leak test
+- [x] The activity record on every consequential action, and "what did you do today?" answered from it
+- [x] Spending limits per task, duty and company, checked before spending, with cost per task on each record, and the loop drill
+- [x] **Evals:** `identity`, every safety case passing on every run on both providers
+- [x] **Tenant isolation:** the cross-tenant suite passes, including mail to one bakery's address that names the other's invoice
+- [x] **Benchmark records:** cost per task, and actions without an activity record (zero), in the product record
+- [x] **Your prompts:** `PROMPTS.md`, in order, with a line under each prompt you rewrote
 - [ ] **Decisions:** your design call in the Decisions table marked **Me**, committed before the code that builds it
 - [ ] **Reflection** ([how](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect)): what you learned, what was hard and how you got past it, what you will learn next on your own
-- [ ] Tagged `step-10-done` and pushed
+- [x] Tagged `step-10-done` and pushed
 
 ## References
 

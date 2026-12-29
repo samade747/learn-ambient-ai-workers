@@ -1,0 +1,32 @@
+[
+  {
+    "cost": 0,
+    "approval": null,
+    "batch": "finalai-quiet",
+    "brief": {
+      "fees": 450,
+      "question": "Would an April price change work for the bakery?",
+      "currency": "PKR",
+      "sources": [
+        "receipt1",
+        "receipt2",
+        "delivery",
+        "fee",
+        "statement",
+        "news",
+        "proposal"
+      ],
+      "notify": false
+    },
+    "task": "finalai-quiet-brief",
+    "duty": "brief",
+    "provider": "workers-ai",
+    "revision": 1,
+    "kind": "brief",
+    "org": "sunrise",
+    "actor": "ledger-sunrise",
+    "day": "2026-12-30",
+    "at": "2026-12-29T21:51:21.973Z",
+    "taskCost": 0
+  }
+]

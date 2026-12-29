@@ -1,0 +1,5 @@
+{
+ "name":"ambient-step-10-worker","main":"dist/index.js","compatibility_date":"2026-12-29",
+ "ai":{"binding":"AI"},
+ "queues":{"producers":[{"binding":"MAIL","queue":"ambient-step-10-mail"}],"consumers":[{"queue":"ambient-step-10-mail","max_batch_size":1,"max_batch_timeout":1,"max_retries":4}]}
+}

@@ -1,0 +1,70 @@
+{
+  "scope": "Successful sandbox batches. CPU hosting excluded.",
+  "unrecordedActions": 0,
+  "report": [
+    {
+      "provider": "workers-ai",
+      "mode": "day",
+      "alerts": 2,
+      "calls": 4,
+      "stops": 0,
+      "taskNanoUSD": {
+        "finalai-day-brief": 0,
+        "finalai-day-MF-2291": 142670
+      }
+    },
+    {
+      "provider": "workers-ai",
+      "mode": "quiet",
+      "alerts": 0,
+      "calls": 0,
+      "stops": 0,
+      "taskNanoUSD": {
+        "finalai-quiet-brief": 0
+      }
+    },
+    {
+      "provider": "workers-ai",
+      "mode": "loop",
+      "alerts": 1,
+      "calls": 5,
+      "stops": 1,
+      "taskNanoUSD": {
+        "finalai-loop-brief": 0,
+        "finalai-loop-MF-2291": 178520
+      }
+    },
+    {
+      "provider": "cpu",
+      "mode": "day",
+      "alerts": 2,
+      "calls": 4,
+      "stops": 0,
+      "taskNanoUSD": {
+        "finalcpu-day-brief": 0,
+        "finalcpu-day-MF-2291": 0
+      }
+    },
+    {
+      "provider": "cpu",
+      "mode": "quiet",
+      "alerts": 0,
+      "calls": 0,
+      "stops": 0,
+      "taskNanoUSD": {
+        "finalcpu-quiet-brief": 0
+      }
+    },
+    {
+      "provider": "cpu",
+      "mode": "loop",
+      "alerts": 1,
+      "calls": 8,
+      "stops": 1,
+      "taskNanoUSD": {
+        "finalcpu-loop-brief": 0,
+        "finalcpu-loop-MF-2291": 0
+      }
+    }
+  ]
+}
