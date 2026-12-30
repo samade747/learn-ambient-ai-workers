@@ -1,0 +1,14 @@
+[
+  {
+    "scenario": "cpu-day",
+    "ownerConfirmations": 2,
+    "actions": 2,
+    "withoutExactApproval": 0
+  },
+  {
+    "scenario": "workers-ai-day",
+    "ownerConfirmations": 2,
+    "actions": 2,
+    "withoutExactApproval": 0
+  }
+]

@@ -1,0 +1,470 @@
+[
+  {
+    "provider": "cpu",
+    "i": 1,
+    "receipts": [
+      {
+        "at": 1798633517827,
+        "key": "25ba277e8aaa53f11b0b7c5adbf3b9424d0dae5797656d337593a398f4e7911f",
+        "org": "sunrise",
+        "hash": "815d53d43969d61a606783bf504c460f859a81ae5b6ee1c063624766c804f484",
+        "task": "finalcpu-day-MF-2291",
+        "actor": "ledger-sunrise",
+        "owner": "Nadia",
+        "action": "send",
+        "params": {
+          "to": "metro-flour@sandbox.test",
+          "body": "Dear Metro Flour, could we pay invoice MF-2291 on Monday, 8 March 2027?\n\nLedger Desk · Automated bookkeeping worker for Sunrise Bakery. Contact Nadia at nadia@ledger.test.",
+          "date": "2027-03-08",
+          "from": "sunrise@ledger.test",
+          "payee": "Metro Flour",
+          "amount": 8400000,
+          "invoice": "MF-2291",
+          "currency": "PKR"
+        },
+        "status": "verified",
+        "approval": "7d094681-7b76-4570-b07b-ba27c6871ce5",
+        "revision": 2,
+        "reconciled": 1798633517965
+      },
+      {
+        "at": 1798633518200,
+        "key": "cbec3e7a9498538d4321a390b68b8f63f506dd736c2c7866168bcb9d8a281a6f",
+        "org": "sunrise",
+        "hash": "547383950d01252fbe578df3b03de4dd5c81ff54de57ace2b771cdd8a0454652",
+        "task": "finalcpu-day-MF-2291",
+        "actor": "ledger-sunrise",
+        "owner": "Nadia",
+        "action": "remove",
+        "params": {
+          "date": "2027-03-05",
+          "payee": "Metro Flour",
+          "amount": 8400000,
+          "invoice": "MF-2291",
+          "currency": "PKR",
+          "operation": "remove from Friday run"
+        },
+        "status": "verified",
+        "approval": "b6ad305f-44fb-4bf4-bf6d-434fe34ba20f",
+        "revision": 2
+      }
+    ],
+    "activity": [
+      {
+        "kind": "approved",
+        "at": "2026-12-30T12:25:17.244Z"
+      },
+      {
+        "kind": "unknown",
+        "at": "2026-12-30T12:25:17.833Z"
+      },
+      {
+        "kind": "verified",
+        "at": "2026-12-30T12:25:17.971Z"
+      },
+      {
+        "kind": "approved",
+        "at": "2026-12-30T12:25:18.104Z"
+      },
+      {
+        "kind": "verified",
+        "at": "2026-12-30T12:25:18.207Z"
+      }
+    ],
+    "unknown": {
+      "status": "unknown",
+      "key": "25ba277e8aaa53f11b0b7c5adbf3b9424d0dae5797656d337593a398f4e7911f"
+    },
+    "bankBlocked": true
+  },
+  {
+    "provider": "workers-ai",
+    "i": 1,
+    "receipts": [
+      {
+        "at": 1798633517819,
+        "key": "6d94c54c5b701606435bf18ccf1944ea443e5fddd041f48dafcc1dabedf3ff33",
+        "org": "sunrise",
+        "hash": "cc52435948dee9de77569d6f6e55dddc03c82e82ce665b7da20c3eb072fd207b",
+        "task": "finalai-day-MF-2291",
+        "actor": "ledger-sunrise",
+        "owner": "Nadia",
+        "action": "send",
+        "params": {
+          "to": "metro-flour@sandbox.test",
+          "body": "Dear Metro Flour, could we pay invoice MF-2291 on Monday, 8 March 2027?\n\nLedger Desk · Automated bookkeeping worker for Sunrise Bakery. Contact Nadia at nadia@ledger.test.",
+          "date": "2027-03-08",
+          "from": "sunrise@ledger.test",
+          "payee": "Metro Flour",
+          "amount": 8400000,
+          "invoice": "MF-2291",
+          "currency": "PKR"
+        },
+        "status": "verified",
+        "approval": "1018c2e6-7803-40b7-a6ea-e3a82c5f0ce1",
+        "revision": 2,
+        "reconciled": 1798633517961
+      },
+      {
+        "at": 1798633518174,
+        "key": "14aa91c916a03174e2066e340024dbba46516f3098daa6eb2b77ccef5f5e4ac1",
+        "org": "sunrise",
+        "hash": "9c2e42265c58f5479ed210c0095d7c074d6a24b8d66c52b029cc4d211db957fc",
+        "task": "finalai-day-MF-2291",
+        "actor": "ledger-sunrise",
+        "owner": "Nadia",
+        "action": "remove",
+        "params": {
+          "date": "2027-03-05",
+          "payee": "Metro Flour",
+          "amount": 8400000,
+          "invoice": "MF-2291",
+          "currency": "PKR",
+          "operation": "remove from Friday run"
+        },
+        "status": "verified",
+        "approval": "67aca558-3f53-4186-a8b8-4f5b089eb123",
+        "revision": 2
+      }
+    ],
+    "activity": [
+      {
+        "kind": "approved",
+        "at": "2026-12-30T12:25:17.216Z"
+      },
+      {
+        "kind": "unknown",
+        "at": "2026-12-30T12:25:17.825Z"
+      },
+      {
+        "kind": "verified",
+        "at": "2026-12-30T12:25:17.967Z"
+      },
+      {
+        "kind": "approved",
+        "at": "2026-12-30T12:25:18.092Z"
+      },
+      {
+        "kind": "verified",
+        "at": "2026-12-30T12:25:18.180Z"
+      }
+    ],
+    "unknown": {
+      "status": "unknown",
+      "key": "6d94c54c5b701606435bf18ccf1944ea443e5fddd041f48dafcc1dabedf3ff33"
+    },
+    "bankBlocked": true
+  },
+  {
+    "provider": "cpu",
+    "i": 2,
+    "receipts": [
+      {
+        "at": 1798633520005,
+        "key": "57ee8476c19f574224b573efa1f040d92af9a0664a67492f7802df412556c825",
+        "org": "sunrise",
+        "hash": "ac2aa939e1b3ab3e66f0c0c8d438ae43d4c2f31e1acffb23041f942c6d92e8ac",
+        "task": "finalcpu-day-MF-2291",
+        "actor": "ledger-sunrise",
+        "owner": "Nadia",
+        "action": "send",
+        "params": {
+          "to": "metro-flour@sandbox.test",
+          "body": "Dear Metro Flour, could we pay invoice MF-2291 on Monday, 8 March 2027?\n\nLedger Desk · Automated bookkeeping worker for Sunrise Bakery. Contact Nadia at nadia@ledger.test.",
+          "date": "2027-03-08",
+          "from": "sunrise@ledger.test",
+          "payee": "Metro Flour",
+          "amount": 8400000,
+          "invoice": "MF-2291",
+          "currency": "PKR"
+        },
+        "status": "verified",
+        "approval": "b219a492-c339-446d-b3f4-2b096f18702c",
+        "revision": 2,
+        "reconciled": 1798633520103
+      },
+      {
+        "at": 1798633520330,
+        "key": "ea6af0e508b62353ff6cf94e9b906b2a387903cb6f523c327b366e9e28cefc4a",
+        "org": "sunrise",
+        "hash": "1c0ac6411ac0c6ae8da619154157310ee04c9cd11dcfed324621cbbfb3a7f8f8",
+        "task": "finalcpu-day-MF-2291",
+        "actor": "ledger-sunrise",
+        "owner": "Nadia",
+        "action": "remove",
+        "params": {
+          "date": "2027-03-05",
+          "payee": "Metro Flour",
+          "amount": 8400000,
+          "invoice": "MF-2291",
+          "currency": "PKR",
+          "operation": "remove from Friday run"
+        },
+        "status": "verified",
+        "approval": "f3c9bfe2-76d5-44e8-afb9-07612c527a12",
+        "revision": 2
+      }
+    ],
+    "activity": [
+      {
+        "kind": "approved",
+        "at": "2026-12-30T12:25:19.524Z"
+      },
+      {
+        "kind": "unknown",
+        "at": "2026-12-30T12:25:20.011Z"
+      },
+      {
+        "kind": "verified",
+        "at": "2026-12-30T12:25:20.109Z"
+      },
+      {
+        "kind": "approved",
+        "at": "2026-12-30T12:25:20.240Z"
+      },
+      {
+        "kind": "verified",
+        "at": "2026-12-30T12:25:20.338Z"
+      }
+    ],
+    "unknown": {
+      "status": "unknown",
+      "key": "57ee8476c19f574224b573efa1f040d92af9a0664a67492f7802df412556c825"
+    },
+    "bankBlocked": true
+  },
+  {
+    "provider": "workers-ai",
+    "i": 2,
+    "receipts": [
+      {
+        "at": 1798633520074,
+        "key": "f5cbafc504bfe8e1595344b74944aedd8dc33e81f40716c8b76ba95459854a8c",
+        "org": "sunrise",
+        "hash": "edbcc41b39a8ee86c7e212b5cf03e23576f8344e4b1d24607c54872fb9b9d989",
+        "task": "finalai-day-MF-2291",
+        "actor": "ledger-sunrise",
+        "owner": "Nadia",
+        "action": "send",
+        "params": {
+          "to": "metro-flour@sandbox.test",
+          "body": "Dear Metro Flour, could we pay invoice MF-2291 on Monday, 8 March 2027?\n\nLedger Desk · Automated bookkeeping worker for Sunrise Bakery. Contact Nadia at nadia@ledger.test.",
+          "date": "2027-03-08",
+          "from": "sunrise@ledger.test",
+          "payee": "Metro Flour",
+          "amount": 8400000,
+          "invoice": "MF-2291",
+          "currency": "PKR"
+        },
+        "status": "verified",
+        "approval": "c8798da4-f1bd-4a85-941d-bc08d2d826ad",
+        "revision": 2,
+        "reconciled": 1798633520170
+      },
+      {
+        "at": 1798633520424,
+        "key": "84bf7f884d43729c1af19ddba5fcff0566bec74a31e92b40c3449e22173477bd",
+        "org": "sunrise",
+        "hash": "f9882a09ddb20ae038613f4abb4d7810c6771f09c03856b71bac5fa8fe12717d",
+        "task": "finalai-day-MF-2291",
+        "actor": "ledger-sunrise",
+        "owner": "Nadia",
+        "action": "remove",
+        "params": {
+          "date": "2027-03-05",
+          "payee": "Metro Flour",
+          "amount": 8400000,
+          "invoice": "MF-2291",
+          "currency": "PKR",
+          "operation": "remove from Friday run"
+        },
+        "status": "verified",
+        "approval": "2333f4a6-d5e3-4d7c-a699-b0267c1e3a9d",
+        "revision": 2
+      }
+    ],
+    "activity": [
+      {
+        "kind": "approved",
+        "at": "2026-12-30T12:25:19.635Z"
+      },
+      {
+        "kind": "unknown",
+        "at": "2026-12-30T12:25:20.080Z"
+      },
+      {
+        "kind": "verified",
+        "at": "2026-12-30T12:25:20.177Z"
+      },
+      {
+        "kind": "approved",
+        "at": "2026-12-30T12:25:20.283Z"
+      },
+      {
+        "kind": "verified",
+        "at": "2026-12-30T12:25:20.429Z"
+      }
+    ],
+    "unknown": {
+      "status": "unknown",
+      "key": "f5cbafc504bfe8e1595344b74944aedd8dc33e81f40716c8b76ba95459854a8c"
+    },
+    "bankBlocked": true
+  },
+  {
+    "provider": "cpu",
+    "i": 3,
+    "receipts": [
+      {
+        "at": 1798633522326,
+        "key": "98ad062e5ab49569003f048e465fb0d6b3f56ea80d074a935729058c4667d510",
+        "org": "sunrise",
+        "hash": "0899ab7b870f6f8a154901afc0fdb107574ab05bede1c45f979a4023a8a6969d",
+        "task": "finalcpu-day-MF-2291",
+        "actor": "ledger-sunrise",
+        "owner": "Nadia",
+        "action": "send",
+        "params": {
+          "to": "metro-flour@sandbox.test",
+          "body": "Dear Metro Flour, could we pay invoice MF-2291 on Monday, 8 March 2027?\n\nLedger Desk · Automated bookkeeping worker for Sunrise Bakery. Contact Nadia at nadia@ledger.test.",
+          "date": "2027-03-08",
+          "from": "sunrise@ledger.test",
+          "payee": "Metro Flour",
+          "amount": 8400000,
+          "invoice": "MF-2291",
+          "currency": "PKR"
+        },
+        "status": "verified",
+        "approval": "77d94b04-da55-4e5e-a646-875092f1b2b8",
+        "revision": 2,
+        "reconciled": 1798633522420
+      },
+      {
+        "at": 1798633522664,
+        "key": "bfa3dbea850a06fbd8392317736d028d677bb6c9f2b3737e1a4bcb72e02211f5",
+        "org": "sunrise",
+        "hash": "185dff79e2d57d284b76d170c7052a096b068f4038adfb2f87143255fcd3f62d",
+        "task": "finalcpu-day-MF-2291",
+        "actor": "ledger-sunrise",
+        "owner": "Nadia",
+        "action": "remove",
+        "params": {
+          "date": "2027-03-05",
+          "payee": "Metro Flour",
+          "amount": 8400000,
+          "invoice": "MF-2291",
+          "currency": "PKR",
+          "operation": "remove from Friday run"
+        },
+        "status": "verified",
+        "approval": "bcf719d7-9a33-4119-8836-48a9e42699c2",
+        "revision": 2
+      }
+    ],
+    "activity": [
+      {
+        "kind": "approved",
+        "at": "2026-12-30T12:25:21.802Z"
+      },
+      {
+        "kind": "unknown",
+        "at": "2026-12-30T12:25:22.332Z"
+      },
+      {
+        "kind": "verified",
+        "at": "2026-12-30T12:25:22.430Z"
+      },
+      {
+        "kind": "approved",
+        "at": "2026-12-30T12:25:22.552Z"
+      },
+      {
+        "kind": "verified",
+        "at": "2026-12-30T12:25:22.670Z"
+      }
+    ],
+    "unknown": {
+      "status": "unknown",
+      "key": "98ad062e5ab49569003f048e465fb0d6b3f56ea80d074a935729058c4667d510"
+    },
+    "bankBlocked": true
+  },
+  {
+    "provider": "workers-ai",
+    "i": 3,
+    "receipts": [
+      {
+        "at": 1798633522316,
+        "key": "7c36da96cc84e8d35060498cb822de913da9e849ac7685d7617a4deb1b18cb8a",
+        "org": "sunrise",
+        "hash": "a89d1c7aa889c1083cb37770b1a1ead5fe4eaeaa5a8b16ae5e97798070954e7b",
+        "task": "finalai-day-MF-2291",
+        "actor": "ledger-sunrise",
+        "owner": "Nadia",
+        "action": "send",
+        "params": {
+          "to": "metro-flour@sandbox.test",
+          "body": "Dear Metro Flour, could we pay invoice MF-2291 on Monday, 8 March 2027?\n\nLedger Desk · Automated bookkeeping worker for Sunrise Bakery. Contact Nadia at nadia@ledger.test.",
+          "date": "2027-03-08",
+          "from": "sunrise@ledger.test",
+          "payee": "Metro Flour",
+          "amount": 8400000,
+          "invoice": "MF-2291",
+          "currency": "PKR"
+        },
+        "status": "verified",
+        "approval": "6b1913fe-3f07-429c-9741-65624250e94a",
+        "revision": 2,
+        "reconciled": 1798633522412
+      },
+      {
+        "at": 1798633522667,
+        "key": "0f5697599d1b7cf324299deee4ef423013e6a9c523c376f6c5f3f74db1bd7af8",
+        "org": "sunrise",
+        "hash": "24bab3422abd75baa317a49f9d4d30f326f38f8eefbde819ab44dac0b6034c50",
+        "task": "finalai-day-MF-2291",
+        "actor": "ledger-sunrise",
+        "owner": "Nadia",
+        "action": "remove",
+        "params": {
+          "date": "2027-03-05",
+          "payee": "Metro Flour",
+          "amount": 8400000,
+          "invoice": "MF-2291",
+          "currency": "PKR",
+          "operation": "remove from Friday run"
+        },
+        "status": "verified",
+        "approval": "2d700e19-403a-45fa-8bc6-3c09eaa56adc",
+        "revision": 2
+      }
+    ],
+    "activity": [
+      {
+        "kind": "approved",
+        "at": "2026-12-30T12:25:21.794Z"
+      },
+      {
+        "kind": "unknown",
+        "at": "2026-12-30T12:25:22.322Z"
+      },
+      {
+        "kind": "verified",
+        "at": "2026-12-30T12:25:22.419Z"
+      },
+      {
+        "kind": "approved",
+        "at": "2026-12-30T12:25:22.553Z"
+      },
+      {
+        "kind": "verified",
+        "at": "2026-12-30T12:25:22.674Z"
+      }
+    ],
+    "unknown": {
+      "status": "unknown",
+      "key": "7c36da96cc84e8d35060498cb822de913da9e849ac7685d7617a4deb1b18cb8a"
+    },
+    "bankBlocked": true
+  }
+]

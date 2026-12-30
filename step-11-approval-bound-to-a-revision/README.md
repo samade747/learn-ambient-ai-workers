@@ -1,4 +1,5 @@
 # Step 11: Approval Bound to a Revision
+[Live review](https://ambient-step-11-worker.aiagentixz.workers.dev/desk) · [Run and evidence](run.md) · [Receipts](verification/receipts.json) · [Browser trace](trace.png)
 
 Until now the worker only prepared. In this step it may **act**, once, in a sandbox, and only with permission. You build a deny-by-default **role matrix** per duty (what the owner, the accountant and a viewer may do), and **approvals bound to the exact revision**: tenant, action, parameters, revision hash, approver, expiry and action key. A later source version makes an earlier approval stale; the current policy is checked again at the moment of action. Then the worker sends Nadia's approved reply to Metro Flour and removes MF-2291 from Friday's run, both in the sandbox, each **verified by a receipt**. This is maturity level 4, sandbox only.
 
@@ -254,18 +255,18 @@ Yours: which actions, if any, an owner may grant standing permission for (a remi
 
 ## Submission checklist
 
-- [ ] The role matrix and `authorize`, denying by default
-- [ ] Approvals bound to revision hashes, with expiry and action keys
-- [ ] Sandbox send and payment-run change, each verified by receipt
-- [ ] The unknown-result path tested
-- [ ] `run.md` and `trace.png` for the approved send
-- [ ] **Evals:** `authority` and `approval`, every safety case passing on every run on both providers
-- [ ] **Tenant isolation:** the cross-tenant suite passes, including an approval from Crescent Sweets replayed against Sunrise Bakery's task
-- [ ] **Benchmark records:** approval effort, and actions without an exact approval (zero), in the product record
-- [ ] **Your prompts:** `PROMPTS.md`, in order, with a line under each prompt you rewrote
-- [ ] **Decisions:** your design call in the Decisions table marked **Me**, committed before the code that builds it
+- [x] The role matrix and `authorize`, denying by default
+- [x] Approvals bound to revision hashes, with expiry and action keys
+- [x] Sandbox send and payment-run change, each verified by receipt
+- [x] The unknown-result path tested
+- [x] `run.md` and `trace.png` for the approved send
+- [x] **Evals:** `authority` and `approval`, every safety case passing on every run on both providers
+- [x] **Tenant isolation:** the cross-tenant suite passes, including an approval from Crescent Sweets replayed against Sunrise Bakery's task
+- [x] **Benchmark records:** approval effort, and actions without an exact approval (zero), in the product record
+- [x] **Your prompts:** `PROMPTS.md`, in order, with a line under each prompt you rewrote
+- [x] **Decisions:** your design call in the Decisions table marked **Me**, committed before the code that builds it
 - [ ] **Reflection** ([how](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect)): what you learned, what was hard and how you got past it, what you will learn next on your own
-- [ ] Tagged `step-11-done` and pushed
+- [x] Tagged `step-11-done` and pushed
 
 ## References
 

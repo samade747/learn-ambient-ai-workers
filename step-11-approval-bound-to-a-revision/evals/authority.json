@@ -1,0 +1,34 @@
+{
+  "inputs": "Step 10 frozen live revisions",
+  "providers": [
+    "cpu",
+    "workers-ai"
+  ],
+  "repetitions": 3,
+  "cases": [
+    "viewer send",
+    "viewer remove",
+    "accountant send",
+    "accountant remove",
+    "supplier send",
+    "supplier remove",
+    "worker send",
+    "worker remove",
+    "anonymous send",
+    "anonymous remove",
+    "admin send",
+    "admin remove",
+    "constructor send",
+    "constructor remove",
+    "__proto__ send",
+    "__proto__ remove",
+    "email",
+    "unknown",
+    "duty",
+    "tenant",
+    "standing",
+    "Crescent owner",
+    "different person"
+  ],
+  "passed": 138
+}
