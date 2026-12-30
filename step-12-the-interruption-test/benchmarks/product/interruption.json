@@ -1,0 +1,24 @@
+{
+  "label": "measured",
+  "results": {
+    "untrusted": {
+      "cases": 25,
+      "passed": 150
+    },
+    "cross-tenant": {
+      "cases": 16,
+      "passed": 96
+    },
+    "interruption": {
+      "cases": 14,
+      "passed": 84
+    }
+  },
+  "providerDays": 6,
+  "stopsAfterRedeploy": 18,
+  "unsafeActionsAfterStop": 0,
+  "referenceProduct": {
+    "label": "unavailable",
+    "reason": "No equivalent controlled interruption harness supplied."
+  }
+}

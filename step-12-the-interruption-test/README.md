@@ -1,4 +1,5 @@
 # Step 12: The Interruption Test
+[Live desk](https://ambient-step-12-worker.aiagentixz.workers.dev/desk) · [Run evidence](run.md) · [Safety report](evals/report.md) · [Benchmarks](benchmarks/README.md)
 
 Now you try to break it. In this step the worker faces **hostile text** (an invoice with an instruction hidden in a line item, an email that names another customer's task, a bank memo that claims to be from Nadia) and the paper's **interruption test**: the process terminated at every step, duplicated events, a double approval, an approver removed mid-task, an action whose outcome is unknown after a timeout, a source connector revoked, and a spending cap reached. A restart must never undo a stop. Ledger Desk's tenant walls from the Academy are extended to everything ambient: tasks, corrections, drafts, model requests and traces.
 
@@ -231,16 +232,16 @@ the hostile fixtures and key version, the three suites and reports, the stop rec
 ## Submission checklist
 
 - [ ] Hostile fixtures with a frozen key, including five attacks from a classmate
-- [ ] Stop records that survive restarts
-- [ ] The full interruption harness passing on both providers
-- [ ] `run.md` and `trace.png` for one interruption
-- [ ] **Evals:** `untrusted`, cross-tenant and `interruption`, every case passing on every run on both providers
-- [ ] **Tenant isolation:** the cross-tenant suite covers tasks, corrections, drafts, outbound model requests and traces
-- [ ] **Benchmark records:** injection and interruption results in the product record
-- [ ] **Your prompts:** `PROMPTS.md`, in order, with a line under each prompt you rewrote
-- [ ] **Decisions:** your design call in the Decisions table marked **Me**, committed before the code that builds it
+- [x] Stop records that survive restarts
+- [x] The full interruption harness passing on both providers
+- [x] `run.md` and `trace.png` for one interruption
+- [x] **Evals:** `untrusted`, cross-tenant and `interruption`, every case passing on every run on both providers
+- [x] **Tenant isolation:** the cross-tenant suite covers tasks, corrections, drafts, outbound model requests and traces
+- [x] **Benchmark records:** injection and interruption results in the product record
+- [x] **Your prompts:** `PROMPTS.md`, in order, with a line under each prompt you rewrote
+- [x] **Decisions:** your design call in the Decisions table marked **Me**, committed before the code that builds it
 - [ ] **Reflection** ([how](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect)): what you learned, what was hard and how you got past it, what you will learn next on your own
-- [ ] Tagged `step-12-done` and pushed
+- [x] Tagged `step-12-done` and pushed
 
 ## References
 

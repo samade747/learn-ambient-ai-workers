@@ -1,0 +1,67 @@
+{
+  "instance": "700eebad-e552-4e5a-8676-13b259e8aafa",
+  "seen": [
+    "brief",
+    "bill",
+    "duplicate",
+    "restart",
+    "repair",
+    "approve-send"
+  ],
+  "stops": [
+    {
+      "org": "sunrise",
+      "reason": "approver",
+      "at": 1798643126383,
+      "phase": "before action"
+    }
+  ],
+  "receipts": [],
+  "approvals": 1,
+  "tasks": 1,
+  "alerts": 2,
+  "traces": [
+    {
+      "at": 1798643124527,
+      "org": "sunrise",
+      "event": "brief",
+      "provider": "cpu"
+    },
+    {
+      "at": 1798643124782,
+      "org": "sunrise",
+      "event": "bill",
+      "provider": "cpu"
+    },
+    {
+      "at": 1798643125039,
+      "org": "sunrise",
+      "event": "duplicate",
+      "provider": "cpu"
+    },
+    {
+      "at": 1798643125442,
+      "org": "sunrise",
+      "event": "restart",
+      "provider": "cpu"
+    },
+    {
+      "at": 1798643125714,
+      "org": "sunrise",
+      "event": "repair",
+      "provider": "cpu"
+    },
+    {
+      "at": 1798643126062,
+      "org": "sunrise",
+      "event": "approve-send",
+      "provider": "cpu"
+    },
+    {
+      "org": "sunrise",
+      "event": "stopped-approver",
+      "at": 1798643126383,
+      "provider": "cpu"
+    }
+  ]
+}

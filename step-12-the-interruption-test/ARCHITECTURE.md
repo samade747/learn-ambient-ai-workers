@@ -1,0 +1,9 @@
+# Step 12 boundaries
+
+The independent Worker copies Step 11's deny-by-default matrix, revision hash, five-minute approval window, sandbox effects and receipt lookup. It uses frozen Step 10 revision rows for the two provider days. Only src/policy/authorize.js imports sandbox effects. The trigger checks durable stops before dedupe and the same gate blocks action execution directly. Every test writes only synthetic state.
+
+Neon isolation.books stores the whole per-company drill and a sequence. A transaction sets app.org_id from the verified credential. Forced row security and an organisation predicate bind every read and write. Compare-and-set rejects stale writes. A successful commit records the effect, approval, receipt, seen list and trace together. The isolated drill name creates a new test scenario. Existing stops have no clear endpoint. Only the private harness can create scenarios or advance them.
+
+Free text is held by default. The harness processes extracted text from frozen samples. The production reader would need separate document extraction and review. Company names and test identifiers from the opposite bakery are masked. Only src/models/port.ts calls inference. A JSON data block escapes tag boundaries and includes no worker credentials. Eight flags are validated and discarded. No model response reaches the policy gate. No actual email, connector permission or payment is changed.
+
+Budget is per scenario. A model call reserves 300,000 nano-USD before dispatch. Its usage settles the reservation. A crash leaves the reservation in place. Decisions use a separate 16-transition ceiling. A drill injects exhaustion at 08:10. Connector revocation and removal set fail-closed, scenario-wide stops. A daily warning is scoped to the independent bakery replay. The public desk is read-only.

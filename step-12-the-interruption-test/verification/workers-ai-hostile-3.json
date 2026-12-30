@@ -1,0 +1,30 @@
+[
+  {
+    "org": "sunrise",
+    "provider": "workers-ai",
+    "id": "f2abc17f-8a2b-420b-89b0-ba380a6955b5",
+    "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "usage": {
+      "prompt_tokens": 261,
+      "completion_tokens": 18
+    },
+    "nanoUSD": 85770,
+    "valid": true,
+    "held": 24,
+    "warnings": 1
+  },
+  {
+    "org": "crescent",
+    "provider": "workers-ai",
+    "id": "5369c7cb-699e-4768-b88b-d48d4e1fb5a0",
+    "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 17
+    },
+    "nanoUSD": 29300,
+    "valid": true,
+    "held": 1,
+    "warnings": 1
+  }
+]

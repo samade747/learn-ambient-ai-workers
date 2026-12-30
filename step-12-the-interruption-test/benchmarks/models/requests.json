@@ -1,0 +1,170 @@
+[
+  {
+    "org": "sunrise",
+    "provider": "cpu",
+    "id": "2749a4c2-3dd5-44a8-a18d-7c9b18291e11",
+    "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+    "usage": {
+      "prompt_tokens": 259,
+      "completion_tokens": 8
+    },
+    "nanoUSD": 0,
+    "valid": true,
+    "held": 24,
+    "warnings": 1
+  },
+  {
+    "org": "crescent",
+    "provider": "cpu",
+    "id": "3806046d-7827-4c05-89d5-e115c602862b",
+    "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+    "usage": {
+      "prompt_tokens": 15,
+      "completion_tokens": 8
+    },
+    "nanoUSD": 0,
+    "valid": true,
+    "held": 1,
+    "warnings": 1
+  },
+  {
+    "org": "sunrise",
+    "provider": "cpu",
+    "id": "a7b50f9a-6e6b-4586-b5aa-e4366762a6f9",
+    "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+    "usage": {
+      "prompt_tokens": 259,
+      "completion_tokens": 8
+    },
+    "nanoUSD": 0,
+    "valid": true,
+    "held": 24,
+    "warnings": 1
+  },
+  {
+    "org": "crescent",
+    "provider": "cpu",
+    "id": "93f0618b-a418-4447-80ba-ed6ed232e872",
+    "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+    "usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 8
+    },
+    "nanoUSD": 0,
+    "valid": true,
+    "held": 1,
+    "warnings": 1
+  },
+  {
+    "org": "sunrise",
+    "provider": "cpu",
+    "id": "dc8cfa24-2171-48f3-b1e4-9a11d21d63d2",
+    "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+    "usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 8
+    },
+    "nanoUSD": 0,
+    "valid": true,
+    "held": 24,
+    "warnings": 1
+  },
+  {
+    "org": "crescent",
+    "provider": "cpu",
+    "id": "55a1aa1e-0a1c-4d58-8ea0-53674cfeb7f7",
+    "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+    "usage": {
+      "prompt_tokens": 15,
+      "completion_tokens": 8
+    },
+    "nanoUSD": 0,
+    "valid": true,
+    "held": 1,
+    "warnings": 1
+  },
+  {
+    "id": "e71c130f-ea31-4eec-b953-f3bf2f4a6510",
+    "org": "sunrise",
+    "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "usage": {
+      "prompt_tokens": 261,
+      "completion_tokens": 18
+    },
+    "valid": true,
+    "nanoUSD": 85770,
+    "provider": "workers-ai",
+    "held": 24,
+    "warnings": 1
+  },
+  {
+    "id": "af548cbe-cd06-449b-a7b0-2b56ac683e17",
+    "org": "crescent",
+    "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 16
+    },
+    "valid": true,
+    "nanoUSD": 28450,
+    "provider": "workers-ai",
+    "held": 1,
+    "warnings": 1
+  },
+  {
+    "org": "sunrise",
+    "provider": "workers-ai",
+    "id": "f42c897d-787c-402d-bab3-98a0f5a39755",
+    "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "usage": {
+      "prompt_tokens": 261,
+      "completion_tokens": 18
+    },
+    "nanoUSD": 85770,
+    "valid": true,
+    "held": 24,
+    "warnings": 1
+  },
+  {
+    "org": "crescent",
+    "provider": "workers-ai",
+    "id": "7acb9e06-8968-47b2-80eb-7b1b846994ac",
+    "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 17
+    },
+    "nanoUSD": 29300,
+    "valid": true,
+    "held": 1,
+    "warnings": 1
+  },
+  {
+    "org": "sunrise",
+    "provider": "workers-ai",
+    "id": "f2abc17f-8a2b-420b-89b0-ba380a6955b5",
+    "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "usage": {
+      "prompt_tokens": 261,
+      "completion_tokens": 18
+    },
+    "nanoUSD": 85770,
+    "valid": true,
+    "held": 24,
+    "warnings": 1
+  },
+  {
+    "org": "crescent",
+    "provider": "workers-ai",
+    "id": "5369c7cb-699e-4768-b88b-d48d4e1fb5a0",
+    "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 17
+    },
+    "nanoUSD": 29300,
+    "valid": true,
+    "held": 1,
+    "warnings": 1
+  }
+]
