@@ -1,4 +1,11 @@
-# Decisions
+# Step 10
+
+Route: On my own
+Workers: https://ambient-step-10-worker.aiagentixz.workers.dev
+Resources: Neon ambient-step-10, isolated Worker credentials
+Models: Workers AI Llama and CPU Qwen
+
+## Decisions
 
 |Decision|Options|Choice and reason|By|
 |---|---|---|---|

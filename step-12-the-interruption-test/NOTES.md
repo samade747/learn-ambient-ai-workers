@@ -1,5 +1,7 @@
 # Step 12 · The interruption test
 
+Route: On my own
+
 Workers: https://ambient-step-12-worker.aiagentixz.workers.dev/desk
 
 Resources: Neon project learn-ambient-ai-workers, branch ambient-step-12, database ambient_step12.

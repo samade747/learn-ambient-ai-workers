@@ -1,9 +1,15 @@
+import {z} from "zod"
+const payload=z.union([
+ z.strictObject({provider:z.enum(["workers-ai","cpu"]),mode:z.enum(["day","quiet","loop"]),batch:z.string().regex(/^[-a-z0-9]{1,42}$/)}),
+ z.strictObject({to:z.email(),id:z.string().min(1).max(255),text:z.string().max(65536)}),
+ z.strictObject({id:z.string().min(1).max(120),revision:z.int().positive()})
+])
 import { desk } from "./desk.js";
 import { EmailMessage } from "cloudflare:email";
 import { deliver } from "./identity/delivery.js";
 import { auth, store, model, sender } from "./identity/services.js";
 import { route, today, runDay } from "./identity/core.js";
-import data from "../../step-09-the-reference-day-end-to-end/sources/data.json" with { type: "json" };
+import data from "./data.json" with { type: "json" };
 const response = (x, status = 200) =>
   Response.json(x, { status, headers: { "cache-control": "no-store" } });
 async function enqueue(env, to, id, text) {
@@ -84,7 +90,7 @@ export default {
       }
       if (req.method !== "POST") return response({}, 405);
       const { to, id, text, provider, mode, batch, revision } =
-        await req.json();
+        payload.parse(await req.json());
       if (path === "/dispatch" && env.VERIFIED_MAIL) {
         if (
           s.p.address !==

@@ -1,3 +1,5 @@
+import {z} from "zod"
+const command=z.looseObject({op:z.string().min(1).max(24)})
 import { transact } from "./store.js";
 import { desk } from "./desk.js";
 const json = (value, status = 200) =>
@@ -37,7 +39,7 @@ export default {
     const fault = drill && label !== "day" ? req.headers.get("x-fault") : null;
     try {
       const body = req.method === "POST" ? await req.json() : null;
-      if (req.method === "POST" && (!body || typeof body !== "object"))
+      if (req.method === "POST" && !command.safeParse(body).success)
         return json({ error: "invalid request" }, 400);
       return json(
         await transact(

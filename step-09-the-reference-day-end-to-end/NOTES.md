@@ -1,5 +1,7 @@
 # Step 09 — Reference day
 
+Route: On my own
+
 Workers: https://ambient-step-09-worker.aiagentixz.workers.dev, https://ambient-step-09-sources.aiagentixz.workers.dev
 Resources: Neon ambient-step-09, separate queue, OAuth KV and CPU bridge
 Models: Workers AI Llama and independent CPU Qwen through Cloudflare AI Gateway

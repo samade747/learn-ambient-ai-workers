@@ -1,5 +1,7 @@
 # Step 08 notes — The Inbox in the Chat
 
+Route: On my own
+
 Workers: https://ambient-step-08-worker.aiagentixz.workers.dev, https://ambient-step-08-sources.aiagentixz.workers.dev
 Resources: Step 08 Neon branch, Cloudflare Queues, Durable Objects, Workflows, OAuth KV
 Models: Workers AI Llama 3.3 70B Instruct FP8 Fast and CPU Qwen 2.5 0.5B Instruct Q4_K_M. Inbox reads and edits require no model calls.

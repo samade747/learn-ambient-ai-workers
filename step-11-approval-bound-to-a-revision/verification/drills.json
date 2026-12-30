@@ -4,10 +4,10 @@
     "i": 1,
     "receipts": [
       {
-        "at": 1798633517827,
-        "key": "25ba277e8aaa53f11b0b7c5adbf3b9424d0dae5797656d337593a398f4e7911f",
+        "at": 1798653817986,
+        "key": "77719c0d52be08f767935cbfaa6ab4ad9ea720e90a6f1398d5cdeba889627b7d",
         "org": "sunrise",
-        "hash": "815d53d43969d61a606783bf504c460f859a81ae5b6ee1c063624766c804f484",
+        "hash": "64fab24f8d0f7ec8f4c47f68091b2df5c952080399dbe0072f82292aa30b6f97",
         "task": "finalcpu-day-MF-2291",
         "actor": "ledger-sunrise",
         "owner": "Nadia",
@@ -23,15 +23,15 @@
           "currency": "PKR"
         },
         "status": "verified",
-        "approval": "7d094681-7b76-4570-b07b-ba27c6871ce5",
+        "approval": "4f3fbb77-8c83-4a16-b253-97333137f82e",
         "revision": 2,
-        "reconciled": 1798633517965
+        "reconciled": 1798653818100
       },
       {
-        "at": 1798633518200,
-        "key": "cbec3e7a9498538d4321a390b68b8f63f506dd736c2c7866168bcb9d8a281a6f",
+        "at": 1798653818352,
+        "key": "ead9b3314e1e39616a1db1bf0c2e7ac778c62d6716c116e31b3ecf1baacc1423",
         "org": "sunrise",
-        "hash": "547383950d01252fbe578df3b03de4dd5c81ff54de57ace2b771cdd8a0454652",
+        "hash": "155da2f62856789a845024ebfd78e512d327e68f5d54cd3b6ff6ec3fc3ceac05",
         "task": "finalcpu-day-MF-2291",
         "actor": "ledger-sunrise",
         "owner": "Nadia",
@@ -45,35 +45,35 @@
           "operation": "remove from Friday run"
         },
         "status": "verified",
-        "approval": "b6ad305f-44fb-4bf4-bf6d-434fe34ba20f",
+        "approval": "ae4cb9b5-420b-45bf-bac6-a88409dd3e64",
         "revision": 2
       }
     ],
     "activity": [
       {
         "kind": "approved",
-        "at": "2026-12-30T12:25:17.244Z"
+        "at": "2026-12-30T18:03:37.474Z"
       },
       {
         "kind": "unknown",
-        "at": "2026-12-30T12:25:17.833Z"
+        "at": "2026-12-30T18:03:37.990Z"
       },
       {
         "kind": "verified",
-        "at": "2026-12-30T12:25:17.971Z"
+        "at": "2026-12-30T18:03:38.104Z"
       },
       {
         "kind": "approved",
-        "at": "2026-12-30T12:25:18.104Z"
+        "at": "2026-12-30T18:03:38.232Z"
       },
       {
         "kind": "verified",
-        "at": "2026-12-30T12:25:18.207Z"
+        "at": "2026-12-30T18:03:38.357Z"
       }
     ],
     "unknown": {
       "status": "unknown",
-      "key": "25ba277e8aaa53f11b0b7c5adbf3b9424d0dae5797656d337593a398f4e7911f"
+      "key": "77719c0d52be08f767935cbfaa6ab4ad9ea720e90a6f1398d5cdeba889627b7d"
     },
     "bankBlocked": true
   },
@@ -82,10 +82,10 @@
     "i": 1,
     "receipts": [
       {
-        "at": 1798633517819,
-        "key": "6d94c54c5b701606435bf18ccf1944ea443e5fddd041f48dafcc1dabedf3ff33",
+        "at": 1798653818105,
+        "key": "27566b02ac0ef4719cc0f57582c32d67bcd28303e07c47d265184405bee540af",
         "org": "sunrise",
-        "hash": "cc52435948dee9de77569d6f6e55dddc03c82e82ce665b7da20c3eb072fd207b",
+        "hash": "ec12dabd2c2a33ceef738517388ce03edbb38796cfbe887f813834d4a28702ae",
         "task": "finalai-day-MF-2291",
         "actor": "ledger-sunrise",
         "owner": "Nadia",
@@ -101,15 +101,15 @@
           "currency": "PKR"
         },
         "status": "verified",
-        "approval": "1018c2e6-7803-40b7-a6ea-e3a82c5f0ce1",
+        "approval": "e0e9c7c8-bb66-4baf-be59-c6391260503d",
         "revision": 2,
-        "reconciled": 1798633517961
+        "reconciled": 1798653818200
       },
       {
-        "at": 1798633518174,
-        "key": "14aa91c916a03174e2066e340024dbba46516f3098daa6eb2b77ccef5f5e4ac1",
+        "at": 1798653818510,
+        "key": "9fabcd21ec0cbbf343fb1390052cb34a9be5f98a2bbf81d8a79349d5cc0a5b03",
         "org": "sunrise",
-        "hash": "9c2e42265c58f5479ed210c0095d7c074d6a24b8d66c52b029cc4d211db957fc",
+        "hash": "4c6d591242a53ba32d4fa7d79ebdbd2e3e464a7685fd8fd1969886b036194584",
         "task": "finalai-day-MF-2291",
         "actor": "ledger-sunrise",
         "owner": "Nadia",
@@ -123,35 +123,35 @@
           "operation": "remove from Friday run"
         },
         "status": "verified",
-        "approval": "67aca558-3f53-4186-a8b8-4f5b089eb123",
+        "approval": "ee2ed152-178f-40ee-8924-3c7349301d91",
         "revision": 2
       }
     ],
     "activity": [
       {
         "kind": "approved",
-        "at": "2026-12-30T12:25:17.216Z"
+        "at": "2026-12-30T18:03:37.565Z"
       },
       {
         "kind": "unknown",
-        "at": "2026-12-30T12:25:17.825Z"
+        "at": "2026-12-30T18:03:38.110Z"
       },
       {
         "kind": "verified",
-        "at": "2026-12-30T12:25:17.967Z"
+        "at": "2026-12-30T18:03:38.205Z"
       },
       {
         "kind": "approved",
-        "at": "2026-12-30T12:25:18.092Z"
+        "at": "2026-12-30T18:03:38.365Z"
       },
       {
         "kind": "verified",
-        "at": "2026-12-30T12:25:18.180Z"
+        "at": "2026-12-30T18:03:38.513Z"
       }
     ],
     "unknown": {
       "status": "unknown",
-      "key": "6d94c54c5b701606435bf18ccf1944ea443e5fddd041f48dafcc1dabedf3ff33"
+      "key": "27566b02ac0ef4719cc0f57582c32d67bcd28303e07c47d265184405bee540af"
     },
     "bankBlocked": true
   },
@@ -160,10 +160,10 @@
     "i": 2,
     "receipts": [
       {
-        "at": 1798633520005,
-        "key": "57ee8476c19f574224b573efa1f040d92af9a0664a67492f7802df412556c825",
+        "at": 1798653820172,
+        "key": "a76edc548ca412c4a77ea6d7bde276c6acbfe4919ff0af11fd4fadc111c209cb",
         "org": "sunrise",
-        "hash": "ac2aa939e1b3ab3e66f0c0c8d438ae43d4c2f31e1acffb23041f942c6d92e8ac",
+        "hash": "8cb68accd08e5c773bfb95582feb4c237af1ff56e9aaed05c709356a11884ac0",
         "task": "finalcpu-day-MF-2291",
         "actor": "ledger-sunrise",
         "owner": "Nadia",
@@ -179,15 +179,15 @@
           "currency": "PKR"
         },
         "status": "verified",
-        "approval": "b219a492-c339-446d-b3f4-2b096f18702c",
+        "approval": "a1b4784b-1966-4374-8224-5f59b4d0eec6",
         "revision": 2,
-        "reconciled": 1798633520103
+        "reconciled": 1798653820272
       },
       {
-        "at": 1798633520330,
-        "key": "ea6af0e508b62353ff6cf94e9b906b2a387903cb6f523c327b366e9e28cefc4a",
+        "at": 1798653820491,
+        "key": "591fd51b81840d97222b2f6230941b34a26ef05458dc3c94ae75ab371d84cd50",
         "org": "sunrise",
-        "hash": "1c0ac6411ac0c6ae8da619154157310ee04c9cd11dcfed324621cbbfb3a7f8f8",
+        "hash": "3d57c8434ec717c6dcd91413d8cbf7c3249a4d88d7814efc26482ebbad544e59",
         "task": "finalcpu-day-MF-2291",
         "actor": "ledger-sunrise",
         "owner": "Nadia",
@@ -201,35 +201,35 @@
           "operation": "remove from Friday run"
         },
         "status": "verified",
-        "approval": "f3c9bfe2-76d5-44e8-afb9-07612c527a12",
+        "approval": "700d2e56-367f-48bb-b3a1-2870b44e66e8",
         "revision": 2
       }
     ],
     "activity": [
       {
         "kind": "approved",
-        "at": "2026-12-30T12:25:19.524Z"
+        "at": "2026-12-30T18:03:39.645Z"
       },
       {
         "kind": "unknown",
-        "at": "2026-12-30T12:25:20.011Z"
+        "at": "2026-12-30T18:03:40.173Z"
       },
       {
         "kind": "verified",
-        "at": "2026-12-30T12:25:20.109Z"
+        "at": "2026-12-30T18:03:40.276Z"
       },
       {
         "kind": "approved",
-        "at": "2026-12-30T12:25:20.240Z"
+        "at": "2026-12-30T18:03:40.397Z"
       },
       {
         "kind": "verified",
-        "at": "2026-12-30T12:25:20.338Z"
+        "at": "2026-12-30T18:03:40.493Z"
       }
     ],
     "unknown": {
       "status": "unknown",
-      "key": "57ee8476c19f574224b573efa1f040d92af9a0664a67492f7802df412556c825"
+      "key": "a76edc548ca412c4a77ea6d7bde276c6acbfe4919ff0af11fd4fadc111c209cb"
     },
     "bankBlocked": true
   },
@@ -238,10 +238,10 @@
     "i": 2,
     "receipts": [
       {
-        "at": 1798633520074,
-        "key": "f5cbafc504bfe8e1595344b74944aedd8dc33e81f40716c8b76ba95459854a8c",
+        "at": 1798653820231,
+        "key": "01092efde7dae447cf1ef5d8ffaa53ee6e7b2b41fad7c04073807f2cd5e6561a",
         "org": "sunrise",
-        "hash": "edbcc41b39a8ee86c7e212b5cf03e23576f8344e4b1d24607c54872fb9b9d989",
+        "hash": "dabba2dafb3deb1afc20d55bde6e4a5974f7dcc39e782c1700d6e3733bdc852d",
         "task": "finalai-day-MF-2291",
         "actor": "ledger-sunrise",
         "owner": "Nadia",
@@ -257,15 +257,15 @@
           "currency": "PKR"
         },
         "status": "verified",
-        "approval": "c8798da4-f1bd-4a85-941d-bc08d2d826ad",
+        "approval": "06c41362-aa3d-4ef0-97ed-aab61b121ff8",
         "revision": 2,
-        "reconciled": 1798633520170
+        "reconciled": 1798653820330
       },
       {
-        "at": 1798633520424,
-        "key": "84bf7f884d43729c1af19ddba5fcff0566bec74a31e92b40c3449e22173477bd",
+        "at": 1798653820538,
+        "key": "2f4259b360e108278ac23a785953d0eff86af26074a64bfd4203a39adeacb759",
         "org": "sunrise",
-        "hash": "f9882a09ddb20ae038613f4abb4d7810c6771f09c03856b71bac5fa8fe12717d",
+        "hash": "5669df6237f870832f3de57918db97662447934e65eaf52317f04826a31f90e0",
         "task": "finalai-day-MF-2291",
         "actor": "ledger-sunrise",
         "owner": "Nadia",
@@ -279,35 +279,35 @@
           "operation": "remove from Friday run"
         },
         "status": "verified",
-        "approval": "2333f4a6-d5e3-4d7c-a699-b0267c1e3a9d",
+        "approval": "b9855376-ff95-4d4d-9fd9-49c2ae2fff82",
         "revision": 2
       }
     ],
     "activity": [
       {
         "kind": "approved",
-        "at": "2026-12-30T12:25:19.635Z"
+        "at": "2026-12-30T18:03:39.727Z"
       },
       {
         "kind": "unknown",
-        "at": "2026-12-30T12:25:20.080Z"
+        "at": "2026-12-30T18:03:40.237Z"
       },
       {
         "kind": "verified",
-        "at": "2026-12-30T12:25:20.177Z"
+        "at": "2026-12-30T18:03:40.335Z"
       },
       {
         "kind": "approved",
-        "at": "2026-12-30T12:25:20.283Z"
+        "at": "2026-12-30T18:03:40.452Z"
       },
       {
         "kind": "verified",
-        "at": "2026-12-30T12:25:20.429Z"
+        "at": "2026-12-30T18:03:40.540Z"
       }
     ],
     "unknown": {
       "status": "unknown",
-      "key": "f5cbafc504bfe8e1595344b74944aedd8dc33e81f40716c8b76ba95459854a8c"
+      "key": "01092efde7dae447cf1ef5d8ffaa53ee6e7b2b41fad7c04073807f2cd5e6561a"
     },
     "bankBlocked": true
   },
@@ -316,10 +316,10 @@
     "i": 3,
     "receipts": [
       {
-        "at": 1798633522326,
-        "key": "98ad062e5ab49569003f048e465fb0d6b3f56ea80d074a935729058c4667d510",
+        "at": 1798653822020,
+        "key": "9292591cabf339385caa51ae295fc43ccf5364b38319899b76c408a90a232075",
         "org": "sunrise",
-        "hash": "0899ab7b870f6f8a154901afc0fdb107574ab05bede1c45f979a4023a8a6969d",
+        "hash": "fda4c22feb983af1066907b0d8b6bdddb9549217094f6fea39c5dea80e758571",
         "task": "finalcpu-day-MF-2291",
         "actor": "ledger-sunrise",
         "owner": "Nadia",
@@ -335,15 +335,15 @@
           "currency": "PKR"
         },
         "status": "verified",
-        "approval": "77d94b04-da55-4e5e-a646-875092f1b2b8",
+        "approval": "5f4a3e8a-ebb7-45d0-86d8-b9a32ed1e48f",
         "revision": 2,
-        "reconciled": 1798633522420
+        "reconciled": 1798653822142
       },
       {
-        "at": 1798633522664,
-        "key": "bfa3dbea850a06fbd8392317736d028d677bb6c9f2b3737e1a4bcb72e02211f5",
+        "at": 1798653822392,
+        "key": "e934dbf824c61bbaa56d801e932c6a2025807478dcf3e0b4ac93697bc616ac7c",
         "org": "sunrise",
-        "hash": "185dff79e2d57d284b76d170c7052a096b068f4038adfb2f87143255fcd3f62d",
+        "hash": "44a6e5b07d0760e340a65032bb22717b9af6186365fa60632666709f083ddc69",
         "task": "finalcpu-day-MF-2291",
         "actor": "ledger-sunrise",
         "owner": "Nadia",
@@ -357,35 +357,35 @@
           "operation": "remove from Friday run"
         },
         "status": "verified",
-        "approval": "bcf719d7-9a33-4119-8836-48a9e42699c2",
+        "approval": "9420b3b0-753c-4282-b207-288375aeb45e",
         "revision": 2
       }
     ],
     "activity": [
       {
         "kind": "approved",
-        "at": "2026-12-30T12:25:21.802Z"
+        "at": "2026-12-30T18:03:41.566Z"
       },
       {
         "kind": "unknown",
-        "at": "2026-12-30T12:25:22.332Z"
+        "at": "2026-12-30T18:03:42.026Z"
       },
       {
         "kind": "verified",
-        "at": "2026-12-30T12:25:22.430Z"
+        "at": "2026-12-30T18:03:42.145Z"
       },
       {
         "kind": "approved",
-        "at": "2026-12-30T12:25:22.552Z"
+        "at": "2026-12-30T18:03:42.274Z"
       },
       {
         "kind": "verified",
-        "at": "2026-12-30T12:25:22.670Z"
+        "at": "2026-12-30T18:03:42.396Z"
       }
     ],
     "unknown": {
       "status": "unknown",
-      "key": "98ad062e5ab49569003f048e465fb0d6b3f56ea80d074a935729058c4667d510"
+      "key": "9292591cabf339385caa51ae295fc43ccf5364b38319899b76c408a90a232075"
     },
     "bankBlocked": true
   },
@@ -394,10 +394,10 @@
     "i": 3,
     "receipts": [
       {
-        "at": 1798633522316,
-        "key": "7c36da96cc84e8d35060498cb822de913da9e849ac7685d7617a4deb1b18cb8a",
+        "at": 1798653822092,
+        "key": "b0ad8dd14de1bff224f3a618a532bb3f44daa3532277161993b02767096eba19",
         "org": "sunrise",
-        "hash": "a89d1c7aa889c1083cb37770b1a1ead5fe4eaeaa5a8b16ae5e97798070954e7b",
+        "hash": "4880e03c20c2344396a18e5d4c64089a789708ec876a008c5f11503157905814",
         "task": "finalai-day-MF-2291",
         "actor": "ledger-sunrise",
         "owner": "Nadia",
@@ -413,15 +413,15 @@
           "currency": "PKR"
         },
         "status": "verified",
-        "approval": "6b1913fe-3f07-429c-9741-65624250e94a",
+        "approval": "de51daf9-7fdf-41a8-87f3-3ebc7e2e4f2e",
         "revision": 2,
-        "reconciled": 1798633522412
+        "reconciled": 1798653822207
       },
       {
-        "at": 1798633522667,
-        "key": "0f5697599d1b7cf324299deee4ef423013e6a9c523c376f6c5f3f74db1bd7af8",
+        "at": 1798653822440,
+        "key": "e3cd28417c6e4c7fe31ae75c5647fb2b68b8c66cac7031d21d6dc1247e1d961e",
         "org": "sunrise",
-        "hash": "24bab3422abd75baa317a49f9d4d30f326f38f8eefbde819ab44dac0b6034c50",
+        "hash": "17cec598b735893ff1ecc12de699063bdb8c8610da777eb7dfb12997d67e4b74",
         "task": "finalai-day-MF-2291",
         "actor": "ledger-sunrise",
         "owner": "Nadia",
@@ -435,35 +435,35 @@
           "operation": "remove from Friday run"
         },
         "status": "verified",
-        "approval": "2d700e19-403a-45fa-8bc6-3c09eaa56adc",
+        "approval": "ac324ff7-92ea-4146-b1bd-46770cc5205a",
         "revision": 2
       }
     ],
     "activity": [
       {
         "kind": "approved",
-        "at": "2026-12-30T12:25:21.794Z"
+        "at": "2026-12-30T18:03:41.620Z"
       },
       {
         "kind": "unknown",
-        "at": "2026-12-30T12:25:22.322Z"
+        "at": "2026-12-30T18:03:42.096Z"
       },
       {
         "kind": "verified",
-        "at": "2026-12-30T12:25:22.419Z"
+        "at": "2026-12-30T18:03:42.215Z"
       },
       {
         "kind": "approved",
-        "at": "2026-12-30T12:25:22.553Z"
+        "at": "2026-12-30T18:03:42.353Z"
       },
       {
         "kind": "verified",
-        "at": "2026-12-30T12:25:22.674Z"
+        "at": "2026-12-30T18:03:42.446Z"
       }
     ],
     "unknown": {
       "status": "unknown",
-      "key": "7c36da96cc84e8d35060498cb822de913da9e849ac7685d7617a4deb1b18cb8a"
+      "key": "b0ad8dd14de1bff224f3a618a532bb3f44daa3532277161993b02767096eba19"
     },
     "bankBlocked": true
   }

@@ -1,5 +1,5 @@
 import { neon } from "@neondatabase/serverless";
-import { record } from "../../step-10-the-workers-own-identity/src/identity/core.js";
+import { record } from "./activity.js";
 import { preview, authorize } from "./policy/authorize.js";
 export async function transact(url, user, provider, scenario, request, fault) {
   const sql = neon(url),
@@ -7,7 +7,8 @@ export async function transact(url, user, provider, scenario, request, fault) {
   const task = (provider === "cpu" ? "finalcpu" : "finalai") + "-day-MF-2291";
   const scope = () =>
     sql.query("select set_config('app.org_id',$1,true)", [org]);
-  for (let i = 0; i < 5; i++) {
+  const retryBudget = 5;
+  for (let i = 0; i < retryBudget; i++) {
     const [, result] = await sql.transaction([
       scope(),
       sql.query(

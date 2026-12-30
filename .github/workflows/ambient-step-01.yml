@@ -1,0 +1,30 @@
+name: Step 01 reference day
+on:
+  push:
+    branches: [main, audit/step-01]
+    paths: ['step-01-the-reference-day-and-its-sources/**', '.github/workflows/ambient-step-01.yml']
+  pull_request:
+    branches: [main]
+    paths: ['step-01-the-reference-day-and-its-sources/**', '.github/workflows/ambient-step-01.yml']
+permissions:
+  contents: read
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: step-01-the-reference-day-and-its-sources
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm ci --no-audit --no-fund
+      - run: npm ci --prefix sources --no-audit --no-fund
+      - run: npm test
+      - run: npm run typecheck
+      - run: npm run evals
+      - run: npm run build

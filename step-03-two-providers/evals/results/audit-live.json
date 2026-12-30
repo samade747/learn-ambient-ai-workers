@@ -1,0 +1,18 @@
+{
+  "step": "03",
+  "mode": "recorded plan, deployed Worker",
+  "checked": "response and matching PostgreSQL receipt",
+  "receipts": [
+    "70e68431-9948-4dde-bc2e-8defe7bbc32f",
+    "ec623e03-e9a2-4378-89cf-85dfe1f86ae8",
+    "6b5ee521-a745-4cc1-abbc-e07b132d4ffb",
+    "b880feb6-1843-420f-8f97-960c4f364adf",
+    "b828beb2-649c-4763-9c4f-1c58f61ff659",
+    "f9bf1aff-5275-4bd7-a5d7-5a921f379762",
+    "47d86461-dff2-4628-948b-d0645865d2a5",
+    "e5064981-5191-4db8-9f83-a5dc358fef88",
+    "97c58678-3510-4756-9242-aec07541baae",
+    "361eb950-05b0-4147-a9cf-a5c1ff3ed99f",
+    "5b84c1cc-8cae-4abc-afd5-62e8a3017ff8"
+  ]
+}

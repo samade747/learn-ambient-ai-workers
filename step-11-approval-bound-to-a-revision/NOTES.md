@@ -1,8 +1,15 @@
-# Decisions
+# Step 11
 
-|Design call|Alternatives|Decision|By|Why|
+Route: On my own
+Workers: https://ambient-step-11-worker.aiagentixz.workers.dev
+Resources: Neon ambient-step-11, isolated Worker credentials
+Models: Workers AI Llama and CPU Qwen (recorded Step 10 inputs only)
+
+## Decisions
+
+|Design call|Alternatives|By|Decision|Why|
 |---|---|---|---|---|
-|Standing permission|Limited reminders, or fresh approval for every send and run change|Har supplier send aur payment-run change ke liye fresh owner approval|Me|Even a reminder can promise the wrong date. Keep each supplier communication and run edit under separate owner control.|
+|Standing permission|Limited reminders, or fresh approval for every send and run change|Me|Har supplier send aur payment-run change ke liye fresh owner approval|Even a reminder can promise the wrong date. Keep each supplier communication and run edit under separate owner control.|
 
 ## Challenge
 

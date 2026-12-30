@@ -2,7 +2,7 @@
   {
     "cost": 0,
     "approval": null,
-    "batch": "finalcpu-quiet",
+    "batch": "audit-cpu-quiet",
     "brief": {
       "fees": 450,
       "question": "Would an April price change work for the bakery?",
@@ -18,7 +18,7 @@
       ],
       "notify": false
     },
-    "task": "finalcpu-quiet-brief",
+    "task": "audit-cpu-quiet-brief",
     "duty": "brief",
     "provider": "cpu",
     "revision": 1,
@@ -26,7 +26,7 @@
     "org": "sunrise",
     "actor": "ledger-sunrise",
     "day": "2026-12-30",
-    "at": "2026-12-29T21:51:03.673Z",
+    "at": "2026-12-30T18:03:46.507Z",
     "taskCost": 0
   }
 ]

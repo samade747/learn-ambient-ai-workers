@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { authorize, preview } from "../src/policy/authorize.js";
-import ai from "../../step-10-the-workers-own-identity/verification/workers-ai-day.json" with { type: "json" };
-import cpu from "../../step-10-the-workers-own-identity/verification/cpu-day.json" with { type: "json" };
+import ai from "../fixtures/workers-ai-day.json" with { type: "json" };
+import cpu from "../fixtures/cpu-day.json" with { type: "json" };
 export const context = (provider) => {
   const source = (provider === "cpu" ? cpu : ai)
     .filter((x) => x.kind === "revision")

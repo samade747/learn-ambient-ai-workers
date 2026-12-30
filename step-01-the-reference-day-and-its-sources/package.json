@@ -1,0 +1,47 @@
+{
+  "name": "ambient-step-01-worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "npm run fixtures && npm run architecture && vitest run --maxWorkers=2",
+    "golden": "vitest run tests/golden.test.ts",
+    "batch": "vitest run tests/batch.test.ts --disableConsoleIntercept",
+    "dev": "cf dev",
+    "send": "node scripts/send.mjs",
+    "crash": "node scripts/crash.mjs",
+    "ledger": "node scripts/ledger.mjs",
+    "advance": "node scripts/advance.mjs",
+    "batch:live": "node scripts/batch-50.mjs",
+    "event": "node scripts/event.mjs",
+    "review": "node scripts/review.mjs",
+    "process": "node scripts/process.mjs",
+    "revoke": "node scripts/revoke.mjs",
+    "typecheck": "tsc --noEmit",
+    "architecture": "bash scripts/check-architecture.sh",
+    "deploy": "cf deploy",
+    "build": "vite build && cd sources && vite build",
+    "fixtures": "sha256sum -c frozen.sha256 && node scripts/fixtures.mjs",
+    "evals": "npm run fixtures && vitest run tests/reference-day.test.ts --disableConsoleIntercept"
+  },
+  "dependencies": {
+    "@earendil-works/pi-ai": "1.8.0",
+    "@earendil-works/pi-durable": "1.8.0",
+    "@earendil-works/pi-schema": "1.8.0",
+    "@modelcontextprotocol/server": "2.4.0",
+    "@neondatabase/serverless": "^1.2.2",
+    "@openai/agents": "^0.22.0",
+    "agents": "0.35.0",
+    "yaml": "2.8.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "2.2.3",
+    "@cloudflare/vitest-plugin": "1.13.2",
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "cf": "1.4.0",
+    "esbuild": "0.28.2",
+    "typescript": "^5.9.0",
+    "vite": "8.4.0",
+    "vitest": "^4.1.12"
+  }
+}
