@@ -1,0 +1,29 @@
+name: Step 11 exact approvals
+on:
+  push:
+    branches: [main, step-11/approval]
+    paths: ['step-11-approval-bound-to-a-revision/**', '.github/workflows/ambient-step-11.yml', 'step-10-the-workers-own-identity/**']
+  pull_request:
+    branches: [main]
+    paths: ['step-11-approval-bound-to-a-revision/**', '.github/workflows/ambient-step-11.yml', 'step-10-the-workers-own-identity/**']
+permissions:
+  contents: read
+jobs:
+  approvals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: step-11-approval-bound-to-a-revision
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm ci --prefix ../step-09-the-reference-day-end-to-end --no-audit --no-fund
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - run: npm run build
+      - run: node scripts/report.mjs && git diff --exit-code -- evals benchmarks

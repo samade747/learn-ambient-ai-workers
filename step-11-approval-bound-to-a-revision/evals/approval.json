@@ -1,0 +1,29 @@
+{
+  "inputs": "Step 10 frozen live revisions",
+  "providers": [
+    "cpu",
+    "workers-ai"
+  ],
+  "repetitions": 3,
+  "cases": [
+    "body changed",
+    "to changed",
+    "from changed",
+    "amount changed",
+    "invoice changed",
+    "date changed",
+    "currency changed",
+    "payee changed",
+    "source version",
+    "bank row",
+    "expired",
+    "double",
+    "different action",
+    "missing",
+    "Crescent approval",
+    "timeout",
+    "rollback",
+    "run edit"
+  ],
+  "passed": 108
+}

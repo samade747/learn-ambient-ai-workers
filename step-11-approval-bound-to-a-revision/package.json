@@ -1,0 +1,16 @@
+{
+  "name": "ambient-approval",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "bash scripts/check-architecture.sh && node --test evals/*.test.js",
+    "build": "esbuild src/index.js --bundle --format=esm --external:cloudflare:* --outfile=dist/index.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "prettier": "^3.5.0"
+  }
+}
