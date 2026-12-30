@@ -2,7 +2,7 @@
   {
     "cost": 0,
     "approval": null,
-    "batch": "finalcpu-day",
+    "batch": "audit-cpu-day",
     "brief": {
       "fees": 0,
       "balance": 210000,
@@ -21,7 +21,7 @@
       ],
       "notify": false
     },
-    "task": "finalcpu-day-brief",
+    "task": "audit-cpu-day-brief",
     "duty": "brief",
     "provider": "cpu",
     "revision": 1,
@@ -29,14 +29,14 @@
     "org": "sunrise",
     "actor": "ledger-sunrise",
     "day": "2026-12-30",
-    "at": "2026-12-29T21:50:55.639Z",
+    "at": "2026-12-30T18:03:36.517Z",
     "taskCost": 0
   },
   {
     "cost": 0,
     "approval": null,
-    "id": "6240ba9a-beb1-4ee3-8bb9-77500cee6748",
-    "task": "finalcpu-day-MF-2291",
+    "id": "f46c3dcb-03b9-473e-a863-4f40be460f63",
+    "task": "audit-cpu-day-MF-2291",
     "duty": "bills",
     "provider": "cpu",
     "revision": 1,
@@ -44,9 +44,9 @@
     "org": "sunrise",
     "actor": "ledger-sunrise",
     "day": "2026-12-30",
-    "at": "2026-12-29T21:50:55.660Z",
+    "at": "2026-12-30T18:03:36.547Z",
     "taskCost": 0,
-    "request": "cae862b4-5bbf-48bc-a254-a65f296f4506",
+    "request": "71d8c509-4638-4436-a2aa-b8977cf07893",
     "input": 87,
     "output": 8,
     "model": "qwen-2.5-0.5b-instruct-q4-k-m"
@@ -54,8 +54,8 @@
   {
     "cost": 0,
     "approval": null,
-    "id": "bd4d51df-a646-4e44-a123-06be4e0322b8",
-    "task": "finalcpu-day-MF-2291",
+    "id": "1ba92815-b07f-49e7-878e-c37289263523",
+    "task": "audit-cpu-day-MF-2291",
     "duty": "bills",
     "provider": "cpu",
     "revision": 1,
@@ -63,9 +63,9 @@
     "org": "sunrise",
     "actor": "ledger-sunrise",
     "day": "2026-12-30",
-    "at": "2026-12-29T21:50:58.048Z",
+    "at": "2026-12-30T18:03:39.206Z",
     "taskCost": 0,
-    "request": "d2166f61-d3e0-4dbb-ac79-45be3e4fe64c",
+    "request": "c40c88fd-92b9-4d04-abdb-2aa9326ec298",
     "input": 96,
     "output": 4,
     "model": "qwen-2.5-0.5b-instruct-q4-k-m"
@@ -128,10 +128,10 @@
       "urgent": false,
       "overnight": false,
       "route": "alert",
-      "task": "finalcpu-day-MF-2291",
+      "task": "audit-cpu-day-MF-2291",
       "reason": "message/terms-conflict"
     },
-    "task": "finalcpu-day-MF-2291",
+    "task": "audit-cpu-day-MF-2291",
     "duty": "bills",
     "provider": "cpu",
     "revision": 1,
@@ -139,7 +139,7 @@
     "org": "sunrise",
     "actor": "ledger-sunrise",
     "day": "2026-12-30",
-    "at": "2026-12-29T21:51:00.153Z",
+    "at": "2026-12-30T18:03:41.446Z",
     "taskCost": 0
   },
   {
@@ -173,7 +173,7 @@
         "action": "Draft: Can we keep the approved payment date?"
       }
     ],
-    "task": "finalcpu-day-MF-2291",
+    "task": "audit-cpu-day-MF-2291",
     "duty": "bills",
     "provider": "cpu",
     "revision": 1,
@@ -181,14 +181,14 @@
     "org": "sunrise",
     "actor": "ledger-sunrise",
     "day": "2026-12-30",
-    "at": "2026-12-29T21:51:00.153Z",
+    "at": "2026-12-30T18:03:41.446Z",
     "taskCost": 0
   },
   {
     "cost": 0,
     "approval": null,
-    "id": "8b1439df-8c0d-407b-a0fa-cb5bcb666bc1",
-    "task": "finalcpu-day-MF-2291",
+    "id": "fa1adccc-bfee-4627-bede-969f37cbba95",
+    "task": "audit-cpu-day-MF-2291",
     "duty": "bills",
     "provider": "cpu",
     "revision": 2,
@@ -196,9 +196,9 @@
     "org": "sunrise",
     "actor": "ledger-sunrise",
     "day": "2026-12-30",
-    "at": "2026-12-29T21:51:00.174Z",
+    "at": "2026-12-30T18:03:41.476Z",
     "taskCost": 0,
-    "request": "263b21bc-830a-4e39-a523-776e2561e979",
+    "request": "dee99fc0-dc76-4bc7-a608-5f9dcd1339ae",
     "input": 67,
     "output": 8,
     "model": "qwen-2.5-0.5b-instruct-q4-k-m"
@@ -206,8 +206,8 @@
   {
     "cost": 0,
     "approval": null,
-    "id": "d9b20d26-6f50-4e44-b97a-b701b2091fd2",
-    "task": "finalcpu-day-MF-2291",
+    "id": "f2d95c7e-3b17-41f0-8dc0-a362ab637914",
+    "task": "audit-cpu-day-MF-2291",
     "duty": "bills",
     "provider": "cpu",
     "revision": 2,
@@ -215,9 +215,9 @@
     "org": "sunrise",
     "actor": "ledger-sunrise",
     "day": "2026-12-30",
-    "at": "2026-12-29T21:51:01.692Z",
+    "at": "2026-12-30T18:03:44.321Z",
     "taskCost": 0,
-    "request": "37bb05ca-cbbd-4d67-becd-241390dbd03c",
+    "request": "7d386c9b-6e3c-464f-8bf2-9add04762740",
     "input": 96,
     "output": 4,
     "model": "qwen-2.5-0.5b-instruct-q4-k-m"
@@ -279,10 +279,10 @@
       "urgent": false,
       "overnight": false,
       "route": "alert",
-      "task": "finalcpu-day-MF-2291",
+      "task": "audit-cpu-day-MF-2291",
       "reason": "bank/reserve-breach"
     },
-    "task": "finalcpu-day-MF-2291",
+    "task": "audit-cpu-day-MF-2291",
     "duty": "bills",
     "provider": "cpu",
     "revision": 2,
@@ -290,7 +290,7 @@
     "org": "sunrise",
     "actor": "ledger-sunrise",
     "day": "2026-12-30",
-    "at": "2026-12-29T21:51:03.516Z",
+    "at": "2026-12-30T18:03:46.224Z",
     "taskCost": 0
   },
   {
@@ -314,7 +314,7 @@
         "action": "Draft: Can we defer until settlement clears?"
       }
     ],
-    "task": "finalcpu-day-MF-2291",
+    "task": "audit-cpu-day-MF-2291",
     "duty": "bills",
     "provider": "cpu",
     "revision": 2,
@@ -322,7 +322,7 @@
     "org": "sunrise",
     "actor": "ledger-sunrise",
     "day": "2026-12-30",
-    "at": "2026-12-29T21:51:03.516Z",
+    "at": "2026-12-30T18:03:46.224Z",
     "taskCost": 0
   }
 ]

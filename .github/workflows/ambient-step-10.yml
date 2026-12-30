@@ -2,10 +2,10 @@ name: Step 10 worker identity
 on:
   push:
     branches: [main, step-10/identity]
-    paths: ['step-10-the-workers-own-identity/**', '.github/workflows/ambient-step-10.yml','step-09-the-reference-day-end-to-end/**']
+    paths: ['step-10-the-workers-own-identity/**', '.github/workflows/ambient-step-10.yml']
   pull_request:
     branches: [main]
-    paths: ['step-10-the-workers-own-identity/**', '.github/workflows/ambient-step-10.yml','step-09-the-reference-day-end-to-end/**']
+    paths: ['step-10-the-workers-own-identity/**', '.github/workflows/ambient-step-10.yml']
 permissions:
   contents: read
 jobs:
@@ -22,8 +22,8 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 24
-      - run: npm ci --prefix ../step-09-the-reference-day-end-to-end --no-audit --no-fund
       - run: npm ci --no-audit --no-fund
-      - run: npm test
+      - run: npm run typecheck
+      - run: npm run evals
       - run: npm run build
       - run: node scripts/verify.mjs && git diff --exit-code -- benchmarks/identity.json

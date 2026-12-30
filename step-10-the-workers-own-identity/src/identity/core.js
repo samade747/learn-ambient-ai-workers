@@ -1,10 +1,10 @@
-import data from "../../../step-09-the-reference-day-end-to-end/sources/data.json" with { type: "json" };
-import { verifyOptions } from "../../../step-09-the-reference-day-end-to-end/src/money/index.ts";
-import { brief } from "../../../step-09-the-reference-day-end-to-end/src/triggers/plan.ts";
+import data from "../data.json" with { type: "json" };
+import { verifyOptions } from "../money/index.ts";
+import { brief } from "../triggers/plan.ts";
 import {
   decide,
   policy,
-} from "../../../step-09-the-reference-day-end-to-end/src/alerts/rules.ts";
+} from "../alerts/rules.ts";
 const date = () => new Date(Date.now() + 18000000).toISOString().slice(0, 10);
 const sum = (rows) => rows.reduce((n, r) => n + r.cost, 0);
 export const today = (s) => s.rows.filter((r) => r.day === date());
@@ -54,7 +54,7 @@ export function mail(p, revision) {
       " for a person.",
   };
 }
-const maximum = 100000;
+const maxCost = 100000;
 export function reserve(s, c, id) {
   const tasks = s.rows.filter((r) => r.task === c.task);
   if (tasks.some((r) => r.kind === "stop" || r.id === id)) return false;
@@ -66,7 +66,7 @@ export function reserve(s, c, id) {
   };
   for (const [reason, rows] of Object.entries(scopes)) {
     if (
-      sum(rows) + maximum > s.p.limits[reason] ||
+      sum(rows) + maxCost > s.p.limits[reason] ||
       (reason === "task" && tasks.filter((r) => r.kind === "model").length >= 8)
     ) {
       const key =
@@ -85,13 +85,13 @@ export function reserve(s, c, id) {
       return false;
     }
   }
-  record(s, c, "reserved", { id, cost: maximum });
+  record(s, c, "reserved", { id, cost: maxCost });
   return true;
 }
 export function settle(s, id, r) {
   const row = s.rows.find((r) => r.id === id && r.kind === "reserved");
   const cost = Math.round(r.cost * 1e9);
-  if (!row || !Number.isSafeInteger(cost) || cost < 0 || cost > maximum)
+  if (!row || !Number.isSafeInteger(cost) || cost < 0 || cost > maxCost)
     throw Error("invalid receipt");
   Object.assign(row, {
     kind: "model",

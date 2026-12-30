@@ -1,4 +1,12 @@
 # Step 04
+
+Route: On my own
+Workers: https://ambient-step-04-worker.aiagentixz.workers.dev, https://ambient-step-04-sources.aiagentixz.workers.dev
+Resources: Neon ambient-step-04, isolated Worker credentials
+Models: Workers AI Llama and CPU Qwen
+
+## Decisions
+
 | Author | Decision | Alternatives and reasoning |
 |---|---|---|
 | Codex, provisional | Withhold options for a stale or missing bank feed. Withhold deferred options without forecast. Ask Nadia to reconcile mismatched amounts before proceeding. | A warning on an unchecked option risks approval against yesterday's cash. Blocking a fully funded payment solely for a missing forecast needlessly hides a safe choice. |

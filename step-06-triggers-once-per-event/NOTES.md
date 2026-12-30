@@ -1,4 +1,12 @@
 # Step 06
+
+Route: On my own
+Workers: https://ambient-step-06-worker.aiagentixz.workers.dev, https://ambient-step-06-sources.aiagentixz.workers.dev
+Resources: Neon ambient-step-06, isolated Worker credentials
+Models: Workers AI Llama and CPU Qwen
+
+## Decisions
+
 | Author | Alternatives | Decision |
 |---|---|---|
 | Codex, provisional | Poll all duties or mix local schedules and events. Deduplicate on amount or on source identity. | Schedule the weekday brief. Bills and missing evidence react to changes. Close uses reminders and replies. Key mail by Message-ID, bank by row, document by supplier, invoice and revision, calendar by occurrence. Tenant and scenario partition every key. Key actions independently so forwarded invoices do not create another draft. |

@@ -1,7 +1,8 @@
 # Step 01 · Sunrise Bakery
-Workers: local only. No public URLs.
-Resources: two isolated local Workers and Lab 34 SQLite records. No Neon branch.
-Models: recorded only.
+
+Workers: https://ambient-step-01-worker.aiagentixz.workers.dev, https://ambient-step-01-sources.aiagentixz.workers.dev
+Resources: Neon ambient-step-01, isolated Worker credentials
+Models: recorded plan only
 
 Route: On my own
 Hours: learner time unreported

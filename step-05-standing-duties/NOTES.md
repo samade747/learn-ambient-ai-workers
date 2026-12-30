@@ -1,5 +1,13 @@
 # Standing duties
 
+Route: On my own
+Workers: https://ambient-step-05-worker.aiagentixz.workers.dev, https://ambient-step-05-sources.aiagentixz.workers.dev
+Resources: Neon ambient-step-05, isolated Worker credentials
+Models: Workers AI Llama and CPU Qwen
+
+
+## Decisions
+
 | Author | Alternatives | Decision |
 |---|---|---|
 | Codex, provisional | Allow free-form instructions or restrict changes to named fields | Owners choose scope, time and lifecycle. Only the accountant proposes a close deadline, and the owner confirms it. Source lists, private delivery, quiet hours, level 1, approval and run limits are fixed. Reject unknown instructions and request clarification. |

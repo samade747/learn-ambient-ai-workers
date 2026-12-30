@@ -1,11 +1,16 @@
 import { neon } from "@neondatabase/serverless";
-import { identity } from "../../../step-09-the-reference-day-end-to-end/src/contracts/identity.ts";
-import { memories } from "../../../step-09-the-reference-day-end-to-end/src/memory/index.ts";
+import { memories } from "./preferences.ts";
 import {
   classify,
   propose,
-} from "../../../step-09-the-reference-day-end-to-end/src/models/port.ts";
-export const auth = (req, env) => identity(req, env);
+} from "../models/port.ts";
+export function auth(req,env){
+ const {SUNRISE_KEY:a,CRESCENT_KEY:b}=env
+ if(!a||!b||a===b)return
+ const token=req.headers.get("authorization")
+ if(token==="Bearer "+a)return "sunrise"
+ if(token==="Bearer "+b)return "crescent"
+}
 export async function store(env, org) {
   const sql = neon(env.DATABASE_URL);
   async function query(q, args) {

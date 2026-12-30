@@ -1,5 +1,10 @@
 # Step 03 · Two providers
 
+Route: On my own
+Workers: https://ambient-step-03-worker.aiagentixz.workers.dev, https://ambient-step-03-sources.aiagentixz.workers.dev
+Resources: Neon ambient-step-03, isolated Worker credentials
+Models: Workers AI Llama and CPU Qwen
+
 Started from merged Step 02 commit 89f7ee5beae96290ffd20e7e7bf96748c8e8c79c. Local Workers use ambient-step-03 names and fresh sandbox credentials. The Neon branch ambient-step-03 is a child of ambient-step-02. Inherited table names are retained for migration compatibility. Step 03 is deployed under its own service names. See run.md for live evidence and remaining provider access. Earlier benchmark records are inherited regression evidence.
 
 ## Decisions

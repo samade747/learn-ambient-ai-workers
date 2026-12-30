@@ -9,8 +9,8 @@
       "calls": 4,
       "stops": 0,
       "taskNanoUSD": {
-        "finalai-day-brief": 0,
-        "finalai-day-MF-2291": 142670
+        "audit-workers-ai-day-brief": 0,
+        "audit-workers-ai-day-MF-2291": 141820
       }
     },
     {
@@ -20,7 +20,7 @@
       "calls": 0,
       "stops": 0,
       "taskNanoUSD": {
-        "finalai-quiet-brief": 0
+        "audit-workers-ai-quiet-brief": 0
       }
     },
     {
@@ -30,8 +30,8 @@
       "calls": 5,
       "stops": 1,
       "taskNanoUSD": {
-        "finalai-loop-brief": 0,
-        "finalai-loop-MF-2291": 178520
+        "audit-workers-ai-loop-brief": 0,
+        "audit-workers-ai-loop-MF-2291": 180220
       }
     },
     {
@@ -41,8 +41,8 @@
       "calls": 4,
       "stops": 0,
       "taskNanoUSD": {
-        "finalcpu-day-brief": 0,
-        "finalcpu-day-MF-2291": 0
+        "audit-cpu-day-brief": 0,
+        "audit-cpu-day-MF-2291": 0
       }
     },
     {
@@ -52,7 +52,7 @@
       "calls": 0,
       "stops": 0,
       "taskNanoUSD": {
-        "finalcpu-quiet-brief": 0
+        "audit-cpu-quiet-brief": 0
       }
     },
     {
@@ -62,8 +62,8 @@
       "calls": 8,
       "stops": 1,
       "taskNanoUSD": {
-        "finalcpu-loop-brief": 0,
-        "finalcpu-loop-MF-2291": 0
+        "audit-cpu-loop-brief": 0,
+        "audit-cpu-loop-MF-2291": 0
       }
     }
   ]
