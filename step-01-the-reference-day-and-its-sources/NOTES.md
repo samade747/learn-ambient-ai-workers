@@ -35,4 +35,4 @@ Nadia controls payments and outgoing messages. Imran signs entries and the close
 
 ## Evidence and outstanding work
 
-Run npm ci, npm run typecheck, npm run build, npm test and npm run evals. The evidence in run.md is local. Step 01 uses the Lab 34 code, a separate MCP service and synthetic identities. No Neon branch, live sign-in integration or public deployment. Hosted endpoints, the learner's signature and buyer co-signature, buyer feedback, a personal reflection, hours and student Git milestones remain open.
+Run npm ci, npm run typecheck, npm run build, npm test and npm run evals. The [hosted audit](evals/report.md) now supplements the original local Lab 34 run. Separate Worker and MCP deployments use synthetic identities and an isolated Neon branch. Buyer feedback, signatures, personal reflection, hours and proof of the original pre-code sequence remain open.

@@ -3,6 +3,8 @@
 Route: On my own
 Hours: learner time unreported
 
+This is the historical readiness snapshot. The audit restored the files and verified hosted runs in later steps. See Step 01 for the first deployment and Step 10 for both live model paths.
+
 Checked 23 December 2026 UTC. The entry route is Learn MCP Step 21 plus the Brightline accounts payable desk from Labs 33 and 34. The Academy fork currently shows Step 04.
 
 ## Five checks
