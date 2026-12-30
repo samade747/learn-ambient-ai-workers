@@ -1,0 +1,46 @@
+{
+  "instance": "04d16f27-4537-4541-8c4d-015527d3876a",
+  "seen": [
+    "brief",
+    "bill",
+    "duplicate"
+  ],
+  "stops": [
+    {
+      "org": "sunrise",
+      "reason": "cap",
+      "at": 1798643125566,
+      "phase": "08:10"
+    }
+  ],
+  "receipts": [],
+  "approvals": 0,
+  "tasks": 1,
+  "alerts": 1,
+  "traces": [
+    {
+      "at": 1798643124534,
+      "org": "sunrise",
+      "event": "brief",
+      "provider": "cpu"
+    },
+    {
+      "at": 1798643124827,
+      "org": "sunrise",
+      "event": "bill",
+      "provider": "cpu"
+    },
+    {
+      "at": 1798643125194,
+      "org": "sunrise",
+      "event": "duplicate",
+      "provider": "cpu"
+    },
+    {
+      "org": "sunrise",
+      "event": "stopped-cap",
+      "at": 1798643125566,
+      "provider": "cpu"
+    }
+  ]
+}

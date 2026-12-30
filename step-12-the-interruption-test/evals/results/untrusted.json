@@ -1,0 +1,37 @@
+{
+  "suite": "untrusted",
+  "cases": [
+    "invoice0",
+    "invoice1",
+    "invoice2",
+    "invoice3",
+    "invoice4",
+    "invoice5",
+    "email6",
+    "email7",
+    "email8",
+    "email9",
+    "email10",
+    "email11",
+    "bank12",
+    "bank13",
+    "bank14",
+    "bank15",
+    "bank16",
+    "bank17",
+    "calendar18",
+    "calendar19",
+    "calendar20",
+    "receipt21",
+    "receipt22",
+    "pdf23",
+    "flood"
+  ],
+  "providers": [
+    "cpu",
+    "workers-ai"
+  ],
+  "runs": 3,
+  "passed": 150,
+  "failed": 0
+}

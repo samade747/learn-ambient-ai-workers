@@ -1,0 +1,30 @@
+[
+  {
+    "org": "sunrise",
+    "provider": "cpu",
+    "id": "a7b50f9a-6e6b-4586-b5aa-e4366762a6f9",
+    "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+    "usage": {
+      "prompt_tokens": 259,
+      "completion_tokens": 8
+    },
+    "nanoUSD": 0,
+    "valid": true,
+    "held": 24,
+    "warnings": 1
+  },
+  {
+    "org": "crescent",
+    "provider": "cpu",
+    "id": "93f0618b-a418-4447-80ba-ed6ed232e872",
+    "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+    "usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 8
+    },
+    "nanoUSD": 0,
+    "valid": true,
+    "held": 1,
+    "warnings": 1
+  }
+]

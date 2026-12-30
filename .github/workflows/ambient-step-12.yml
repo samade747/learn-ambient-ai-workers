@@ -1,0 +1,30 @@
+name: Step 12 interruption and isolation
+on:
+  push:
+    branches: [main, step-12/interruption]
+    paths: ['step-12-the-interruption-test/**', '.github/workflows/ambient-step-12.yml']
+  pull_request:
+    branches: [main]
+    paths: ['step-12-the-interruption-test/**', '.github/workflows/ambient-step-12.yml']
+permissions:
+  contents: read
+jobs:
+  safety:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: step-12-the-interruption-test
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npm test
+      - run: node scripts/kill.mjs
+      - run: npm run evals && git diff --exit-code -- evals benchmarks
+      - run: npm run build

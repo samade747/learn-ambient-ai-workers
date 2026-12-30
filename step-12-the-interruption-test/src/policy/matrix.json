@@ -1,0 +1,5 @@
+{
+  "bills": { "owner": ["send", "remove"], "accountant": [], "viewer": [] },
+  "brief": { "owner": [], "accountant": [], "viewer": [] },
+  "standing": []
+}
