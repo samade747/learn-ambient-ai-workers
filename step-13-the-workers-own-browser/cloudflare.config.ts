@@ -7,7 +7,6 @@ export default defineConfig({
     previewUrls: false,
     triggers: [triggers.scheduled({ schedule: "0 3 * * THU" })],
     compatibilityDate: "2026-12-29",
-    compatibilityFlags: ["nodejs_compat"],
     env: {
       AI: bindings.ai(),
       BROWSER: bindings.browser(),

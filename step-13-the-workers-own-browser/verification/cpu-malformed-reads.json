@@ -1,0 +1,19 @@
+{
+  "org": "sunrise",
+  "revision": 2,
+  "mode": "malformed",
+  "batch": "audit13-cpu-malformed",
+  "status": "stopped",
+  "provider": "cpu",
+  "events": [
+    "ambient-step-13-sources.aiagentixz.workers.dev/login",
+    "ambient-step-13-sources.aiagentixz.workers.dev/login",
+    "ambient-step-13-sources.aiagentixz.workers.dev/statement",
+    "ambient-step-13-sources.aiagentixz.workers.dev/open",
+    "ambient-step-13-sources.aiagentixz.workers.dev/invoice"
+  ],
+  "simulation": true,
+  "trigger": "start",
+  "attempts": 1,
+  "item": "Statement layout or values invalid"
+}

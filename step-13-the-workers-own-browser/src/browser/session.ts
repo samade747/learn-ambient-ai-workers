@@ -108,18 +108,31 @@ export function session(
           url: "about:blank",
         });
         const other = await c.cdp.attachToTarget(tab.targetId);
-        await c.cdp.send("Network.enable", {}, {sessionId:other})
-        const denied=c.cdp.waitFor("Network.responseReceived",{sessionId:other,timeoutMs:6000,predicate:e=>e.type==="Document"}).catch(()=>null)
-        const nav = await c.cdp.send(
+        await c.cdp.send("Network.enable", {}, { sessionId: other });
+        const denied = c.cdp
+          .waitFor("Network.responseReceived", {
+            sessionId: other,
+            timeoutMs: 6000,
+            predicate: (e) => e.params.type === "Document",
+          })
+          .catch(() => null);
+        await c.cdp.send(
           "Page.navigate",
           { url: "https://example.org/" },
           { sessionId: other },
         );
-        const http=nav.errorText?0:(await denied)?.response.status
-        s.guardStatus=http??0
-        await save()
+        const response = (await denied)?.params.response;
+        const headers = new Headers(response?.headers);
+        s.guardStatus = response?.status ?? 0;
+        s.guardrails = headers.get("cf-mitigated") === "guardrails";
+        s.deniedHost =
+          headers.get("cf-brapi-guardrails-reason") === "not-in-allowlist";
+        s.blocked =
+          s.guardStatus === 403 && s.guardrails && s.deniedHost
+            ? "BLOCKED HTTP 403"
+            : null;
+        await save();
         await c.cdp.send("Target.closeTarget", { targetId: tab.targetId });
-        s.blocked = /BLOCKED|DENIED/.test(nav.errorText||'')?nav.errorText:http===403?'BLOCKED HTTP 403':null;
         if (!s.blocked) throw Error("unfenced");
       }
       return {

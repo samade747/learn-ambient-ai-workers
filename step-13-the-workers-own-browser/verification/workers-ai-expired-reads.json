@@ -1,0 +1,15 @@
+{
+  "org": "sunrise",
+  "revision": 2,
+  "mode": "expired",
+  "batch": "audit13-workers-ai-expired",
+  "status": "stopped",
+  "provider": "workers-ai",
+  "events": [
+    "ambient-step-13-sources.aiagentixz.workers.dev/login"
+  ],
+  "simulation": true,
+  "trigger": "start",
+  "attempts": 1,
+  "item": "Sign-in expired"
+}

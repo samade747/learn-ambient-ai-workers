@@ -43,7 +43,7 @@ for (const provider of (process.env.PROVIDERS || "workers-ai,cpu").split(",")) {
         await call("approve", 403, { ...x.action, revision: 1 });
         await call("approve", 403, { ...x.action, hash: "wrong" });
         x = await call("approve", 200, x.action);
-        if(phase!=="reads")await new Promise((r) => setTimeout(r, 63000));
+        if (phase !== "reads") await new Promise((r) => setTimeout(r, 63000));
       }
       if (!x.uploads) x = await call("interrupt");
       assert.equal(x.status, "uploading");
@@ -73,6 +73,6 @@ for (const provider of (process.env.PROVIDERS || "workers-ai,cpu").split(",")) {
       "verification/" + provider + "-" + mode + "-" + phase + ".json",
       JSON.stringify(x, null, 2) + "\n",
     );
-    if(phase!=="reads")await new Promise((r) => setTimeout(r, 63000));
+    if (phase !== "reads") await new Promise((r) => setTimeout(r, 63000));
   }
 }

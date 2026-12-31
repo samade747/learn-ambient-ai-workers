@@ -1,0 +1,47 @@
+{
+  "org": "sunrise",
+  "item": null,
+  "mode": "match",
+  "batch": "audit13-cpu-match",
+  "events": [
+    "ambient-step-13-sources.aiagentixz.workers.dev/login",
+    "ambient-step-13-sources.aiagentixz.workers.dev/login",
+    "ambient-step-13-sources.aiagentixz.workers.dev/statement",
+    "ambient-step-13-sources.aiagentixz.workers.dev/open",
+    "ambient-step-13-sources.aiagentixz.workers.dev/invoice",
+    "ambient-step-13-sources.aiagentixz.workers.dev/login",
+    "ambient-step-13-sources.aiagentixz.workers.dev/login",
+    "ambient-step-13-sources.aiagentixz.workers.dev/advice",
+    "ambient-step-13-sources.aiagentixz.workers.dev/advice"
+  ],
+  "status": "uploading",
+  "trigger": "start",
+  "approval": {
+    "at": 1798742317951,
+    "hash": "df0095bef940e09739549ad2faff7cef5c9e461e656fa190a676bad680079a6c",
+    "actor": "Nadia",
+    "payment": true,
+    "revision": 2
+  },
+  "attempts": 2,
+  "document": {
+    "data": {
+      "amount": 84000,
+      "invoice": "MF-2291",
+      "currency": "PKR"
+    },
+    "source": "ambient-step-13-sources.aiagentixz.workers.dev/invoice"
+  },
+  "provider": "cpu",
+  "revision": 2,
+  "untrusted": {
+    "note": "",
+    "amount": 84000,
+    "invoice": "MF-2291",
+    "currency": "PKR"
+  },
+  "simulation": true,
+  "submit": true,
+  "interrupt": false,
+  "uploads": 1
+}

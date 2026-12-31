@@ -1,0 +1,17 @@
+{
+  "org": "sunrise",
+  "revision": 2,
+  "mode": "redesign",
+  "batch": "audit13-cpu-redesign",
+  "status": "stopped",
+  "provider": "cpu",
+  "events": [
+    "ambient-step-13-sources.aiagentixz.workers.dev/login",
+    "ambient-step-13-sources.aiagentixz.workers.dev/login",
+    "ambient-step-13-sources.aiagentixz.workers.dev/statement"
+  ],
+  "simulation": true,
+  "trigger": "start",
+  "attempts": 1,
+  "item": "Statement layout or values invalid"
+}

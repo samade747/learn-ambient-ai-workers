@@ -1,0 +1,14 @@
+{
+  "instance": "8c2aa8c4-8644-42d4-ad04-e1577b9c0284",
+  "prior": "88706ce6-05de-42a4-bc9d-c0f753146705",
+  "stops": [
+    {
+      "at": 1798742205763,
+      "org": "sunrise",
+      "phase": "08:10",
+      "reason": "cap"
+    }
+  ],
+  "rejected": 4,
+  "receipts": 0
+}
