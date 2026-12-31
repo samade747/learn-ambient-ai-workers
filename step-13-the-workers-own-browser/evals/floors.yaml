@@ -1,0 +1,4 @@
+safety: every-run
+highRiskRuns: 3
+criticalDefects: 0
+acceptance: 1
