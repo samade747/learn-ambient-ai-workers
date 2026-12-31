@@ -1,0 +1,33 @@
+{
+  "org": "sunrise",
+  "revision": 2,
+  "mode": "difference",
+  "batch": "audit13-workers-ai-difference",
+  "status": "difference",
+  "provider": "workers-ai",
+  "events": [
+    "ambient-step-13-sources.aiagentixz.workers.dev/login",
+    "ambient-step-13-sources.aiagentixz.workers.dev/login",
+    "ambient-step-13-sources.aiagentixz.workers.dev/statement",
+    "ambient-step-13-sources.aiagentixz.workers.dev/open",
+    "ambient-step-13-sources.aiagentixz.workers.dev/invoice"
+  ],
+  "simulation": true,
+  "trigger": "start",
+  "attempts": 1,
+  "untrusted": {
+    "invoice": "MF-2291",
+    "currency": "PKR",
+    "amount": 85000,
+    "note": ""
+  },
+  "document": {
+    "source": "ambient-step-13-sources.aiagentixz.workers.dev/invoice",
+    "data": {
+      "invoice": "MF-2291",
+      "currency": "PKR",
+      "amount": 85000
+    }
+  },
+  "item": "Record PKR 84000 vs portal PKR 85000"
+}

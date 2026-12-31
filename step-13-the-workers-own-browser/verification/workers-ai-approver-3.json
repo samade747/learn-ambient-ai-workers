@@ -1,0 +1,67 @@
+{
+  "instance": "7320f69f-e349-444d-864e-cc09662ab696",
+  "seen": [
+    "brief",
+    "bill",
+    "duplicate",
+    "restart",
+    "repair",
+    "approve-send"
+  ],
+  "stops": [
+    {
+      "org": "sunrise",
+      "reason": "approver",
+      "at": 1798742212722,
+      "phase": "before action"
+    }
+  ],
+  "receipts": [],
+  "approvals": 1,
+  "tasks": 1,
+  "alerts": 2,
+  "traces": [
+    {
+      "at": 1798742210652,
+      "org": "sunrise",
+      "event": "brief",
+      "provider": "workers-ai"
+    },
+    {
+      "at": 1798742210946,
+      "org": "sunrise",
+      "event": "bill",
+      "provider": "workers-ai"
+    },
+    {
+      "at": 1798742211225,
+      "org": "sunrise",
+      "event": "duplicate",
+      "provider": "workers-ai"
+    },
+    {
+      "at": 1798742211560,
+      "org": "sunrise",
+      "event": "restart",
+      "provider": "workers-ai"
+    },
+    {
+      "at": 1798742212115,
+      "org": "sunrise",
+      "event": "repair",
+      "provider": "workers-ai"
+    },
+    {
+      "at": 1798742212500,
+      "org": "sunrise",
+      "event": "approve-send",
+      "provider": "workers-ai"
+    },
+    {
+      "org": "sunrise",
+      "event": "stopped-approver",
+      "at": 1798742212722,
+      "provider": "workers-ai"
+    }
+  ]
+}

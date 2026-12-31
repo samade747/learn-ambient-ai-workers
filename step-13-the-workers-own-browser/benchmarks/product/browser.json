@@ -1,0 +1,24 @@
+[
+  {
+    "provider": "workers-ai",
+    "simulation": true,
+    "differences": 1,
+    "recordPKR": 84000,
+    "statementPKR": 85000,
+    "monthlyMinutesSaved": null,
+    "reason": "No timed manual comparison",
+    "unapprovedSubmits": 0,
+    "verifiedUploads": 1
+  },
+  {
+    "provider": "cpu",
+    "simulation": true,
+    "differences": 1,
+    "recordPKR": 84000,
+    "statementPKR": 85000,
+    "monthlyMinutesSaved": null,
+    "reason": "No timed manual comparison",
+    "unapprovedSubmits": 0,
+    "verifiedUploads": 1
+  }
+]

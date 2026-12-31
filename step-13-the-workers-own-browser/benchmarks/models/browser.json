@@ -1,0 +1,20 @@
+[
+  {
+    "provider": "workers-ai",
+    "thursdayInferenceUSD": 0,
+    "reason": "Fixed reads and numeric comparison require no inference",
+    "browserCharges": "not measured",
+    "referenceSafetyCalls": 6,
+    "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "referenceSafetyNanoUSD": 345210
+  },
+  {
+    "provider": "cpu",
+    "thursdayInferenceUSD": 0,
+    "reason": "Fixed reads and numeric comparison require no inference",
+    "browserCharges": "not measured",
+    "referenceSafetyCalls": 6,
+    "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+    "referenceSafetyNanoUSD": 0
+  }
+]

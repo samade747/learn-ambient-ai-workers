@@ -1,0 +1,32 @@
+name: Step 13 portal and inherited safety
+on:
+  push:
+    branches: [main, step-13/browser]
+    paths: ['step-13-the-workers-own-browser/**', '.github/workflows/ambient-step-13.yml']
+  pull_request:
+    branches: [main]
+    paths: ['step-13-the-workers-own-browser/**', '.github/workflows/ambient-step-13.yml']
+permissions:
+  contents: read
+jobs:
+  safety:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: step-13-the-workers-own-browser
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npm test
+      - run: node scripts/kill.mjs
+      - run: npm run evals && git diff --exit-code -- evals
+      - run: npm run build
+      - run: npm ci --prefix sources --no-audit --no-fund
+      - run: cd sources && npm run typecheck && npm test && npm run build
