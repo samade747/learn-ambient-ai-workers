@@ -1,3 +1,6 @@
+import { page } from "./browser/page";
+import { route, Duty, posted } from "./browser/duty";
+export { Duty };
 import { neon } from "@neondatabase/serverless";
 import { z } from "zod";
 import { fresh, step, inspect, halt, packet } from "./engine.js";
@@ -25,8 +28,30 @@ const input = z.strictObject({
   event: z.string().max(32).optional(),
 });
 export default {
+  async email(message: any, env: any) {
+    await posted(message, env);
+  },
+  async scheduled(event: any, env: any) {
+    const batch =
+      "thu-" + new Date(event.scheduledTime).toISOString().slice(0, 10);
+    await env.RUNS.getByName("org:sunrise:" + batch).handle(
+      { op: "start", mode: "match", provider: "workers-ai", batch },
+      "schedule",
+    );
+  },
   async fetch(req: Request, env: any) {
     const url = new URL(req.url);
+    if (["/takeover", "/inbox"].includes(url.pathname))
+      return new Response(page, {
+        headers: {
+          "content-type": "text/html;charset=utf-8",
+          "cache-control": "no-store",
+          "referrer-policy": "no-referrer",
+          "content-security-policy":
+            "default-src \x27none\x27; script-src \x27unsafe-inline\x27; style-src \x27unsafe-inline\x27; connect-src \x27self\x27 https://ambient-step-13-sources.aiagentixz.workers.dev; frame-ancestors \x27none\x27",
+        },
+      });
+    if (url.pathname === "/duty") return route(req, env);
     instance ??= crypto.randomUUID();
     if (["/desk", "/"].includes(url.pathname))
       return new Response(desk, {

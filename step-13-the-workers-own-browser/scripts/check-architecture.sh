@@ -8,3 +8,9 @@ fi
 # Only src/models/ can call model providers.
 if grep -rEn 'AI\.run\(|gateway\.ai\.|from .(openai|@anthropic-ai)' src --exclude-dir=models; then exit 1; fi
 sha256sum -c frozen.sha256
+if grep -rEn 'agents/browser|new Browser\(|browserRun\(|\.BROWSER\b|\.liveView\(' src --exclude=session.ts; then
+ echo 'Only the browser session adapter may open Chrome or request Live View.' >&2
+ exit 1
+fi
+if grep -rEn '\.upload\(' src --exclude=flow.js; then exit 1; fi
+if grep -rEn 'console\.|\.PASSWORD\b|\.LOGIN\b' src --exclude=session.ts; then exit 1; fi

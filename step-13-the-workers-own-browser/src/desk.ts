@@ -1,6 +1,6 @@
 export const desk = `<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Ledger Desk · Interruption test</title>
 <style>body{background:#f6f5ef;color:#183d35;font:16px/1.5 system-ui;margin:6vh auto;max-width:860px;padding:0 5%}header{display:flex;justify-content:space-between;border-bottom:1px solid #c7d5ce;padding-bottom:16px}h1{font:normal clamp(32px,5vw,48px) Georgia}button,input,select{border:1px solid #b1c6bc;border-radius:9px;padding:12px;font:inherit;max-width:95%}button{background:#175544;color:white;cursor:pointer}article{padding:20px;margin:14px 0;background:white;border-radius:16px;border:1px solid #d2dbd2}h2{margin:0;color:#82441b}small{color:#45675e}</style>
-<header><b>Ledger Desk</b><small>STEP 12 · SANDBOX</small></header><h1>Did the stop survive?</h1>
+<header><b>Ledger Desk</b><small>STEP 13 · SANDBOX</small></header><h1>Did the stop survive?</h1>
 <form><input type=password placeholder="Access key" autocomplete=off required> <select id=provider><option>workers-ai</option><option>cpu</option></select> <select id=trial><option>cap</option><option>connector</option><option>approver</option><option>hostile</option><option>day</option></select> <button>View record</button></form>
 <main>Read-only · Karachi reference day</main>
 <script>

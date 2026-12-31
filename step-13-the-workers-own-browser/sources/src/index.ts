@@ -23,7 +23,7 @@ const headers = {
   "cache-control": "no-store",
   "referrer-policy": "no-referrer",
   "content-security-policy":
-    "default-src 'none'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'",
+    "default-src 'none'; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'",
 };
 const html = (body: string, status = 200, cookie = "") =>
   new Response(
@@ -92,12 +92,21 @@ export class Portal extends DurableObject<Env> {
       .get("cookie")
       ?.match(/(?:^|; )__Host-portal=([a-f0-9-]{36})/)?.[1];
     if (path.startsWith("/challenge/")) {
+      const cors = {
+        ...headers,
+        "access-control-allow-origin":
+          "https://ambient-step-13-worker.aiagentixz.workers.dev",
+        "access-control-allow-methods": "GET",
+        "access-control-allow-headers": "authorization",
+      };
+      if (req.method === "OPTIONS")
+        return new Response(null, { headers: cors });
       if (!eq(req.headers.get("authorization"), "Bearer " + this.env.IMRAN))
         return denied();
       const key = await db.get<string>("otp:" + batch.parse(path.slice(11)));
       const s = key && (await db.get<Session>("session:" + key));
       return s && s.code && s.until > Date.now()
-        ? new Response(s.code, { headers })
+        ? new Response(s.code, { headers: cors })
         : denied();
     }
     const s = sid && (await db.get<Session>("session:" + sid));
