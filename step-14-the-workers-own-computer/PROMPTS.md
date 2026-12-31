@@ -5,3 +5,7 @@
 > continue till end do it  mai bar bar jawb nai deskta hoin complete kro isko jalid
 
 No rewritten prompt supplied.
+
+> Flexible analysis ke liye free-form reads, final figures ke liye fixed scripts, R2 mein 7 din, 2 minute idle limit
+
+The learner selected the read-only analysis option with a single close-day warning when unavailable.

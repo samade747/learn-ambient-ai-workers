@@ -16,3 +16,16 @@ The starting point is Step 13 at 8f55cfa. The table separates the inherited rout
 | Complete OTP, resolve discrepancies, sign close | Named person | Requires human verification or judgment |
 
 The March 3 balance and projected March 8 card settlement are context for close review. Neither is a February bank statement. No amount inferred from March may silently be posted to February.
+
+## What lasts between wakes
+
+| Thing | Kept | Location |
+|---|---|---|
+| Name and job history | Yes | Tenant-derived computer name and Neon task |
+| Working files | Seven days when enabled | Private R2 prefix per bakery and worker. Expired objects refused. Configure bucket lifecycle before enabling. |
+| Processes and RAM | No | Stop on completion or after two idle minutes |
+| Browser cookies and tabs | No | Closed at end of duty |
+| Approvals and decisions | Yes | Worker-side Neon record |
+| Secrets | Never in job | Worker bindings only |
+
+SQL analysis runs in memory on the isolated machine. The fixed job receives a clean environment and no outbound network. Verify exact SpreadsheetML structure, amounts and sources before publication. The authenticated review endpoint uses a stable Neon task per simulation history and period. The hosted installation has no computer or folder binding and refuses publication.

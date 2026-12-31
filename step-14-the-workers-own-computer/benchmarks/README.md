@@ -1,0 +1,1 @@
+[Workbook validation](product/close.json) and [model costs](models/close.json) separate the hosted unavailable path from the Docker rehearsal. The local machine is not priced as Cloudflare compute. Review time and a successful hosted close price are unknown.
