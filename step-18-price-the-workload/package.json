@@ -1,0 +1,29 @@
+{
+  "name": "ambient-switch",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "bash scripts/check-architecture.sh && node --test evals/*.test.js",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "deploy": "cf deploy",
+    "evals": "node scripts/report.mjs"
+  },
+  "dependencies": {
+    "@cloudflare/codemode": "^0.5.12",
+    "@cloudflare/sandbox": "0.12.14",
+    "@cloudflare/vite-plugin": "^2.2.3",
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "@neondatabase/serverless": "^1.2.2",
+    "agents": "^0.39.0",
+    "cf": "^1.4.0",
+    "jose": "^6.3.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "prettier": "^3.5.0"
+  }
+}

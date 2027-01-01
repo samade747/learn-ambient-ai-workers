@@ -1,0 +1,14 @@
+{
+  "lane": "connector",
+  "provider": "cpu",
+  "day": "2027-03-11",
+  "trial": 1,
+  "batch": "match17",
+  "status": 422,
+  "elapsedMs": 94,
+  "at": "2027-01-01T17:31:22.420Z",
+  "version": "9893b6b9-90fc-4fe2-b2dc-5c23f5d0bf7f",
+  "data": {
+    "error": "trial refused"
+  }
+}

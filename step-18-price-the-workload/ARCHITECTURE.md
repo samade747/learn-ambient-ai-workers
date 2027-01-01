@@ -1,0 +1,8 @@
+# Matched benchmark
+
+Step 17 inherits Step 16's tenant checks, model port, approval rules and browser and workbook isolation. The separate Neon branch uses isolation17 and the ambient_worker17 role. The benchmark cannot reach a supplier, mutate the payment run or submit approvals.
+
+1. POST /matched requires the Sunrise bearer credential and the drill key. The files lane receives the unchanged envelope. In the connector lane a service binding reads the authenticated /feed of ambient-step-17-sources. The envelope must match the frozen inputs. Zod orders the envelope fields consistently. Each body remains unchanged.
+2. Neon reserves one row per batch, lane, provider, date and repetition. A duplicate is refused. At the synthetic restart the pending invoice is saved and reloaded before processing the later bank debit. This exercises persistence within one request. It does not measure recovery from an actual process crash.
+3. The parser consumes the ordered synthetic events, suppresses duplicate files and uses the Step 7 notification rule. The model port classifies the invoice and returns a constrained risk response on the hostile packet. The application applies arithmetic, privacy, quarantine, alert and draft rules. No model can transmit a business message. Quiet days use no inference. Both providers use the shared ambient-step-09 gateway.
+4. The runner writes synthetic responses only. The scorer checks frozen hashes and discards provider metadata before checking business fields. Human judgement is gated separately. The published sample is masked, but the full synthetic source records are public. Give reviewers only the masked sample.

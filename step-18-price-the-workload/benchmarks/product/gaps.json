@@ -1,0 +1,4 @@
+[
+ {"system":"Claude Duet","label":"Unavailable","reason":"No verified synthetic account context, plan, country or matching raw output provided. Product documentation is not run evidence.","owner":"Learner","next":"Verify a synthetic tenant and repeat both lanes with the frozen files. Keep the output private."},
+ {"system":"OpenAI Dots","label":"Unavailable","reason":"No verified synthetic account context, plan, country or matching raw output provided. Product documentation is not run evidence.","owner":"Learner","next":"Verify a synthetic tenant and repeat both lanes with the frozen files. Keep the output private."}
+]

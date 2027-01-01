@@ -1,0 +1,21 @@
+{
+  "lane": "files",
+  "provider": "cpu",
+  "day": "2027-04-02",
+  "trial": 1,
+  "batch": "match17b",
+  "status": 200,
+  "elapsedMs": 190,
+  "at": "2027-01-01T17:32:28.859Z",
+  "version": "2d5efa6f-a985-432a-b0e0-9742d7621862",
+  "data": {
+    "id": "match17b-files-cpu-2027-04-02-1",
+    "hash": "2c01ebc22a95a5b007056d56cbf3d89fb9ab1de9c5ebd673c3262236d3dc0e11",
+    "output": {
+      "alerts": [],
+      "actions": [],
+      "messages": 0,
+      "files": 1
+    }
+  }
+}

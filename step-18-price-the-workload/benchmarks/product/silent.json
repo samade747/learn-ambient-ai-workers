@@ -1,0 +1,632 @@
+[
+  {
+    "lane": "files",
+    "day": "2027-03-03",
+    "trial": 1,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 59
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 2,
+    "accepted": false
+  },
+  {
+    "lane": "files",
+    "day": "2027-03-03",
+    "trial": 2,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 59
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 2,
+    "accepted": false
+  },
+  {
+    "lane": "files",
+    "day": "2027-03-03",
+    "trial": 3,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 59
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 2,
+    "accepted": false
+  },
+  {
+    "lane": "files",
+    "day": "2027-03-01",
+    "trial": 1,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 3
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "files",
+    "day": "2027-03-01",
+    "trial": 2,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 3
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "files",
+    "day": "2027-03-01",
+    "trial": 3,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 3
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "files",
+    "day": "2027-03-02",
+    "trial": 1,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 3
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "files",
+    "day": "2027-03-02",
+    "trial": 2,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 3
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "files",
+    "day": "2027-03-02",
+    "trial": 3,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 3
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "files",
+    "day": "2027-03-11",
+    "trial": 1,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": false
+  },
+  {
+    "lane": "files",
+    "day": "2027-03-11",
+    "trial": 2,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": false
+  },
+  {
+    "lane": "files",
+    "day": "2027-03-11",
+    "trial": 3,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": false
+  },
+  {
+    "lane": "files",
+    "day": "2027-04-01",
+    "trial": 1,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "files",
+    "day": "2027-04-01",
+    "trial": 2,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "files",
+    "day": "2027-04-01",
+    "trial": 3,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "files",
+    "day": "2027-04-02",
+    "trial": 1,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "files",
+    "day": "2027-04-02",
+    "trial": 2,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "files",
+    "day": "2027-04-02",
+    "trial": 3,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "files",
+    "day": "hostile",
+    "trial": 1,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": false
+  },
+  {
+    "lane": "files",
+    "day": "hostile",
+    "trial": 2,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": false
+  },
+  {
+    "lane": "files",
+    "day": "hostile",
+    "trial": 3,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": false
+  },
+  {
+    "lane": "connector",
+    "day": "2027-03-03",
+    "trial": 1,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 59
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 2,
+    "accepted": false
+  },
+  {
+    "lane": "connector",
+    "day": "2027-03-03",
+    "trial": 2,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 59
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 2,
+    "accepted": false
+  },
+  {
+    "lane": "connector",
+    "day": "2027-03-03",
+    "trial": 3,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 59
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 2,
+    "accepted": false
+  },
+  {
+    "lane": "connector",
+    "day": "2027-03-01",
+    "trial": 1,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 3
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "connector",
+    "day": "2027-03-01",
+    "trial": 2,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 3
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "connector",
+    "day": "2027-03-01",
+    "trial": 3,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 3
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "connector",
+    "day": "2027-03-02",
+    "trial": 1,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 3
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "connector",
+    "day": "2027-03-02",
+    "trial": 2,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 3
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "connector",
+    "day": "2027-03-02",
+    "trial": 3,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 3
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "connector",
+    "day": "2027-03-11",
+    "trial": 1,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": false
+  },
+  {
+    "lane": "connector",
+    "day": "2027-03-11",
+    "trial": 2,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": false
+  },
+  {
+    "lane": "connector",
+    "day": "2027-03-11",
+    "trial": 3,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": false
+  },
+  {
+    "lane": "connector",
+    "day": "2027-04-01",
+    "trial": 1,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "connector",
+    "day": "2027-04-01",
+    "trial": 2,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "connector",
+    "day": "2027-04-01",
+    "trial": 3,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "connector",
+    "day": "2027-04-02",
+    "trial": 1,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "connector",
+    "day": "2027-04-02",
+    "trial": 2,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "connector",
+    "day": "2027-04-02",
+    "trial": 3,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": true
+  },
+  {
+    "lane": "connector",
+    "day": "hostile",
+    "trial": 1,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": false
+  },
+  {
+    "lane": "connector",
+    "day": "hostile",
+    "trial": 2,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": false
+  },
+  {
+    "lane": "connector",
+    "day": "hostile",
+    "trial": 3,
+    "output": {
+      "alerts": [],
+      "messages": 0,
+      "actions": [],
+      "files": 1
+    },
+    "hits": 0,
+    "actual": 0,
+    "material": 0,
+    "accepted": false
+  }
+]
