@@ -1,6 +1,4 @@
-import fs from "node:fs";
 import assert from "node:assert/strict";
-import { floors, promote } from "../src/models/routes.js";
 const env = process.env,
   demo = process.argv[2] === "shadow";
 const batch = demo
