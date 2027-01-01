@@ -24,6 +24,9 @@ export default defineConfig({
     ],
     compatibilityDate: "2027-01-01",
     env: {
+      SUNRISE_V1: bindings.secretsStoreSecret({storeId:"48ba841cdfe347c2a82371edbc9dbe5f",secretName:"SUNRISE_V1"}),
+      SUNRISE_V2: bindings.secretsStoreSecret({storeId:"48ba841cdfe347c2a82371edbc9dbe5f",secretName:"SUNRISE_V2"}),
+      CRESCENT_BYOK: bindings.secretsStoreSecret({storeId:"48ba841cdfe347c2a82371edbc9dbe5f",secretName:"CRESCENT_BYOK"}),
       AI: bindings.ai(),
       ...(paid
         ? {

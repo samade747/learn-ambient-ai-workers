@@ -1,6 +1,12 @@
+import {neon} from '@neondatabase/serverless'
+import {check,scan} from './policy.js'
 import { z } from "zod";
 export async function classify(env, request) {
   const { org, provider, id, data } = request;
+  const sql=neon(env.DATABASE_URL)
+  const scoped=async(q:string,args:any[])=> (await sql.transaction([sql.query("select set_config('app.org_id',$1,true)",[org]),sql.query(q,args)]))[1]
+  const [policy]=await scoped("select org,allowed,qualified,ref from isolation15.routing where org=$1",[org])
+  const token=await check(policy,provider,async k=>env[k].get(),request.remaining??300000)
   const messages = [
     {
       role: "system",
@@ -14,10 +20,11 @@ export async function classify(env, request) {
   const model = cpu
     ? "qwen-2.5-0.5b-instruct-q4-k-m"
     : "@cf/meta/llama-4-scout-17b-16e-instruct";
+  scan(messages,[token,env.SUNRISE_KEY,env.CRESCENT_KEY,env.DATABASE_URL,env.DRILL_KEY])
+  await scoped("insert into isolation15.egress(org,id,provider,ref) select org,$2,$3,$4 from isolation15.routing where org=$1 and $3=any(allowed) and $3=any(qualified) and ($3='workers-ai' or ref=$4) returning id",[org,id,provider,cpu?policy.ref:'AI']).then(rows=>{if(!rows.length)throw Error('prohibited')})
   let result;
   if (cpu) {
-    const token =
-      org === "sunrise" ? env.SUNRISE_CPU_TOKEN : env.CRESCENT_CPU_TOKEN;
+
     const res = await fetch(
       "https://gateway.ai.cloudflare.com/v1/" +
         env.AI_ACCOUNT +
@@ -83,6 +90,7 @@ export async function classify(env, request) {
     nanoUSD: cpu
       ? 0
       : usage.prompt_tokens * 270 + usage.completion_tokens * 850,
+    keyRef: cpu?policy.ref:'AI',
     valid: /^[01]{8}$/.test(String(raw).trim()),
   };
 }
