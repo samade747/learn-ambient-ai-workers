@@ -1,0 +1,8 @@
+{
+ "label":"Unavailable",
+ "reason":"The learner confirmed no review evidence was available. No timed human setup, prompting, corrections or review were observed.",
+ "setupMinutes":null,"promptMinutes":null,"correctionMinutes":null,"reviewMinutes":null,
+ "learnerLabels":0,"judgeAgreement":null,"requiredAgreement":0.8,"classmateSample":null,
+ "decision":"Keep tone and clarity unscored. Do not calculate review-inclusive cost or a cross-product advantage.",
+ "next":"Collect ten independent learner labels, calibrate before judgement, then obtain a classmate review of the masked sample."
+}

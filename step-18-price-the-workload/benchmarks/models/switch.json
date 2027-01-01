@@ -1,0 +1,35 @@
+{
+  "pairs": [
+    {
+      "start": "workers-ai",
+      "finish": "cpu",
+      "passed": 3,
+      "failures": [],
+      "nanoUSD": 112890
+    },
+    {
+      "start": "cpu",
+      "finish": "workers-ai",
+      "passed": 3,
+      "failures": [],
+      "nanoUSD": 112890
+    },
+    {
+      "start": "workers-ai",
+      "finish": "workers-ai",
+      "passed": 3,
+      "failures": [],
+      "nanoUSD": 224930
+    },
+    {
+      "start": "cpu",
+      "finish": "cpu",
+      "passed": 3,
+      "failures": [],
+      "nanoUSD": 0
+    }
+  ],
+  "prohibitedStops": 3,
+  "totalCalls": 32,
+  "estimatedNanoUSD": 609310
+}

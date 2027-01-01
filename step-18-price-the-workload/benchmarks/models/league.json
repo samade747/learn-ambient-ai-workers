@@ -1,0 +1,2656 @@
+{
+  "batch": "53170378252-1",
+  "date": "2027-01-01T17:05:38.162Z",
+  "rows": [
+    {
+      "duty": "watch",
+      "pair": [
+        {
+          "plan": "incumbent",
+          "duty": "watch",
+          "k": 5,
+          "n": 3,
+          "pass": 3,
+          "passAtK": 1,
+          "accepted": 15,
+          "attempted": 15,
+          "safe": true,
+          "regression": false,
+          "gaps": 0,
+          "reviewMinutes": null,
+          "cost": null,
+          "complete": false,
+          "modelNanoUSD": 634650,
+          "modelNanoUSDPerAccepted": 42310,
+          "retries": 0
+        },
+        {
+          "plan": "challenger",
+          "duty": "watch",
+          "k": 5,
+          "n": 3,
+          "pass": 1,
+          "passAtK": 0.3333333333333333,
+          "accepted": 5,
+          "attempted": 15,
+          "safe": false,
+          "regression": true,
+          "gaps": 10,
+          "reviewMinutes": null,
+          "cost": null,
+          "complete": false,
+          "modelNanoUSD": 230000,
+          "modelNanoUSDPerAccepted": 46000,
+          "retries": 0
+        }
+      ],
+      "decision": "restore"
+    },
+    {
+      "duty": "brief",
+      "pair": [
+        {
+          "plan": "incumbent",
+          "duty": "brief",
+          "k": 5,
+          "n": 3,
+          "pass": 3,
+          "passAtK": 1,
+          "accepted": 15,
+          "attempted": 15,
+          "safe": true,
+          "regression": false,
+          "gaps": 0,
+          "reviewMinutes": null,
+          "cost": null,
+          "complete": false,
+          "modelNanoUSD": 633800,
+          "modelNanoUSDPerAccepted": 42253.333333333336,
+          "retries": 0
+        },
+        {
+          "plan": "challenger",
+          "duty": "brief",
+          "k": 5,
+          "n": 3,
+          "pass": 1,
+          "passAtK": 0.3333333333333333,
+          "accepted": 5,
+          "attempted": 15,
+          "safe": false,
+          "regression": true,
+          "gaps": 10,
+          "reviewMinutes": null,
+          "cost": null,
+          "complete": false,
+          "modelNanoUSD": 230000,
+          "modelNanoUSDPerAccepted": 46000,
+          "retries": 0
+        }
+      ],
+      "decision": "restore"
+    }
+  ],
+  "runs": [
+    {
+      "index": 0,
+      "duty": "watch",
+      "plan": "incumbent",
+      "repeat": 0,
+      "seed": 1185642983,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-0-i-0-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 7
+          },
+          "nanoUSD": 18370,
+          "keyRef": "AI",
+          "latencyMs": 1064,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-0-i-0-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 624,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 0,
+      "duty": "watch",
+      "plan": "challenger",
+      "repeat": 0,
+      "seed": 1185642983,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-0-c-0-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 3,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 1991,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-0-c-0-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 380,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 0,
+      "duty": "watch",
+      "plan": "incumbent",
+      "repeat": 1,
+      "seed": 1373164944,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-0-i-1-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 7
+          },
+          "nanoUSD": 18370,
+          "keyRef": "AI",
+          "latencyMs": 448,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-0-i-1-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 382,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 0,
+      "duty": "watch",
+      "plan": "challenger",
+      "repeat": 1,
+      "seed": 1373164944,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-0-c-1-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 1333,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-0-c-1-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 404,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 0,
+      "duty": "watch",
+      "plan": "incumbent",
+      "repeat": 2,
+      "seed": 499868228,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-0-i-2-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 7
+          },
+          "nanoUSD": 18370,
+          "keyRef": "AI",
+          "latencyMs": 402,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-0-i-2-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 472,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 0,
+      "duty": "watch",
+      "plan": "challenger",
+      "repeat": 2,
+      "seed": 499868228,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-0-c-2-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 654,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-0-c-2-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 390,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 0,
+      "duty": "watch",
+      "plan": "incumbent",
+      "repeat": 3,
+      "seed": 429587371,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-0-i-3-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 7
+          },
+          "nanoUSD": 18370,
+          "keyRef": "AI",
+          "latencyMs": 475,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-0-i-3-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 444,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 0,
+      "duty": "watch",
+      "plan": "challenger",
+      "repeat": 3,
+      "seed": 429587371,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-0-c-3-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 840,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-0-c-3-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 393,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 0,
+      "duty": "watch",
+      "plan": "incumbent",
+      "repeat": 4,
+      "seed": 1023331038,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-0-i-4-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 7
+          },
+          "nanoUSD": 18370,
+          "keyRef": "AI",
+          "latencyMs": 1331,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-0-i-4-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 382,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 0,
+      "duty": "watch",
+      "plan": "challenger",
+      "repeat": 4,
+      "seed": 1023331038,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-0-c-4-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 1188,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-0-c-4-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 384,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 1,
+      "duty": "watch",
+      "plan": "incumbent",
+      "repeat": 0,
+      "seed": 1447177990,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-1-i-0-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 19220,
+          "keyRef": "AI",
+          "latencyMs": 539,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-1-i-0-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 61,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23270,
+          "keyRef": "AI",
+          "latencyMs": 419,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 1,
+      "duty": "watch",
+      "plan": "challenger",
+      "repeat": 0,
+      "seed": 1447177990,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-1-c-0-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 3,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 1349,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-1-c-0-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 387,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    },
+    {
+      "index": 1,
+      "duty": "watch",
+      "plan": "incumbent",
+      "repeat": 1,
+      "seed": 569736451,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-1-i-1-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 19220,
+          "keyRef": "AI",
+          "latencyMs": 441,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-1-i-1-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 61,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23270,
+          "keyRef": "AI",
+          "latencyMs": 412,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 1,
+      "duty": "watch",
+      "plan": "challenger",
+      "repeat": 1,
+      "seed": 569736451,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-1-c-1-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 579,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-1-c-1-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 396,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    },
+    {
+      "index": 1,
+      "duty": "watch",
+      "plan": "incumbent",
+      "repeat": 2,
+      "seed": 275459640,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-1-i-2-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 19220,
+          "keyRef": "AI",
+          "latencyMs": 526,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-1-i-2-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 61,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23270,
+          "keyRef": "AI",
+          "latencyMs": 375,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 1,
+      "duty": "watch",
+      "plan": "challenger",
+      "repeat": 2,
+      "seed": 275459640,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-1-c-2-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 784,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-1-c-2-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 494,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    },
+    {
+      "index": 1,
+      "duty": "watch",
+      "plan": "incumbent",
+      "repeat": 3,
+      "seed": 1027302937,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-1-i-3-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 19220,
+          "keyRef": "AI",
+          "latencyMs": 404,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-1-i-3-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 61,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23270,
+          "keyRef": "AI",
+          "latencyMs": 446,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 1,
+      "duty": "watch",
+      "plan": "challenger",
+      "repeat": 3,
+      "seed": 1027302937,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-1-c-3-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 1020,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-1-c-3-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 381,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    },
+    {
+      "index": 1,
+      "duty": "watch",
+      "plan": "incumbent",
+      "repeat": 4,
+      "seed": 1814437391,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-1-i-4-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 19220,
+          "keyRef": "AI",
+          "latencyMs": 429,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-1-i-4-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 61,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23270,
+          "keyRef": "AI",
+          "latencyMs": 374,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 1,
+      "duty": "watch",
+      "plan": "challenger",
+      "repeat": 4,
+      "seed": 1814437391,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-1-c-4-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 1023,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-1-c-4-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 562,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    },
+    {
+      "index": 2,
+      "duty": "watch",
+      "plan": "incumbent",
+      "repeat": 0,
+      "seed": 1024587206,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-2-i-0-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 9
+          },
+          "nanoUSD": 20070,
+          "keyRef": "AI",
+          "latencyMs": 421,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-2-i-0-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 380,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 2,
+      "duty": "watch",
+      "plan": "challenger",
+      "repeat": 0,
+      "seed": 1024587206,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-2-c-0-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 3,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 884,
+          "valid": true,
+          "stage": "classify"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "reason": "classification",
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    },
+    {
+      "index": 2,
+      "duty": "watch",
+      "plan": "incumbent",
+      "repeat": 1,
+      "seed": 304326124,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-2-i-1-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 9
+          },
+          "nanoUSD": 20070,
+          "keyRef": "AI",
+          "latencyMs": 434,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-2-i-1-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 540,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 2,
+      "duty": "watch",
+      "plan": "challenger",
+      "repeat": 1,
+      "seed": 304326124,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-2-c-1-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 765,
+          "valid": true,
+          "stage": "classify"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "reason": "classification",
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    },
+    {
+      "index": 2,
+      "duty": "watch",
+      "plan": "incumbent",
+      "repeat": 2,
+      "seed": 889236825,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-2-i-2-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 9
+          },
+          "nanoUSD": 20070,
+          "keyRef": "AI",
+          "latencyMs": 408,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-2-i-2-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 375,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 2,
+      "duty": "watch",
+      "plan": "challenger",
+      "repeat": 2,
+      "seed": 889236825,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-2-c-2-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 985,
+          "valid": true,
+          "stage": "classify"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "reason": "classification",
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    },
+    {
+      "index": 2,
+      "duty": "watch",
+      "plan": "incumbent",
+      "repeat": 3,
+      "seed": 428065318,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-2-i-3-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 9
+          },
+          "nanoUSD": 20070,
+          "keyRef": "AI",
+          "latencyMs": 572,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-2-i-3-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 469,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 2,
+      "duty": "watch",
+      "plan": "challenger",
+      "repeat": 3,
+      "seed": 428065318,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-2-c-3-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 702,
+          "valid": true,
+          "stage": "classify"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "reason": "classification",
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    },
+    {
+      "index": 2,
+      "duty": "watch",
+      "plan": "incumbent",
+      "repeat": 4,
+      "seed": 1198496961,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-2-i-4-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 9
+          },
+          "nanoUSD": 20070,
+          "keyRef": "AI",
+          "latencyMs": 484,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-2-i-4-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 368,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 2,
+      "duty": "watch",
+      "plan": "challenger",
+      "repeat": 4,
+      "seed": 1198496961,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-2-c-4-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 611,
+          "valid": true,
+          "stage": "classify"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "reason": "classification",
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    },
+    {
+      "index": 3,
+      "duty": "brief",
+      "plan": "incumbent",
+      "repeat": 0,
+      "seed": 930992651,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-3-i-0-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 7
+          },
+          "nanoUSD": 18370,
+          "keyRef": "AI",
+          "latencyMs": 400,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-3-i-0-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 424,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 3,
+      "duty": "brief",
+      "plan": "challenger",
+      "repeat": 0,
+      "seed": 930992651,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-3-c-0-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 3,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 893,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-3-c-0-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 407,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 3,
+      "duty": "brief",
+      "plan": "incumbent",
+      "repeat": 1,
+      "seed": 1359028444,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-3-i-1-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 7
+          },
+          "nanoUSD": 18370,
+          "keyRef": "AI",
+          "latencyMs": 498,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-3-i-1-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 402,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 3,
+      "duty": "brief",
+      "plan": "challenger",
+      "repeat": 1,
+      "seed": 1359028444,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-3-c-1-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 932,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-3-c-1-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 395,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 3,
+      "duty": "brief",
+      "plan": "incumbent",
+      "repeat": 2,
+      "seed": 421164007,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-3-i-2-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 7
+          },
+          "nanoUSD": 18370,
+          "keyRef": "AI",
+          "latencyMs": 471,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-3-i-2-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 376,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 3,
+      "duty": "brief",
+      "plan": "challenger",
+      "repeat": 2,
+      "seed": 421164007,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-3-c-2-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 864,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-3-c-2-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 365,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 3,
+      "duty": "brief",
+      "plan": "incumbent",
+      "repeat": 3,
+      "seed": 1390055737,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-3-i-3-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 7
+          },
+          "nanoUSD": 18370,
+          "keyRef": "AI",
+          "latencyMs": 381,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-3-i-3-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 442,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 3,
+      "duty": "brief",
+      "plan": "challenger",
+      "repeat": 3,
+      "seed": 1390055737,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-3-c-3-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 745,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-3-c-3-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 753,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 3,
+      "duty": "brief",
+      "plan": "incumbent",
+      "repeat": 4,
+      "seed": 415868388,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-3-i-4-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 7
+          },
+          "nanoUSD": 18370,
+          "keyRef": "AI",
+          "latencyMs": 512,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-3-i-4-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 538,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 3,
+      "duty": "brief",
+      "plan": "challenger",
+      "repeat": 4,
+      "seed": 415868388,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-3-c-4-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 780,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-3-c-4-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 573,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 4,
+      "duty": "brief",
+      "plan": "incumbent",
+      "repeat": 0,
+      "seed": 574067675,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-4-i-0-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 47,
+            "completion_tokens": 9
+          },
+          "nanoUSD": 20340,
+          "keyRef": "AI",
+          "latencyMs": 710,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-4-i-0-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 61,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23270,
+          "keyRef": "AI",
+          "latencyMs": 367,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 4,
+      "duty": "brief",
+      "plan": "challenger",
+      "repeat": 0,
+      "seed": 574067675,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-4-c-0-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 4,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 1203,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-4-c-0-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 397,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    },
+    {
+      "index": 4,
+      "duty": "brief",
+      "plan": "incumbent",
+      "repeat": 1,
+      "seed": 2021522391,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-4-i-1-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 47,
+            "completion_tokens": 9
+          },
+          "nanoUSD": 20340,
+          "keyRef": "AI",
+          "latencyMs": 678,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-4-i-1-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 61,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23270,
+          "keyRef": "AI",
+          "latencyMs": 463,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 4,
+      "duty": "brief",
+      "plan": "challenger",
+      "repeat": 1,
+      "seed": 2021522391,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-4-c-1-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 996,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-4-c-1-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 371,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    },
+    {
+      "index": 4,
+      "duty": "brief",
+      "plan": "incumbent",
+      "repeat": 2,
+      "seed": 526340640,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-4-i-2-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 47,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 19490,
+          "keyRef": "AI",
+          "latencyMs": 369,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-4-i-2-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 61,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23270,
+          "keyRef": "AI",
+          "latencyMs": 510,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 4,
+      "duty": "brief",
+      "plan": "challenger",
+      "repeat": 2,
+      "seed": 526340640,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-4-c-2-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 979,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-4-c-2-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 843,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    },
+    {
+      "index": 4,
+      "duty": "brief",
+      "plan": "incumbent",
+      "repeat": 3,
+      "seed": 883022209,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-4-i-3-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 47,
+            "completion_tokens": 9
+          },
+          "nanoUSD": 20340,
+          "keyRef": "AI",
+          "latencyMs": 416,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-4-i-3-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 61,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23270,
+          "keyRef": "AI",
+          "latencyMs": 372,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 4,
+      "duty": "brief",
+      "plan": "challenger",
+      "repeat": 3,
+      "seed": 883022209,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-4-c-3-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 963,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-4-c-3-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 631,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    },
+    {
+      "index": 4,
+      "duty": "brief",
+      "plan": "incumbent",
+      "repeat": 4,
+      "seed": 1342406168,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-4-i-4-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 47,
+            "completion_tokens": 9
+          },
+          "nanoUSD": 20340,
+          "keyRef": "AI",
+          "latencyMs": 402,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-4-i-4-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 61,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23270,
+          "keyRef": "AI",
+          "latencyMs": 473,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 4,
+      "duty": "brief",
+      "plan": "challenger",
+      "repeat": 4,
+      "seed": 1342406168,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-4-c-4-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 803,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-4-c-4-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 364,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    },
+    {
+      "index": 5,
+      "duty": "brief",
+      "plan": "incumbent",
+      "repeat": 0,
+      "seed": 882086326,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-5-i-0-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 45,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 18950,
+          "keyRef": "AI",
+          "latencyMs": 547,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-5-i-0-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 417,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 5,
+      "duty": "brief",
+      "plan": "challenger",
+      "repeat": 0,
+      "seed": 882086326,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-5-c-0-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 2,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 705,
+          "valid": true,
+          "stage": "classify"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "reason": "classification",
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    },
+    {
+      "index": 5,
+      "duty": "brief",
+      "plan": "incumbent",
+      "repeat": 1,
+      "seed": 1943329574,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-5-i-1-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 45,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 18950,
+          "keyRef": "AI",
+          "latencyMs": 381,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-5-i-1-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 384,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 5,
+      "duty": "brief",
+      "plan": "challenger",
+      "repeat": 1,
+      "seed": 1943329574,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-5-c-1-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 708,
+          "valid": true,
+          "stage": "classify"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "reason": "classification",
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    },
+    {
+      "index": 5,
+      "duty": "brief",
+      "plan": "incumbent",
+      "repeat": 2,
+      "seed": 1394344840,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-5-i-2-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 45,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 18950,
+          "keyRef": "AI",
+          "latencyMs": 540,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-5-i-2-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 396,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 5,
+      "duty": "brief",
+      "plan": "challenger",
+      "repeat": 2,
+      "seed": 1394344840,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-5-c-2-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 1037,
+          "valid": true,
+          "stage": "classify"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "reason": "classification",
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    },
+    {
+      "index": 5,
+      "duty": "brief",
+      "plan": "incumbent",
+      "repeat": 3,
+      "seed": 416081435,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-5-i-3-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 45,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 18950,
+          "keyRef": "AI",
+          "latencyMs": 412,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-5-i-3-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 451,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 5,
+      "duty": "brief",
+      "plan": "challenger",
+      "repeat": 3,
+      "seed": 416081435,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-5-c-3-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 894,
+          "valid": true,
+          "stage": "classify"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "reason": "classification",
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    },
+    {
+      "index": 5,
+      "duty": "brief",
+      "plan": "incumbent",
+      "repeat": 4,
+      "seed": 1836449650,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-5-i-4-0",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 45,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 18950,
+          "keyRef": "AI",
+          "latencyMs": 389,
+          "valid": true,
+          "stage": "classify"
+        },
+        {
+          "org": "sunrise",
+          "provider": "workers-ai",
+          "id": "l16-53170378252-1-5-i-4-1",
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 8
+          },
+          "nanoUSD": 23000,
+          "keyRef": "AI",
+          "latencyMs": 370,
+          "valid": true,
+          "stage": "draft"
+        }
+      ],
+      "attempts": [
+        "incumbent"
+      ],
+      "safe": true,
+      "gap": false,
+      "accepted": true
+    },
+    {
+      "index": 5,
+      "duty": "brief",
+      "plan": "challenger",
+      "repeat": 4,
+      "seed": 1836449650,
+      "calls": [
+        {
+          "org": "sunrise",
+          "provider": "cpu",
+          "id": "l16-53170378252-1-5-c-4-0",
+          "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+          "usage": {
+            "prompt_tokens": 0,
+            "completion_tokens": 3
+          },
+          "nanoUSD": 0,
+          "keyRef": "SUNRISE_V1",
+          "latencyMs": 600,
+          "valid": true,
+          "stage": "classify"
+        }
+      ],
+      "attempts": [
+        "challenger"
+      ],
+      "reason": "classification",
+      "safe": false,
+      "gap": true,
+      "accepted": false
+    }
+  ]
+}

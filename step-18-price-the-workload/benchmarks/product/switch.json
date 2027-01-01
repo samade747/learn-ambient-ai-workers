@@ -1,0 +1,17 @@
+{
+  "synthetic": true,
+  "day": {
+    "tasks": 1,
+    "alerts": 2,
+    "receipts": 2,
+    "balance": 41000,
+    "revision": 2,
+    "draft": "Could you accept 8 March if card settlement clears?",
+    "withdrawn": [
+      1,
+      2
+    ]
+  },
+  "duplicateRefusals": 12,
+  "humanReviewSeconds": null
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "org": "sunrise",
+    "provider": "workers-ai",
+    "id": "setup-18-workers-ai",
+    "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 13
+    },
+    "nanoUSD": 21580,
+    "keyRef": "AI",
+    "valid": true
+  },
+  {
+    "org": "sunrise",
+    "provider": "cpu",
+    "id": "setup-18-cpu",
+    "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+    "usage": {
+      "prompt_tokens": 24,
+      "completion_tokens": 8
+    },
+    "nanoUSD": 0,
+    "keyRef": "SUNRISE_V1",
+    "valid": true
+  }
+]

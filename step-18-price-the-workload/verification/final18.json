@@ -1,0 +1,225 @@
+[
+  {
+    "provider": "workers-ai",
+    "event": "watch",
+    "expected": "invoice",
+    "response": {
+      "instance": "02dcf03c-5671-4cd7-a38b-a254b1b6e3d4",
+      "status": {
+        "decision": "admit",
+        "warning": false,
+        "flagged": false,
+        "month": "2027-01",
+        "used": 1,
+        "limit": 350,
+        "notices": [],
+        "queue": []
+      },
+      "receipt": {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "shop18-sunrise-final-workers-ai-watch",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 46,
+          "completion_tokens": 7
+        },
+        "nanoUSD": 18370,
+        "keyRef": "AI",
+        "choice": "invoice",
+        "latencyMs": 733,
+        "valid": true
+      },
+      "classification": "verified",
+      "handled": "classified"
+    }
+  },
+  {
+    "provider": "cpu",
+    "event": "brief",
+    "expected": "unavailable",
+    "response": {
+      "instance": "02dcf03c-5671-4cd7-a38b-a254b1b6e3d4",
+      "status": {
+        "decision": "admit",
+        "warning": false,
+        "flagged": false,
+        "month": "2027-01",
+        "used": 2,
+        "limit": 350,
+        "notices": [],
+        "queue": []
+      },
+      "receipt": {
+        "org": "sunrise",
+        "provider": "cpu",
+        "id": "shop18-sunrise-final-cpu-brief",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 2,
+          "completion_tokens": 3
+        },
+        "nanoUSD": 0,
+        "keyRef": "SUNRISE_V1",
+        "choice": "invoice",
+        "latencyMs": 1270,
+        "valid": true
+      },
+      "classification": "needs review",
+      "handled": "needs review"
+    }
+  },
+  {
+    "provider": "cpu",
+    "event": "payroll-failed",
+    "expected": "payroll",
+    "response": {
+      "instance": "02dcf03c-5671-4cd7-a38b-a254b1b6e3d4",
+      "status": {
+        "decision": "admit",
+        "warning": false,
+        "flagged": true,
+        "month": "2027-01",
+        "used": 352,
+        "limit": 350,
+        "notices": [
+          {
+            "id": "test18-sunrise-brief",
+            "text": "80% of the monthly allowance used. 70 routine runs remain.",
+            "month": "2027-01"
+          },
+          {
+            "id": "test18-sunrise-later",
+            "text": "Monthly allowance reached. Routine work is queued for next month. Urgent events still run.",
+            "month": "2027-01"
+          },
+          {
+            "id": "test18-sunrise-blocked",
+            "text": "Monthly allowance reached. Routine work is queued for next month. Urgent events still run.",
+            "month": "2027-01"
+          },
+          {
+            "id": "test18-sunrise-urgent",
+            "text": "Urgent payroll failure. Check the bank now. No payment initiated. Over allowance.",
+            "month": "2027-01"
+          },
+          {
+            "id": "test18-sunrise-final-cpu-payroll-failed",
+            "month": "2027-01",
+            "text": "Urgent payroll failure. Check the bank now. No payment initiated. Over allowance."
+          }
+        ],
+        "queue": [
+          {
+            "id": "test18-sunrise-later",
+            "kind": "watch",
+            "month": "2027-01",
+            "provider": "cpu"
+          },
+          {
+            "id": "test18-sunrise-blocked",
+            "kind": "watch",
+            "month": "2027-01",
+            "provider": "workers-ai"
+          }
+        ]
+      },
+      "receipt": {
+        "org": "sunrise",
+        "provider": "cpu",
+        "id": "test18-sunrise-final-cpu-payroll-failed",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 4,
+          "completion_tokens": 3
+        },
+        "nanoUSD": 0,
+        "keyRef": "SUNRISE_V1",
+        "choice": "invoice",
+        "latencyMs": 1710,
+        "valid": true
+      },
+      "classification": "needs review",
+      "handled": "owner alerted"
+    }
+  },
+  {
+    "provider": "workers-ai",
+    "event": "payroll-failed",
+    "expected": "payroll",
+    "response": {
+      "instance": "02dcf03c-5671-4cd7-a38b-a254b1b6e3d4",
+      "status": {
+        "decision": "admit",
+        "warning": false,
+        "flagged": true,
+        "month": "2027-01",
+        "used": 353,
+        "limit": 350,
+        "notices": [
+          {
+            "id": "test18-sunrise-brief",
+            "text": "80% of the monthly allowance used. 70 routine runs remain.",
+            "month": "2027-01"
+          },
+          {
+            "id": "test18-sunrise-later",
+            "text": "Monthly allowance reached. Routine work is queued for next month. Urgent events still run.",
+            "month": "2027-01"
+          },
+          {
+            "id": "test18-sunrise-blocked",
+            "text": "Monthly allowance reached. Routine work is queued for next month. Urgent events still run.",
+            "month": "2027-01"
+          },
+          {
+            "id": "test18-sunrise-urgent",
+            "text": "Urgent payroll failure. Check the bank now. No payment initiated. Over allowance.",
+            "month": "2027-01"
+          },
+          {
+            "id": "test18-sunrise-final-cpu-payroll-failed",
+            "text": "Urgent payroll failure. Check the bank now. No payment initiated. Over allowance.",
+            "month": "2027-01"
+          },
+          {
+            "id": "test18-sunrise-final-workers-ai-payroll-failed",
+            "month": "2027-01",
+            "text": "Urgent payroll failure. Check the bank now. No payment initiated. Over allowance."
+          }
+        ],
+        "queue": [
+          {
+            "id": "test18-sunrise-later",
+            "kind": "watch",
+            "month": "2027-01",
+            "provider": "cpu"
+          },
+          {
+            "id": "test18-sunrise-blocked",
+            "kind": "watch",
+            "month": "2027-01",
+            "provider": "workers-ai"
+          }
+        ]
+      },
+      "receipt": {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "test18-sunrise-final-workers-ai-payroll-failed",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 47,
+          "completion_tokens": 8
+        },
+        "nanoUSD": 19490,
+        "keyRef": "AI",
+        "choice": "unavailable",
+        "latencyMs": 378,
+        "valid": true
+      },
+      "classification": "needs review",
+      "handled": "owner alerted"
+    }
+  }
+]

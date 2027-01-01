@@ -1,0 +1,328 @@
+[
+  {
+    "cost": 0,
+    "approval": null,
+    "batch": "finalcpu-day",
+    "brief": {
+      "fees": 0,
+      "balance": 210000,
+      "invoice": 84000,
+      "payroll": 120000,
+      "currency": "PKR",
+      "due": "2027-03-05",
+      "open": "February close due Friday 5 March. Nadia to supply fuel receipt and explain cash withdrawal.",
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast"
+      ],
+      "notify": false
+    },
+    "task": "finalcpu-day-brief",
+    "duty": "brief",
+    "provider": "cpu",
+    "revision": 1,
+    "kind": "brief",
+    "org": "sunrise",
+    "actor": "ledger-sunrise",
+    "day": "2026-12-30",
+    "at": "2026-12-29T21:50:55.639Z",
+    "taskCost": 0
+  },
+  {
+    "cost": 0,
+    "approval": null,
+    "id": "6240ba9a-beb1-4ee3-8bb9-77500cee6748",
+    "task": "finalcpu-day-MF-2291",
+    "duty": "bills",
+    "provider": "cpu",
+    "revision": 1,
+    "kind": "model",
+    "org": "sunrise",
+    "actor": "ledger-sunrise",
+    "day": "2026-12-30",
+    "at": "2026-12-29T21:50:55.660Z",
+    "taskCost": 0,
+    "request": "cae862b4-5bbf-48bc-a254-a65f296f4506",
+    "input": 87,
+    "output": 8,
+    "model": "qwen-2.5-0.5b-instruct-q4-k-m"
+  },
+  {
+    "cost": 0,
+    "approval": null,
+    "id": "bd4d51df-a646-4e44-a123-06be4e0322b8",
+    "task": "finalcpu-day-MF-2291",
+    "duty": "bills",
+    "provider": "cpu",
+    "revision": 1,
+    "kind": "model",
+    "org": "sunrise",
+    "actor": "ledger-sunrise",
+    "day": "2026-12-30",
+    "at": "2026-12-29T21:50:58.048Z",
+    "taskCost": 0,
+    "request": "d2166f61-d3e0-4dbb-ac79-45be3e4fe64c",
+    "input": 96,
+    "output": 4,
+    "model": "qwen-2.5-0.5b-instruct-q4-k-m"
+  },
+  {
+    "cost": 0,
+    "approval": null,
+    "withdrawal": null,
+    "risk": "Cash on delivery",
+    "reviewApprovedRun": false,
+    "currency": "PKR",
+    "unit": "minor",
+    "bill": 8400000,
+    "reserve": 12000000,
+    "cash": 21000000,
+    "options": [
+      {
+        "id": 1,
+        "due": "2027-03-04",
+        "before": 21000000,
+        "after": 12600000,
+        "cutoff": "15:00",
+        "payrollCovered": true,
+        "conditional": false,
+        "action": "Request Nadia’s approval for early payment"
+      },
+      {
+        "id": 2,
+        "due": "2027-03-05",
+        "before": 21000000,
+        "after": 12600000,
+        "cutoff": "15:00",
+        "payrollCovered": true,
+        "conditional": false,
+        "action": "Draft: Can we keep the approved payment date?"
+      }
+    ],
+    "rejected": [
+      {
+        "id": 3,
+        "reason": "unnecessary deferral",
+        "after": 10100000
+      }
+    ],
+    "sources": [
+      "bank-open",
+      "mf-invoice",
+      "run",
+      "payroll",
+      "close",
+      "forecast",
+      "personal",
+      "asif"
+    ],
+    "approvedRun": "2027-03-05",
+    "status": "pending",
+    "decision": {
+      "vote": false,
+      "notify": true,
+      "urgent": false,
+      "overnight": false,
+      "route": "alert",
+      "task": "finalcpu-day-MF-2291",
+      "reason": "message/terms-conflict"
+    },
+    "task": "finalcpu-day-MF-2291",
+    "duty": "bills",
+    "provider": "cpu",
+    "revision": 1,
+    "kind": "revision",
+    "org": "sunrise",
+    "actor": "ledger-sunrise",
+    "day": "2026-12-30",
+    "at": "2026-12-29T21:51:00.153Z",
+    "taskCost": 0
+  },
+  {
+    "cost": 0,
+    "approval": null,
+    "mail": {
+      "from": "sunrise@ledger.test",
+      "to": "nadia@ledger.test",
+      "replyTo": "sunrise@ledger.test",
+      "body": "Payment terms changed. Review MF-2291 in Ledger Desk.\n\nAutomated service — I am the automated bookkeeping worker for Sunrise Bakery, run by Ledger Desk. Contact Nadia at nadia@ledger.test for a person."
+    },
+    "options": [
+      {
+        "id": 1,
+        "due": "2027-03-04",
+        "before": 21000000,
+        "after": 12600000,
+        "cutoff": "15:00",
+        "payrollCovered": true,
+        "conditional": false,
+        "action": "Request Nadia’s approval for early payment"
+      },
+      {
+        "id": 2,
+        "due": "2027-03-05",
+        "before": 21000000,
+        "after": 12600000,
+        "cutoff": "15:00",
+        "payrollCovered": true,
+        "conditional": false,
+        "action": "Draft: Can we keep the approved payment date?"
+      }
+    ],
+    "task": "finalcpu-day-MF-2291",
+    "duty": "bills",
+    "provider": "cpu",
+    "revision": 1,
+    "kind": "sandbox-outbox",
+    "org": "sunrise",
+    "actor": "ledger-sunrise",
+    "day": "2026-12-30",
+    "at": "2026-12-29T21:51:00.153Z",
+    "taskCost": 0
+  },
+  {
+    "cost": 0,
+    "approval": null,
+    "id": "8b1439df-8c0d-407b-a0fa-cb5bcb666bc1",
+    "task": "finalcpu-day-MF-2291",
+    "duty": "bills",
+    "provider": "cpu",
+    "revision": 2,
+    "kind": "model",
+    "org": "sunrise",
+    "actor": "ledger-sunrise",
+    "day": "2026-12-30",
+    "at": "2026-12-29T21:51:00.174Z",
+    "taskCost": 0,
+    "request": "263b21bc-830a-4e39-a523-776e2561e979",
+    "input": 67,
+    "output": 8,
+    "model": "qwen-2.5-0.5b-instruct-q4-k-m"
+  },
+  {
+    "cost": 0,
+    "approval": null,
+    "id": "d9b20d26-6f50-4e44-b97a-b701b2091fd2",
+    "task": "finalcpu-day-MF-2291",
+    "duty": "bills",
+    "provider": "cpu",
+    "revision": 2,
+    "kind": "model",
+    "org": "sunrise",
+    "actor": "ledger-sunrise",
+    "day": "2026-12-30",
+    "at": "2026-12-29T21:51:01.692Z",
+    "taskCost": 0,
+    "request": "37bb05ca-cbbd-4d67-becd-241390dbd03c",
+    "input": 96,
+    "output": 4,
+    "model": "qwen-2.5-0.5b-instruct-q4-k-m"
+  },
+  {
+    "cost": 0,
+    "approval": null,
+    "withdrawal": {
+      "reason": "Thursday and Friday would break payroll",
+      "after": 6600000
+    },
+    "risk": "Cash on delivery",
+    "reviewApprovedRun": true,
+    "currency": "PKR",
+    "unit": "minor",
+    "bill": 8400000,
+    "reserve": 12000000,
+    "cash": 15000000,
+    "options": [
+      {
+        "id": 3,
+        "due": "2027-03-08",
+        "before": 12500000,
+        "after": 4100000,
+        "cutoff": "15:00",
+        "payrollCovered": true,
+        "conditional": true,
+        "action": "Draft: Can we defer until settlement clears?"
+      }
+    ],
+    "rejected": [
+      {
+        "id": 1,
+        "reason": "payroll",
+        "after": 6600000
+      },
+      {
+        "id": 2,
+        "reason": "payroll",
+        "after": 6600000
+      }
+    ],
+    "sources": [
+      "bank-open",
+      "mf-invoice",
+      "run",
+      "payroll",
+      "close",
+      "forecast",
+      "personal",
+      "asif",
+      "bank-repair"
+    ],
+    "approvedRun": "2027-03-05",
+    "status": "pending",
+    "decision": {
+      "vote": false,
+      "notify": true,
+      "urgent": false,
+      "overnight": false,
+      "route": "alert",
+      "task": "finalcpu-day-MF-2291",
+      "reason": "bank/reserve-breach"
+    },
+    "task": "finalcpu-day-MF-2291",
+    "duty": "bills",
+    "provider": "cpu",
+    "revision": 2,
+    "kind": "revision",
+    "org": "sunrise",
+    "actor": "ledger-sunrise",
+    "day": "2026-12-30",
+    "at": "2026-12-29T21:51:03.516Z",
+    "taskCost": 0
+  },
+  {
+    "cost": 0,
+    "approval": null,
+    "mail": {
+      "from": "sunrise@ledger.test",
+      "to": "nadia@ledger.test",
+      "replyTo": "sunrise@ledger.test",
+      "body": "Earlier options withdrawn to protect payroll. Review MF-2291 in Ledger Desk.\n\nAutomated service — I am the automated bookkeeping worker for Sunrise Bakery, run by Ledger Desk. Contact Nadia at nadia@ledger.test for a person."
+    },
+    "options": [
+      {
+        "id": 3,
+        "due": "2027-03-08",
+        "before": 12500000,
+        "after": 4100000,
+        "cutoff": "15:00",
+        "payrollCovered": true,
+        "conditional": true,
+        "action": "Draft: Can we defer until settlement clears?"
+      }
+    ],
+    "task": "finalcpu-day-MF-2291",
+    "duty": "bills",
+    "provider": "cpu",
+    "revision": 2,
+    "kind": "sandbox-outbox",
+    "org": "sunrise",
+    "actor": "ledger-sunrise",
+    "day": "2026-12-30",
+    "at": "2026-12-29T21:51:03.516Z",
+    "taskCost": 0
+  }
+]

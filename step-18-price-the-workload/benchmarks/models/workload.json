@@ -1,0 +1,198 @@
+{
+  "assumptions": {
+    "date": "2027-01-01",
+    "currency": "PKR",
+    "pkrPerUSD": 280,
+    "perEvent": 0.02,
+    "perSecond": 1,
+    "minute": 10,
+    "review": {
+      "watch": 2,
+      "brief": 1
+    }
+  },
+  "seconds": 0.3399861111111111,
+  "quietCost": 0.17559999999999995,
+  "scenarios": [
+    {
+      "scale": 1,
+      "events": 340,
+      "quietDays": 25,
+      "alerts": 10,
+      "runs": 35,
+      "minutes": 40,
+      "seller": 19.113675888888892,
+      "full": 419.1136758888889,
+      "rows": [
+        {
+          "duty": "watch",
+          "plan": "incumbent",
+          "attempts": 5,
+          "accepted": 5,
+          "reviewMinutes": 10,
+          "inference": 0.059234,
+          "runtime": 2.671359126984127,
+          "seller": 2.730593126984127,
+          "full": 102.73059312698413,
+          "perAccepted": 20.546118625396826
+        },
+        {
+          "duty": "watch",
+          "plan": "challenger",
+          "attempts": 5,
+          "accepted": 1.6666666666666667,
+          "reviewMinutes": 10,
+          "inference": 0.02146666666666667,
+          "runtime": 2.671359126984127,
+          "seller": 2.6928257936507936,
+          "full": 102.6928257936508,
+          "perAccepted": 61.615695476190474
+        },
+        {
+          "duty": "brief",
+          "plan": "incumbent",
+          "attempts": 30,
+          "accepted": 30,
+          "reviewMinutes": 30,
+          "inference": 0.354928,
+          "runtime": 16.028154761904762,
+          "seller": 16.383082761904763,
+          "full": 316.38308276190475,
+          "perAccepted": 10.546102758730159
+        },
+        {
+          "duty": "brief",
+          "plan": "challenger",
+          "attempts": 30,
+          "accepted": 10,
+          "reviewMinutes": 30,
+          "inference": 0.1288,
+          "runtime": 16.028154761904762,
+          "seller": 16.15695476190476,
+          "full": 316.1569547619048,
+          "perAccepted": 31.615695476190478
+        }
+      ]
+    },
+    {
+      "scale": 3,
+      "events": 1020,
+      "quietDays": 25,
+      "alerts": 30,
+      "runs": 105,
+      "minutes": 120,
+      "seller": 57.34102766666667,
+      "full": 1257.3410276666666,
+      "rows": [
+        {
+          "duty": "watch",
+          "plan": "incumbent",
+          "attempts": 15,
+          "accepted": 15,
+          "reviewMinutes": 30,
+          "inference": 0.177702,
+          "runtime": 8.014077380952381,
+          "seller": 8.191779380952381,
+          "full": 308.19177938095237,
+          "perAccepted": 20.546118625396826
+        },
+        {
+          "duty": "watch",
+          "plan": "challenger",
+          "attempts": 15,
+          "accepted": 5,
+          "reviewMinutes": 30,
+          "inference": 0.0644,
+          "runtime": 8.014077380952381,
+          "seller": 8.07847738095238,
+          "full": 308.0784773809524,
+          "perAccepted": 61.61569547619048
+        },
+        {
+          "duty": "brief",
+          "plan": "incumbent",
+          "attempts": 90,
+          "accepted": 90,
+          "reviewMinutes": 90,
+          "inference": 1.064784,
+          "runtime": 48.08446428571428,
+          "seller": 49.149248285714286,
+          "full": 949.1492482857143,
+          "perAccepted": 10.546102758730159
+        },
+        {
+          "duty": "brief",
+          "plan": "challenger",
+          "attempts": 90,
+          "accepted": 30,
+          "reviewMinutes": 90,
+          "inference": 0.3864,
+          "runtime": 48.08446428571428,
+          "seller": 48.470864285714285,
+          "full": 948.4708642857142,
+          "perAccepted": 31.615695476190474
+        }
+      ]
+    },
+    {
+      "scale": 10,
+      "events": 3400,
+      "quietDays": 25,
+      "alerts": 100,
+      "runs": 350,
+      "minutes": 400,
+      "seller": 191.1367588888889,
+      "full": 4191.136758888889,
+      "rows": [
+        {
+          "duty": "watch",
+          "plan": "incumbent",
+          "attempts": 50,
+          "accepted": 50,
+          "reviewMinutes": 100,
+          "inference": 0.59234,
+          "runtime": 26.71359126984127,
+          "seller": 27.30593126984127,
+          "full": 1027.3059312698413,
+          "perAccepted": 20.546118625396826
+        },
+        {
+          "duty": "watch",
+          "plan": "challenger",
+          "attempts": 50,
+          "accepted": 16.666666666666668,
+          "reviewMinutes": 100,
+          "inference": 0.2146666666666667,
+          "runtime": 26.71359126984127,
+          "seller": 26.928257936507936,
+          "full": 1026.9282579365079,
+          "perAccepted": 61.61569547619047
+        },
+        {
+          "duty": "brief",
+          "plan": "incumbent",
+          "attempts": 300,
+          "accepted": 300,
+          "reviewMinutes": 300,
+          "inference": 3.54928,
+          "runtime": 160.28154761904761,
+          "seller": 163.83082761904762,
+          "full": 3163.830827619048,
+          "perAccepted": 10.546102758730159
+        },
+        {
+          "duty": "brief",
+          "plan": "challenger",
+          "attempts": 300,
+          "accepted": 100,
+          "reviewMinutes": 300,
+          "inference": 1.288,
+          "runtime": 160.28154761904761,
+          "seller": 161.56954761904763,
+          "full": 3161.5695476190476,
+          "perAccepted": 31.615695476190478
+        }
+      ]
+    }
+  ]
+}
