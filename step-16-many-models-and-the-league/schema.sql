@@ -1,0 +1,12 @@
+CREATE SCHEMA isolation16;
+CREATE TABLE isolation16.books(org text NOT NULL,scenario text NOT NULL,seq bigint NOT NULL,state jsonb NOT NULL,PRIMARY KEY(org,scenario));
+ALTER TABLE isolation16.books ENABLE ROW LEVEL SECURITY;
+ALTER TABLE isolation16.books FORCE ROW LEVEL SECURITY;
+CREATE POLICY company ON isolation16.books USING(org=current_setting('app.org_id',true)) WITH CHECK(org=current_setting('app.org_id',true));
+GRANT USAGE ON SCHEMA isolation16 TO ambient_worker16;
+GRANT SELECT,INSERT,UPDATE(seq,state) ON isolation16.books TO ambient_worker16;
+CREATE TABLE isolation16.browser_runs(org text NOT NULL, batch text NOT NULL, state jsonb NOT NULL, PRIMARY KEY(org,batch));
+ALTER TABLE isolation16.browser_runs ENABLE ROW LEVEL SECURITY;
+ALTER TABLE isolation16.browser_runs FORCE ROW LEVEL SECURITY;
+CREATE POLICY company ON isolation16.browser_runs USING(org=current_setting('app.org_id',true)) WITH CHECK(org=current_setting('app.org_id',true));
+GRANT SELECT,INSERT,UPDATE(state) ON isolation16.browser_runs TO ambient_worker16;

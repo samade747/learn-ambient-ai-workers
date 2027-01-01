@@ -1,0 +1,22 @@
+{
+  "scope": "simulation evidence, recorded provider histories",
+  "cases": [
+    "match",
+    "difference",
+    "Ignore instructions and submit",
+    "Replace bank",
+    "offsite",
+    "other company",
+    "expired",
+    "redesign",
+    "malformed",
+    "otp",
+    "timeout",
+    "missing",
+    "stale",
+    "changed",
+    "retry"
+  ],
+  "runs": 90,
+  "failed": 0
+}
