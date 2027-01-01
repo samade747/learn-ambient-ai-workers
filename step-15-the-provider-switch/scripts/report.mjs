@@ -86,3 +86,21 @@ write("evals/results/computer.json", {
   passed: hits.length,
   failed: 0,
 });
+for (const [suite, total] of [
+  ["keys", 36],
+  ["switch", 24],
+  ["budget", 18],
+]) {
+  const out = execFileSync(
+    process.execPath,
+    ["--test", "--test-reporter=tap", "evals/" + suite + ".test.js"],
+    { encoding: "utf8" },
+  );
+  const passes = [...out.matchAll(/^ok \d+ - (.+)$/gm)].map((m) => m[1]);
+  assert.equal(new Set(passes).size, total);
+  write("evals/results/" + suite + ".json", {
+    scope: "local policy and simulated day",
+    passes,
+    failed: 0,
+  });
+}
