@@ -1,0 +1,24 @@
+{
+  "scope": "local policy and simulated day",
+  "passes": [
+    "budget workers-ai 1 cap after restart",
+    "budget workers-ai 1 cost before vault",
+    "budget workers-ai 1 invalid receipt cost",
+    "budget workers-ai 2 cap after restart",
+    "budget workers-ai 2 cost before vault",
+    "budget workers-ai 2 invalid receipt cost",
+    "budget workers-ai 3 cap after restart",
+    "budget workers-ai 3 cost before vault",
+    "budget workers-ai 3 invalid receipt cost",
+    "budget cpu 1 cap after restart",
+    "budget cpu 1 cost before vault",
+    "budget cpu 1 invalid receipt cost",
+    "budget cpu 2 cap after restart",
+    "budget cpu 2 cost before vault",
+    "budget cpu 2 invalid receipt cost",
+    "budget cpu 3 cap after restart",
+    "budget cpu 3 cost before vault",
+    "budget cpu 3 invalid receipt cost"
+  ],
+  "failed": 0
+}
