@@ -18,15 +18,27 @@ export default defineConfig({
     name: worker,
     entrypoint: "src/index.ts",
     previewUrls: false,
-    triggers: [
-      triggers.scheduled({ schedule: "0 4 5 * *" }),
-      triggers.scheduled({ schedule: "0 3 * * THU" }),
-    ],
+    triggers:
+      process.env.STEP16_CRON === "enabled"
+        ? [
+            triggers.scheduled({ schedule: "0 4 5 * *" }),
+            triggers.scheduled({ schedule: "0 3 * * THU" }),
+          ]
+        : [],
     compatibilityDate: "2027-01-01",
     env: {
-      SUNRISE_V1: bindings.secretsStoreSecret({storeId:"48ba841cdfe347c2a82371edbc9dbe5f",secretName:"STEP16_SUNRISE_V1"}),
-      SUNRISE_V2: bindings.secretsStoreSecret({storeId:"48ba841cdfe347c2a82371edbc9dbe5f",secretName:"STEP16_SUNRISE_V2"}),
-      CRESCENT_BYOK: bindings.secretsStoreSecret({storeId:"48ba841cdfe347c2a82371edbc9dbe5f",secretName:"STEP16_CRESCENT_BYOK"}),
+      SUNRISE_V1: bindings.secretsStoreSecret({
+        storeId: "48ba841cdfe347c2a82371edbc9dbe5f",
+        secretName: "STEP16_SUNRISE_V1",
+      }),
+      SUNRISE_V2: bindings.secretsStoreSecret({
+        storeId: "48ba841cdfe347c2a82371edbc9dbe5f",
+        secretName: "STEP16_SUNRISE_V2",
+      }),
+      CRESCENT_BYOK: bindings.secretsStoreSecret({
+        storeId: "48ba841cdfe347c2a82371edbc9dbe5f",
+        secretName: "STEP16_CRESCENT_BYOK",
+      }),
       AI: bindings.ai(),
       ...(paid
         ? {

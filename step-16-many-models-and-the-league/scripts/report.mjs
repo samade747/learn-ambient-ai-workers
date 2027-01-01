@@ -90,6 +90,7 @@ for (const [suite, total] of [
   ["keys", 36],
   ["switch", 24],
   ["budget", 18],
+  ["routes", 200],
 ]) {
   const out = execFileSync(
     process.execPath,

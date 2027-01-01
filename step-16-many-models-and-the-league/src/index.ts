@@ -1,3 +1,4 @@
+import { league } from "./league";
 import { advance } from "./switch.js";
 import { closePage } from "./computer/page";
 import { closeDuty, closeRoute } from "./computer/duty";
@@ -83,6 +84,7 @@ export default {
             "default-src 'none'; connect-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; frame-ancestors 'none'",
         },
       });
+    if (url.pathname === "/league") return league(req, env);
     if (url.pathname === "/health")
       return response({ step: 16, sandbox: true });
     const token = req.headers.get("authorization");

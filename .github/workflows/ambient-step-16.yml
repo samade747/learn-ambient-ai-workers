@@ -36,3 +36,27 @@ jobs:
           docker build -t close-job .
           node -e "console.log(JSON.stringify({input:require('./fixtures/computer/v1.json')}))" | docker run --rm -i --network none --read-only --cap-drop ALL --entrypoint /usr/local/bin/node close-job /opt/jobs/reconcile-bank.mjs > "$RUNNER_TEMP/close.xml"
           cmp "$RUNNER_TEMP/close.xml" fixtures/computer/close.xml
+  held-out:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/step-16/league' && startsWith(github.event.head_commit.message, 'Run sealed league')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write
+    defaults:
+      run:
+        working-directory: step-16-many-models-and-the-league
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: node scripts/league.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: league
+          path: step-16-many-models-and-the-league/league.json
+          if-no-files-found: error
