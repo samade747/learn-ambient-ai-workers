@@ -5,7 +5,10 @@ import {
   exports,
   triggers,
 } from "cf/config";
-const worker = "ambient-step-19-worker";
+const worker =
+  process.env.STEP19_REPLICA === "yes"
+    ? "ambient-step-19-replica"
+    : "ambient-step-19-worker";
 const paid = process.env.STEP19_CONTAINERS === "enabled";
 const computer = defineContainer({
   name: "ambient-step-19-computer",
@@ -29,15 +32,15 @@ export default defineConfig({
     env: {
       FEED: bindings.worker({ worker: "ambient-step-19-sources" }),
       SUNRISE_V1: bindings.secretsStoreSecret({
-        storeId: "48ba841cdfe347c2a82371edbc9dbe5f",
+        storeId: process.env.STEP19_STORE || "48ba841cdfe347c2a82371edbc9dbe5f",
         secretName: "STEP19_SUNRISE_V1",
       }),
       SUNRISE_V2: bindings.secretsStoreSecret({
-        storeId: "48ba841cdfe347c2a82371edbc9dbe5f",
+        storeId: process.env.STEP19_STORE || "48ba841cdfe347c2a82371edbc9dbe5f",
         secretName: "STEP19_SUNRISE_V2",
       }),
       CRESCENT_BYOK: bindings.secretsStoreSecret({
-        storeId: "48ba841cdfe347c2a82371edbc9dbe5f",
+        storeId: process.env.STEP19_STORE || "48ba841cdfe347c2a82371edbc9dbe5f",
         secretName: "STEP19_CRESCENT_BYOK",
       }),
       AI: bindings.ai(),

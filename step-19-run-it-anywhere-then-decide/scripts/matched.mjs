@@ -4,7 +4,9 @@ import inputs from "../fixtures/matched/inputs.json" with { type: "json" };
 const [batch, version] = process.argv.slice(2);
 assert.match(batch, /^[a-z0-9]{4,18}$/);
 assert.match(version, /^[a-f0-9-]{36}$/);
-const url = "https://ambient-step-19-worker.aiagentixz.workers.dev/matched";
+const url =
+  (process.env.WORKER_ORIGIN ||
+    "https://ambient-step-19-worker.aiagentixz.workers.dev") + "/matched";
 const root = "benchmarks/product/raw/" + batch;
 fs.mkdirSync(root, { recursive: true });
 async function call(payload, org = "SUNRISE", drill = true) {

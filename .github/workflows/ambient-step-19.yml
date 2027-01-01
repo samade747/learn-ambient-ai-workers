@@ -36,3 +36,18 @@ jobs:
           docker build -t close-job .
           node -e "console.log(JSON.stringify({input:require('./fixtures/computer/v1.json')}))" | docker run --rm -i --network none --read-only --cap-drop ALL --entrypoint /usr/local/bin/node close-job /opt/jobs/reconcile-bank.mjs > "$RUNNER_TEMP/close.xml"
           cmp "$RUNNER_TEMP/close.xml" fixtures/computer/close.xml
+  drift:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/step-19/portability' && startsWith(github.event.head_commit.message, 'Run sealed drift')
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: node step-19-run-it-anywhere-then-decide/scripts/drift.mjs

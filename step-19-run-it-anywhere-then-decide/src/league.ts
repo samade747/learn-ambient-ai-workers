@@ -49,6 +49,30 @@ export async function league(req, env) {
       )
         return reply({}, 403);
       items = JSON.parse(atob(env.LEAGUE_CASES));
+      if (body.drift) {
+        const { org, index, batch } = z
+          .object({
+            org: z.enum(["sunrise", "crescent"]),
+            index: z.int().min(0).max(5),
+            batch: z.string().regex(/^[0-9-]{1,22}$/),
+          })
+          .parse(body);
+        const item = items[index];
+        const r = await classify(env, {
+          org,
+          id: "drift-" + batch + "-" + org + "-" + index,
+          provider: "cpu",
+          stage: "classify",
+          seed: item.seeds[0],
+          data: JSON.stringify({ source: item.source }),
+        });
+        return reply({
+          org,
+          index,
+          pass: r.valid && r.choice === item.expected,
+          model: r.model,
+        });
+      }
     }
     if (body.list)
       return reply(

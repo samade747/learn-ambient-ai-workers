@@ -87,6 +87,7 @@ write("evals/results/computer.json", {
   failed: 0,
 });
 for (const [suite, total] of [
+  ["portability", 108],
   ["keys", 36],
   ["switch", 24],
   ["budget", 114],

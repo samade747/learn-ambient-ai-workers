@@ -1,3 +1,4 @@
+import { pack, restore } from "./portable.js";
 import { pricing } from "./pricing";
 import { meter } from "./meter";
 import { matched } from "./matched";
@@ -214,7 +215,7 @@ export default {
     const provider = url.searchParams.get("provider") || "workers-ai",
       trial = url.searchParams.get("trial") || "cap";
     if (
-      url.pathname !== "/state" ||
+      !["/state", "/portable"].includes(url.pathname) ||
       !["workers-ai", "cpu"].includes(provider) ||
       !/^[a-z0-9-]{1,38}$/.test(trial)
     )
@@ -233,6 +234,29 @@ export default {
         "select seq,state from isolation19.books where org=$1 and scenario=$2",
         [org, name],
       );
+      if (url.pathname === "/portable") {
+        if (
+          org !== "sunrise" ||
+          req.method !== "POST" ||
+          !env.DRILL_KEY ||
+          req.headers.get("x-drill") !== env.DRILL_KEY
+        )
+          return response({}, 403);
+        const cmd = z
+          .discriminatedUnion("op", [
+            z.strictObject({ op: z.literal("export") }),
+            z.strictObject({ op: z.literal("restore"), file: z.unknown() }),
+          ])
+          .parse(await req.json());
+        if (cmd.op === "export") return response(pack(row.state));
+        if (row || trial !== "restored") return response({}, 409);
+        const state = await restore(cmd.file, org, provider, name);
+        const saved = await scoped(
+          "insert into isolation19.books(org,scenario,seq,state) values($1,$2,1,$3::jsonb) on conflict do nothing returning seq",
+          [org, name, JSON.stringify(state)],
+        );
+        return response({ restored: !!saved }, saved ? 201 : 409);
+      }
       const s = row?.state ?? fresh(org, provider, name);
       if (s.p.org !== org || s.scenario !== name) throw Error("denied");
       const view = () => ({ ...s, instance });
