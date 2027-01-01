@@ -1,0 +1,8 @@
+{
+  "org": "crescent",
+  "duty": "fetch-supplier-statement",
+  "hosts": [],
+  "vault": null,
+  "reads": [],
+  "submits": []
+}

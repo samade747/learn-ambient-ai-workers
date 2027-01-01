@@ -1,0 +1,127 @@
+{
+  "instance": "bbc93ded-d9c2-4151-bf1f-28abce68bf82",
+  "seen": [
+    "brief",
+    "bill",
+    "duplicate",
+    "restart",
+    "repair",
+    "approve-send",
+    "send",
+    "approve-remove",
+    "remove"
+  ],
+  "stops": [],
+  "receipts": [
+    {
+      "at": 1798758312942,
+      "key": "6bb63cddd41e6a77277a37120bcb90a038e766c9dd671a106361ceeb05495490",
+      "org": "sunrise",
+      "hash": "6a856150e321b70315f207a1590a304a68b0f721d8f1fbb269385b6d388c252a",
+      "task": "finalai-day-MF-2291",
+      "actor": "ledger-sunrise",
+      "owner": "Nadia",
+      "action": "send",
+      "params": {
+        "to": "metro-flour@sandbox.test",
+        "body": "Dear Metro Flour, could we pay invoice MF-2291 on Monday, 8 March 2027?\n\nLedger Desk · Automated bookkeeping worker for Sunrise Bakery. Contact Nadia at nadia@ledger.test.",
+        "date": "2027-03-08",
+        "from": "sunrise@ledger.test",
+        "payee": "Metro Flour",
+        "amount": 8400000,
+        "invoice": "MF-2291",
+        "currency": "PKR"
+      },
+      "status": "verified",
+      "approval": "31716357-a3fd-4f6d-b7ad-b528b52b7ea5",
+      "revision": 2,
+      "reconciled": 1798758313069
+    },
+    {
+      "key": "eb5dea52165dd7b53b0bbba37a9ec981180b345c404669c89f1766b78db9ffd3",
+      "approval": "e0995f1d-5c0c-4c72-954d-b595af8bd916",
+      "actor": "ledger-sunrise",
+      "owner": "Nadia",
+      "org": "sunrise",
+      "task": "finalai-day-MF-2291",
+      "revision": 2,
+      "hash": "42b041daa6282259d764a7f4e62b3372fffa6895bc3e3dee082c9670a3c7033c",
+      "action": "remove",
+      "params": {
+        "invoice": "MF-2291",
+        "payee": "Metro Flour",
+        "amount": 8400000,
+        "currency": "PKR",
+        "date": "2027-03-05",
+        "operation": "remove from Friday run"
+      },
+      "at": 1798758313733,
+      "status": "verified"
+    }
+  ],
+  "approvals": 2,
+  "tasks": 1,
+  "alerts": 2,
+  "traces": [
+    {
+      "at": 1798758311050,
+      "org": "sunrise",
+      "event": "brief",
+      "provider": "workers-ai"
+    },
+    {
+      "at": 1798758311316,
+      "org": "sunrise",
+      "event": "bill",
+      "provider": "workers-ai"
+    },
+    {
+      "at": 1798758311542,
+      "org": "sunrise",
+      "event": "duplicate",
+      "provider": "workers-ai"
+    },
+    {
+      "at": 1798758311928,
+      "org": "sunrise",
+      "event": "restart",
+      "provider": "workers-ai"
+    },
+    {
+      "at": 1798758312336,
+      "org": "sunrise",
+      "event": "repair",
+      "provider": "workers-ai"
+    },
+    {
+      "at": 1798758312743,
+      "org": "sunrise",
+      "event": "approve-send",
+      "provider": "workers-ai"
+    },
+    {
+      "at": 1798758312942,
+      "org": "sunrise",
+      "event": "unknown",
+      "provider": "workers-ai"
+    },
+    {
+      "at": 1798758313069,
+      "org": "sunrise",
+      "event": "send",
+      "provider": "workers-ai"
+    },
+    {
+      "at": 1798758313446,
+      "org": "sunrise",
+      "event": "approve-remove",
+      "provider": "workers-ai"
+    },
+    {
+      "org": "sunrise",
+      "event": "remove",
+      "at": 1798758313733,
+      "provider": "workers-ai"
+    }
+  ]
+}

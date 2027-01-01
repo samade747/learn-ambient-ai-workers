@@ -1,0 +1,3 @@
+Network denied and no credential variables
+Restored input after container termination. Two fresh isolated containers produced identical SpreadsheetML. SQL read returned -60000. Cloudflare charges USD 0 for local rehearsal.
+dbaecdc92f71e4d4996d3d8dd73fb3ea53da65dbfa02dbeb8943c5f4db45044a  fixtures/computer/close.xml

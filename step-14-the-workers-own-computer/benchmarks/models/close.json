@@ -1,0 +1,22 @@
+[
+  {
+    "provider": "cpu",
+    "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+    "liveReferenceCalls": 6,
+    "referenceNanoUSD": 0,
+    "closeInferenceUSD": 0,
+    "containerStarts": 0,
+    "closeCloudflareComputeUSD": 0,
+    "paidCloseCost": null
+  },
+  {
+    "provider": "workers-ai",
+    "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "liveReferenceCalls": 6,
+    "referenceNanoUSD": 345210,
+    "closeInferenceUSD": 0,
+    "containerStarts": 0,
+    "closeCloudflareComputeUSD": 0,
+    "paidCloseCost": null
+  }
+]
