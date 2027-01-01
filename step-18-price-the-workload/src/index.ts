@@ -1,3 +1,5 @@
+import { pricing } from "./pricing";
+import { meter } from "./meter";
 import { matched } from "./matched";
 import { league } from "./league";
 import { advance } from "./switch.js";
@@ -38,6 +40,12 @@ export default {
     await posted(message, env);
   },
   async scheduled(event: any, env: any) {
+    const admission = await meter(env, "sunrise", {
+      id: "schedule-" + event.scheduledTime,
+      kind: "schedule",
+      provider: "workers-ai",
+    });
+    if (admission.decision !== "admit") return;
     if (event.cron === "0 4 5 * *") {
       if (
         new Date(event.scheduledTime).toISOString().slice(0, 10) ===
@@ -96,6 +104,8 @@ export default {
           ? "crescent"
           : null;
     if (!org) return response({ error: "unauthorized" }, 401);
+    if (["/allowance", "/allowance/rehearsal"].includes(url.pathname))
+      return pricing(req, env, org, instance);
     if (url.pathname === "/matched") return matched(req, env, org);
     if (url.pathname === "/switch") {
       if (

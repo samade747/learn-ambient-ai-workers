@@ -1,3 +1,4 @@
+import { meter } from "../meter";
 import { DurableObject } from "cloudflare:workers";
 import { neon } from "@neondatabase/serverless";
 import { z } from "zod";
@@ -202,6 +203,12 @@ export async function posted(message: any, env: any) {
     Array.from(new Uint8Array(hash).slice(0, 16), (x) =>
       x.toString(16).padStart(2, "0"),
     ).join("");
+  const admission = await meter(env, "sunrise", {
+    id: batch,
+    kind: "statement",
+    provider: "workers-ai",
+  });
+  if (admission.decision !== "admit") return;
   return env.RUNS.getByName("org:sunrise:" + batch).handle(
     { op: "posted", mode: "match", provider: "workers-ai", batch },
     "email",

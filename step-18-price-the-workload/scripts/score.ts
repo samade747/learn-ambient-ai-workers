@@ -1,3 +1,4 @@
+import { watching } from "../src/allowance.js";
 import "./contribution.mjs";
 import { workload } from "./workload.mjs";
 import fs from "node:fs";
@@ -272,6 +273,12 @@ assert.equal(rows.length, 25);
 let board =
   "# Meet-or-beat scorecard · 1 January 2027\n\nEach label applies on this date. [Duet and Dots access gaps](product/gaps.json) prevent comparison. Require three matched repetitions and owner effort per lane. Cost and deployment claims require workload and portability evidence.\n\n| # | Capability | Claude Duet | OpenAI Dots | Ledger Desk | Verdict |\n|---|---|---|---|---|---|\n";
 const estimates = {
+  18:
+    "[Test price · PKR " +
+    watching.price +
+    " monthly for " +
+    watching.limit +
+    " runs](../PRICE.md)",
   15:
     "[Estimate · PKR " +
     workload.quietCost.toFixed(4) +

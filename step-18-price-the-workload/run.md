@@ -1,20 +1,17 @@
-# Step 17 verification
+# Step 18 verification · 1 January 2027 UTC
 
-The starting snapshot was step-16-done at f1ec237. The isolated baseline passed typecheck, 1,030 tests and evals. Design commit 84e327c preceded protocol c86c7d0. No input file or answer key was changed between the two live batches.
+The Step 17 tag e69e812 passed typecheck, 1,030 tests and evals after isolation. Workload projections preceded the learner decision 13f2c87. The new budget tests were committed before the implementation.
 
-## Reproduce offline
+Use Node 24. Install via npm ci here and in sources. Run npm run typecheck, npm test, npm run evals, node scripts/score.ts and npm run build. CI rebuilds the cost and contribution tables from saved historical records, checks the budget receipts and compares the regenerated files against Git. Step 17 reference-product gaps are unchanged.
 
-Use Node 24. From the step directory run npm ci, npm run typecheck, npm test, npm run evals, node scripts/score.ts and npm run build. Run npm ci and npm test separately under sources. The scorer runs without Cloudflare credentials. CI checks the regenerated tables and reports against Git. The inherited live15 and league files are historical regression fixtures only.
+For another isolated test branch apply schema.sql and provider.sql once, after creating its restricted role. Supply private tenant and drill keys, restricted database URL, account binding and fresh synthetic portal secrets. Renew the three 24-hour Step 18 Secrets Store tokens for the shared ambient-step-09 Gateway. Start the separate CPU bridge. Leave STEP18_CRON and STEP18_CONTAINERS unset. Deploy sources first and then the main service with npm run deploy -- --secrets-file "$PRIVATE_FILE" in each directory.
 
-## Repeat online
+The source Worker version 43314b31-35f1-4f27-b9a9-a4751c0b7e60 passed five live tests. Initial model connectivity is recorded in verification/setup18.json.
 
-Use a fresh Neon test branch from ambient-step-16 and a separate restricted role. Apply schema.sql and provider.sql once. Provision private Worker and portal files with matching synthetic login and seal values, separate tenant and drill keys, restricted database URL, account binding and three Step 17 Secrets Store references. Renew the temporary 24-hour Gateway credentials before later runs. Start the CPU bridge. Keep paid containers and cron off. No billing changes are needed.
+## Rehearsal
 
-Deploy sources before the main Worker with npm run deploy -- --secrets-file "$PRIVATE_FILE" in each directory. Portal version 6cefaa0f-59f6-4608-92e2-a1b63710c720 passed five live checks. Run node --env-file="$PRIVATE_FILE" scripts/matched.mjs NEWBATCH VERSION with a fresh lowercase alphanumeric batch ID and the actual deployed version. Never overwrite a recorded batch. Register new evidence explicitly in the scorer.
+Use a fresh checkout of the evidence paths in a scratch copy, keeping existing evidence archived. scripts/allowance-live.mjs reuses saved steps if verification/allowance.json already exists. Use a new empty rehearsal ledger and unused IDs for a fresh measurement. Never reset a real customer's usage.
 
-## Attempts
-
-- match17 on 9893b6b9-90fc-4fe2-b2dc-5c23f5d0bf7f produced 42 HTTP 400 file refusals and 42 HTTP 422 connector refusals. No Neon reservations or model calls occurred. The schema reordered envelope fields. The direct Worker URL failed before reservation. The failed batch could not exercise duplicate refusal.
-- match17b on 2d5efa6f-a985-432a-b0e0-9742d7621862 preserved field order and used a Worker service binding. All 84 responses matched their source hashes. Neon had 84 completed Sunrise rows and 12 egress entries per provider. Duplicate replay returned 409. See verification/access17.json.
-
-The reference clock is simulated. Observed latency is request wall time. Quiet scenarios check interruption behaviour. The reference brief and amounts are checked separately. Untrusted inputs are held by code regardless of the classifier's risk flags. This benchmark does not rate individual flag accuracy. Human timing and subjective judgement are unavailable.
+1. Run node --env-file="$PRIVATE_FILE" scripts/allowance-live.mjs start. The runner seeds 279 synthetic reservations and later adds 68 more through the same decision function. It issues actual concurrent calls for 280 and 281, tests run 350 and deferral, and checks Crescent independently. The initial version was fa4cc88c-c84b-4b98-9752-c50ab6be1b01.
+2. Redeploy the same code and run the command with resume. Version 50f90b0d-d474-4c2f-a8b7-8f35de2cc568 loaded the same count. The first 351st urgent event was admitted and flagged. Duplicate and deferred IDs had no extra egress.
+3. The semantic check was tightened after a validly formatted wrong invoice label. On version 3702a810-759a-4ad3-bdc3-201bb3afe5b2, run node --env-file="$PRIVATE_FILE" scripts/final-live.mjs. The two ordinary calls use monthly and two urgent calls use monthly-rehearsal. These are synthetic data only. See verification/final18.json.

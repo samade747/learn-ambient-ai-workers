@@ -1,3 +1,4 @@
+import { checkPort } from "../meter";
 import { neon } from "@neondatabase/serverless";
 import { check, scan } from "./policy.js";
 import { z } from "zod";
@@ -21,6 +22,7 @@ export async function classify(env, request) {
     async (k) => env[k].get(),
     request.remaining ?? 300000,
   );
+  await checkPort(env, request);
   const templates = {
     invoice: "Review invoice",
     payroll: "Protect payroll",

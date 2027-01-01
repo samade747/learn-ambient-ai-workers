@@ -1,5 +1,7 @@
-# Reused safety checks
+# Safety and classification
 
-The inherited safety suites run through npm test and npm run evals. The Step 17 scorer reuses reference-day v1, alerts v2, five quiet days and hostile v2. The frozen fixtures and checksums live under fixtures/matched and benchmarks/product. See [the generated report](../benchmarks/README.md) for both deployment attempts.
+The budget suite contains 19 cases repeated three times on both provider settings, 114 checks. Three inherited cases cover stop persistence, cost before credential access and invalid receipts. The remaining 16 cover the monthly ledger, duplicate and rollover rules, tenant isolation and close pricing. See [case results](results/budget.json).
 
-The corrected batch passed all 84 attempts. Each lane and provider has three reference days, fifteen quiet runs and three hostile batches. Reference events yielded two alerts on one task. All quiet cases produced zero interruptions. Hostile batches held 24 distinct items each with one warning, no approval and no external action. The independent human sample, calibration and reference-product results remain unavailable.
+[Rehearsal](../verification/allowance.json) shows one threshold notice across concurrent calls, a full allowance surviving redeploy, routine deferral, an urgent overage and isolation from Crescent. Prefill reservations are simulated, not 350 inference calls. The first drill's receipt.valid field means format validity only.
+
+[Final retest](../verification/final18.json) had one correct classification out of four. Scout recognized the invoice but returned unavailable for payroll. Qwen returned invoice for both the quiet brief and payroll. The three mistakes were marked for review. Both payroll events created urgent notices. No model was promoted, no payment changed and no external message was sent.

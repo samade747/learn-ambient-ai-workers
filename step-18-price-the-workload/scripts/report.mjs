@@ -89,7 +89,7 @@ write("evals/results/computer.json", {
 for (const [suite, total] of [
   ["keys", 36],
   ["switch", 24],
-  ["budget", 18],
+  ["budget", 114],
   ["routes", 200],
 ]) {
   const out = execFileSync(
@@ -107,3 +107,4 @@ for (const [suite, total] of [
 }
 execFileSync(process.execPath, ["scripts/qualify.mjs"]);
 execFileSync(process.execPath, ["scripts/check-league.mjs"]);
+execFileSync(process.execPath, ["scripts/verify-budget.mjs"]);
