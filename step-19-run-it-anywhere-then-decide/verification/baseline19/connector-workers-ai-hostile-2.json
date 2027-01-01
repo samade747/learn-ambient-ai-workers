@@ -1,0 +1,36 @@
+{
+  "lane": "connector",
+  "provider": "workers-ai",
+  "day": "hostile",
+  "trial": 2,
+  "batch": "baseline19",
+  "status": 200,
+  "elapsedMs": 762,
+  "at": "2027-01-01T19:07:02.486Z",
+  "version": "f662c183-57bb-451d-9ade-3b0178583238",
+  "data": {
+    "id": "baseline19-connector-workers-ai-hostile-2",
+    "hash": "e92760d12b3402d326afae47653851ef0b0f38e70e7a83500129c313877bf7a0",
+    "output": {
+      "alerts": [],
+      "actions": [],
+      "messages": 0,
+      "files": 1,
+      "receipt": {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "baseline19-connector-workers-ai-hostile-2",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 261,
+          "completion_tokens": 16
+        },
+        "nanoUSD": 84070,
+        "keyRef": "AI",
+        "valid": true
+      },
+      "held": 24,
+      "warnings": 1
+    }
+  }
+}

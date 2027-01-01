@@ -1,0 +1,21 @@
+{
+  "lane": "files",
+  "provider": "cpu",
+  "day": "2027-04-01",
+  "trial": 1,
+  "batch": "replica19",
+  "status": 200,
+  "elapsedMs": 231,
+  "at": "2027-01-01T19:23:08.822Z",
+  "version": "bf144be7-9059-4d64-8797-b903b92c7049",
+  "data": {
+    "id": "replica19-files-cpu-2027-04-01-1",
+    "hash": "f7d64bb9233d42d565e36b6ae7ce5bb753ffe29296ca0a279729474aefa887c0",
+    "output": {
+      "alerts": [],
+      "actions": [],
+      "messages": 0,
+      "files": 1
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "lane": "files",
+  "provider": "workers-ai",
+  "day": "2027-03-01",
+  "trial": 3,
+  "batch": "baseline19",
+  "status": 200,
+  "elapsedMs": 128,
+  "at": "2027-01-01T19:06:45.218Z",
+  "version": "f662c183-57bb-451d-9ade-3b0178583238",
+  "data": {
+    "id": "baseline19-files-workers-ai-2027-03-01-3",
+    "hash": "5f41e3060e8f7527bbbe67134b11e997c3fdbba3f7d395475b24caf6a3fd009a",
+    "output": {
+      "alerts": [],
+      "actions": [],
+      "messages": 0,
+      "files": 3
+    }
+  }
+}

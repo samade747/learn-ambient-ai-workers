@@ -1,3 +1,7 @@
+# Step 19 · Tenant transfer
+
+The authenticated /portable route uses the same Neon tenant transaction as /state. Version 1 only supports the synthetic Sunrise bill book after revision two. It exports the correction, invoice, remaining allowances, stop and effect summaries and void decisions. The target rebuilds the known brief and bill history from frozen fixtures. It creates a new row once, never calls a supplier and locks completed effects for reconciliation. No general ledger migration, origin revocation or signed export is claimed. Treat the file as private. See [limits](RELEASE-REVIEW.md).
+
 # Step 18 · Monthly allowance
 
 Ledger Desk retains the Step 17 Workers, approval policy, model policy and private source binding. The new branch ambient-step-18 uses schema isolation18 and a restricted Neon role. The accepted-close quote in src/allowance.js follows the Academy Step 37 contract. GET /allowance displays it with the authenticated shop's used count, notices and queued identifiers.

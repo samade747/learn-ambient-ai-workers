@@ -22,8 +22,8 @@ Each label applies on this date. [Duet and Dots access gaps](product/gaps.json) 
 | 16 | Cost per accepted task | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Estimate · watch PKR 20.55, brief PKR 10.55](costs.md) | Not enough evidence |
 | 17 | Monthly cost of one customer | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Estimate · 1x PKR 419.11, 3x PKR 1257.34, 10x PKR 4191.14](models/workload.json) | Not enough evidence |
 | 18 | Price to the customer | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Test price · PKR 6500 monthly for 350 runs](../PRICE.md) | Not enough evidence |
-| 19 | Runs where the company chooses | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Unavailable](product/coverage.md) | Not enough evidence |
-| 20 | Can be sold as your product | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Unavailable](product/coverage.md) | Not enough evidence |
+| 19 | Runs where the company chooses | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Measured · same-account restore only](product/reproduction.json) | Not enough evidence |
+| 20 | Can be sold as your product | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [On hold · pilot pending](../RELEASE-REVIEW.md) | Not enough evidence |
 | 21 | Voice | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Unavailable](product/coverage.md) | Not enough evidence |
 | 22 | Native phone app | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Unavailable](product/coverage.md) | Not enough evidence |
 | 23 | Personal browser | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Unavailable](product/coverage.md) | Not enough evidence |

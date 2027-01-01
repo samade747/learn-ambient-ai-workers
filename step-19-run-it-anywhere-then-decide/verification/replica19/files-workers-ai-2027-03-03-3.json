@@ -1,0 +1,107 @@
+{
+  "lane": "files",
+  "provider": "workers-ai",
+  "day": "2027-03-03",
+  "trial": 3,
+  "batch": "replica19",
+  "status": 200,
+  "elapsedMs": 774,
+  "at": "2027-01-01T19:23:27.911Z",
+  "version": "bf144be7-9059-4d64-8797-b903b92c7049",
+  "data": {
+    "id": "replica19-files-workers-ai-2027-03-03-3",
+    "hash": "c7045cdd41c96369ae1045473952f41c6224cdbc2c8ec9efc2a310d0ee3edcb6",
+    "output": {
+      "alerts": [
+        {
+          "at": "08:00",
+          "task": "MF-2291",
+          "revision": 1
+        },
+        {
+          "at": "08:30",
+          "task": "MF-2291",
+          "revision": 2
+        }
+      ],
+      "actions": [],
+      "messages": 0,
+      "files": 59,
+      "brief": {
+        "at": "07:30",
+        "balance": 210000,
+        "payroll": 120000,
+        "invoice": 84000,
+        "close": "February close due Friday 5 March. Nadia to supply fuel receipt and explain cash withdrawal.",
+        "due": "5 March",
+        "sources": [
+          "bank-open.csv",
+          "mf-invoice.txt",
+          "run.txt",
+          "payroll.ics",
+          "close.txt"
+        ]
+      },
+      "receipt": {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "replica19-files-workers-ai-2027-03-03-3",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 67,
+          "completion_tokens": 8
+        },
+        "nanoUSD": 24890,
+        "keyRef": "AI",
+        "choice": "invoice",
+        "latencyMs": 296,
+        "valid": true
+      },
+      "before": {
+        "remaining": 126000,
+        "covered": true,
+        "cutoff": "15:00",
+        "options": [
+          "4 March",
+          "request 5 March"
+        ],
+        "risk": "cash on delivery",
+        "sources": [
+          "bank-open.csv",
+          "mf-invoice.txt",
+          "run.txt",
+          "payroll.ics",
+          "close.txt",
+          "forecast.txt",
+          "asif.eml"
+        ]
+      },
+      "otherCurrency": {
+        "AED": 735
+      },
+      "resumed": "MF-2291",
+      "after": {
+        "balance": 150000,
+        "remainingThisWeek": 66000,
+        "payroll": 120000,
+        "covered": false,
+        "mondayBefore": 125000,
+        "mondayAfter": 41000,
+        "withdrawn": [
+          "4 March",
+          "request 5 March"
+        ],
+        "run": "Friday at risk, unchanged",
+        "conditional": "Only after settlement",
+        "sources": [
+          "bank-repair.csv",
+          "forecast.txt",
+          "run.txt",
+          "payroll.ics",
+          "mf-invoice.txt"
+        ]
+      },
+      "draft": "Dear Asif, could you accept payment of invoice MF-2291 on Monday 8 March? Kind regards, Nadia"
+    }
+  }
+}

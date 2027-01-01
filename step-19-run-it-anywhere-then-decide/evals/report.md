@@ -1,3 +1,7 @@
+# Step 19 · Portability
+
+[108 passing checks](results/portability.json) cover 12 cases three times for hosted, CPU and a simulated replica. Three local runs each passed 1,234 tests and regenerated the eval reports. All three use the same inherited suite covering both provider settings. They do not represent independent accounts. The [deployment batches](../benchmarks/product/reproduction.json) compare 84 responses each with the successful reference. See [drills](../INCIDENTS.md) for the separate failed challenger score. Earlier reports below describe inherited evidence.
+
 # Safety and classification
 
 The budget suite contains 19 cases repeated three times on both provider settings, 114 checks. Three inherited cases cover stop persistence, cost before credential access and invalid receipts. The remaining 16 cover the monthly ledger, duplicate and rollover rules, tenant isolation and close pricing. See [case results](results/budget.json).

@@ -177,7 +177,7 @@ write(
 write(root + "models/matched.json", models);
 const format = (n, d) => (d ? n + "/" + d : "undefined");
 let doc =
-  "# Ledger Desk · 1 January 2027\n\n[Protocol](product/PROTOCOL.md) · [Raw run index](product/2027-01-01-matched.md) · [Model receipts](models/matched.json) · [Scorecard](scorecard.md) · [Review gaps](product/review.json)\n\n";
+  "# Ledger Desk · 1 January 2027\n\n[Step 19 reproduction](product/reproduction.json) · [Live model receipts](models/reproduction.json) · [Protocol](product/PROTOCOL.md) · [Raw run index](product/2027-01-01-matched.md) · [Model receipts](models/matched.json) · [Scorecard](scorecard.md) · [Review gaps](product/review.json)\n\n";
 for (const lane of lanes) {
   doc +=
     "## " +
@@ -236,7 +236,7 @@ doc +=
   " attempts passed. Do not pool provider runs as independent customer systems. Model cost covers token estimates only. Missed attempts remain in the denominator. No timed owner review, complete runtime cost or external match was available.\n\nThe corrected worker produced two alerts, preserved payroll and withheld actions. Quiet days were evaluated for interruptions only. It required a synthetic source adapter. It has no native phone client or personal desktop access. These are coverage gaps. Better, equal or worse than either reference product? **Not enough evidence**. Repeat with verified equivalent accounts, private raw links and timed blind review.\n\n[Meet-or-beat scorecard](scorecard.md)\n";
 fs.writeFileSync(
   root + "README.md",
-  "# Step 18 · Shop economics\n\n[Workload](workload.md) · [Cost per accepted task](costs.md) · [Contribution](contribution.md) · [Owner effort](product/effort.json)\n\nThe following Step 17 measurements are historical inputs. Review-inclusive projections above use explicit assumptions.\n\n" +
+  "# Step 19 · Reproduction and shop economics\n\n[Workload](workload.md) · [Cost per accepted task](costs.md) · [Contribution](contribution.md) · [Owner effort](product/effort.json)\n\nThe following Step 17 measurements are historical inputs. Review-inclusive projections above use explicit assumptions.\n\n" +
     doc,
 );
 let index =
@@ -273,6 +273,8 @@ assert.equal(rows.length, 25);
 let board =
   "# Meet-or-beat scorecard · 1 January 2027\n\nEach label applies on this date. [Duet and Dots access gaps](product/gaps.json) prevent comparison. Require three matched repetitions and owner effort per lane. Cost and deployment claims require workload and portability evidence.\n\n| # | Capability | Claude Duet | OpenAI Dots | Ledger Desk | Verdict |\n|---|---|---|---|---|---|\n";
 const estimates = {
+  19: "[Measured · same-account restore only](product/reproduction.json)",
+  20: "[On hold · pilot pending](../RELEASE-REVIEW.md)",
   18:
     "[Test price · PKR " +
     watching.price +

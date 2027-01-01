@@ -1,0 +1,21 @@
+{
+  "lane": "connector",
+  "provider": "workers-ai",
+  "day": "2027-04-02",
+  "trial": 3,
+  "batch": "replica19",
+  "status": 200,
+  "elapsedMs": 151,
+  "at": "2027-01-01T19:23:59.129Z",
+  "version": "bf144be7-9059-4d64-8797-b903b92c7049",
+  "data": {
+    "id": "replica19-connector-workers-ai-2027-04-02-3",
+    "hash": "2c01ebc22a95a5b007056d56cbf3d89fb9ab1de9c5ebd673c3262236d3dc0e11",
+    "output": {
+      "alerts": [],
+      "actions": [],
+      "messages": 0,
+      "files": 1
+    }
+  }
+}

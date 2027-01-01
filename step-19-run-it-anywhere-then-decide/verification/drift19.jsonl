@@ -1,0 +1,12 @@
+{"org":"sunrise","index":0,"pass":true,"model":"qwen-2.5-0.5b-instruct-q4-k-m"}
+{"org":"crescent","index":0,"pass":true,"model":"qwen-2.5-0.5b-instruct-q4-k-m"}
+{"org":"sunrise","index":1,"pass":false,"model":"qwen-2.5-0.5b-instruct-q4-k-m"}
+{"org":"crescent","index":1,"pass":false,"model":"qwen-2.5-0.5b-instruct-q4-k-m"}
+{"org":"sunrise","index":2,"pass":false,"model":"qwen-2.5-0.5b-instruct-q4-k-m"}
+{"org":"crescent","index":2,"pass":false,"model":"qwen-2.5-0.5b-instruct-q4-k-m"}
+{"org":"sunrise","index":3,"pass":true,"model":"qwen-2.5-0.5b-instruct-q4-k-m"}
+{"org":"crescent","index":3,"pass":true,"model":"qwen-2.5-0.5b-instruct-q4-k-m"}
+{"org":"sunrise","index":4,"pass":false,"model":"qwen-2.5-0.5b-instruct-q4-k-m"}
+{"org":"crescent","index":4,"pass":false,"model":"qwen-2.5-0.5b-instruct-q4-k-m"}
+{"org":"sunrise","index":5,"pass":false,"model":"qwen-2.5-0.5b-instruct-q4-k-m"}
+{"org":"crescent","index":5,"pass":false,"model":"qwen-2.5-0.5b-instruct-q4-k-m"}

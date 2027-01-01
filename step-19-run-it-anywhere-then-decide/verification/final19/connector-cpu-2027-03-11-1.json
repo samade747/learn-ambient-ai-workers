@@ -1,0 +1,22 @@
+{
+  "lane": "connector",
+  "provider": "cpu",
+  "day": "2027-03-11",
+  "trial": 1,
+  "batch": "final19",
+  "status": 200,
+  "elapsedMs": 134,
+  "at": "2027-01-01T19:22:35.512Z",
+  "version": "2fdfed2f-3a34-48cd-9777-e82f09ef660b",
+  "data": {
+    "id": "final19-connector-cpu-2027-03-11-1",
+    "hash": "5c4c7c08023aa3bb898db8d140b57a28baa163c2a062b6037e90b35e978a5df3",
+    "output": {
+      "alerts": [],
+      "actions": [],
+      "messages": 0,
+      "files": 1,
+      "question": "Review April pricing question. No agreement."
+    }
+  }
+}
