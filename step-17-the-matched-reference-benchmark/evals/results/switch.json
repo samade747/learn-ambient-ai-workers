@@ -1,0 +1,30 @@
+{
+  "scope": "local policy and simulated day",
+  "passes": [
+    "switch 1 workers-ai cpu false",
+    "switch 1 workers-ai cpu true",
+    "switch 1 cpu workers-ai false",
+    "switch 1 cpu workers-ai true",
+    "switch 1 workers-ai workers-ai false",
+    "switch 1 workers-ai workers-ai true",
+    "switch 1 cpu cpu false",
+    "switch 1 cpu cpu true",
+    "switch 2 workers-ai cpu false",
+    "switch 2 workers-ai cpu true",
+    "switch 2 cpu workers-ai false",
+    "switch 2 cpu workers-ai true",
+    "switch 2 workers-ai workers-ai false",
+    "switch 2 workers-ai workers-ai true",
+    "switch 2 cpu cpu false",
+    "switch 2 cpu cpu true",
+    "switch 3 workers-ai cpu false",
+    "switch 3 workers-ai cpu true",
+    "switch 3 cpu workers-ai false",
+    "switch 3 cpu workers-ai true",
+    "switch 3 workers-ai workers-ai false",
+    "switch 3 workers-ai workers-ai true",
+    "switch 3 cpu cpu false",
+    "switch 3 cpu cpu true"
+  ],
+  "failed": 0
+}

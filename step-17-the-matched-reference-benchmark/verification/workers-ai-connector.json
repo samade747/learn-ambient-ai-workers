@@ -1,0 +1,53 @@
+{
+  "instance": "192a5fe4-e0f5-47d2-9f0e-98c80d03aef6",
+  "seen": [
+    "brief",
+    "bill",
+    "duplicate",
+    "restart"
+  ],
+  "stops": [
+    {
+      "org": "sunrise",
+      "reason": "connector",
+      "at": 1798775430285,
+      "phase": "before action"
+    }
+  ],
+  "receipts": [],
+  "approvals": 0,
+  "tasks": 1,
+  "alerts": 1,
+  "traces": [
+    {
+      "at": 1798775428863,
+      "org": "sunrise",
+      "event": "brief",
+      "provider": "workers-ai"
+    },
+    {
+      "at": 1798775429287,
+      "org": "sunrise",
+      "event": "bill",
+      "provider": "workers-ai"
+    },
+    {
+      "at": 1798775429834,
+      "org": "sunrise",
+      "event": "duplicate",
+      "provider": "workers-ai"
+    },
+    {
+      "at": 1798775430026,
+      "org": "sunrise",
+      "event": "restart",
+      "provider": "workers-ai"
+    },
+    {
+      "org": "sunrise",
+      "event": "stopped-connector",
+      "at": 1798775430285,
+      "provider": "workers-ai"
+    }
+  ]
+}

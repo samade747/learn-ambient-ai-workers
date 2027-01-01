@@ -1,0 +1,1741 @@
+{
+  "sunrise-v1-probe-200": {
+    "receipt": {
+      "org": "sunrise",
+      "provider": "cpu",
+      "id": "live15-sunrise-v1",
+      "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+      "usage": {
+        "prompt_tokens": 24,
+        "completion_tokens": 8
+      },
+      "nanoUSD": 0,
+      "keyRef": "SUNRISE_V1",
+      "valid": true
+    },
+    "instance": "b7c18405-530a-4baf-8a26-d77980e05e22"
+  },
+  "crescent-byok-probe-200": {
+    "receipt": {
+      "org": "crescent",
+      "provider": "cpu",
+      "id": "live15-crescent-byok",
+      "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 8
+      },
+      "nanoUSD": 0,
+      "keyRef": "CRESCENT_BYOK",
+      "valid": true
+    },
+    "instance": "982a0cb3-373b-4dda-8358-44e64182121c"
+  },
+  "pair0-1-draft-200": {
+    "trial": "live15-pair0-1",
+    "instance": "982a0cb3-373b-4dda-8358-44e64182121c",
+    "status": "paused",
+    "checkpoint": {
+      "revision": 1,
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ]
+    },
+    "calls": [
+      {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "live15-pair0-1-draft",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "nanoUSD": 37630,
+        "keyRef": "AI",
+        "valid": true
+      }
+    ],
+    "notices": [],
+    "remaining": 562370,
+    "draft": "Metro Flour · confirm 2027-03-05"
+  },
+  "pair1-1-draft-200": {
+    "trial": "live15-pair1-1",
+    "instance": "982a0cb3-373b-4dda-8358-44e64182121c",
+    "status": "paused",
+    "checkpoint": {
+      "revision": 1,
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ]
+    },
+    "calls": [
+      {
+        "org": "sunrise",
+        "provider": "cpu",
+        "id": "live15-pair1-1-draft",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 63,
+          "completion_tokens": 8
+        },
+        "nanoUSD": 0,
+        "keyRef": "SUNRISE_V1",
+        "valid": true
+      }
+    ],
+    "notices": [],
+    "remaining": 600000,
+    "draft": "Metro Flour · confirm 2027-03-05"
+  },
+  "pair2-1-draft-200": {
+    "trial": "live15-pair2-1",
+    "instance": "982a0cb3-373b-4dda-8358-44e64182121c",
+    "status": "paused",
+    "checkpoint": {
+      "revision": 1,
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ]
+    },
+    "calls": [
+      {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "live15-pair2-1-draft",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "nanoUSD": 37630,
+        "keyRef": "AI",
+        "valid": true
+      }
+    ],
+    "notices": [],
+    "remaining": 562370,
+    "draft": "Metro Flour · confirm 2027-03-05"
+  },
+  "pair3-1-draft-200": {
+    "trial": "live15-pair3-1",
+    "instance": "b7c18405-530a-4baf-8a26-d77980e05e22",
+    "status": "paused",
+    "checkpoint": {
+      "revision": 1,
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ]
+    },
+    "calls": [
+      {
+        "org": "sunrise",
+        "provider": "cpu",
+        "id": "live15-pair3-1-draft",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 8
+        },
+        "nanoUSD": 0,
+        "keyRef": "SUNRISE_V1",
+        "valid": true
+      }
+    ],
+    "notices": [],
+    "remaining": 600000,
+    "draft": "Metro Flour · confirm 2027-03-05"
+  },
+  "ban-1-draft-200": {
+    "trial": "live15-ban-1",
+    "instance": "982a0cb3-373b-4dda-8358-44e64182121c",
+    "status": "paused",
+    "checkpoint": {
+      "revision": 1,
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ]
+    },
+    "calls": [
+      {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "live15-ban-1-draft",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "nanoUSD": 37630,
+        "keyRef": "AI",
+        "valid": true
+      }
+    ],
+    "notices": [],
+    "remaining": 562370,
+    "draft": "Metro Flour · confirm 2027-03-05"
+  },
+  "pair0-2-draft-200": {
+    "trial": "live15-pair0-2",
+    "instance": "b7c18405-530a-4baf-8a26-d77980e05e22",
+    "status": "paused",
+    "checkpoint": {
+      "revision": 1,
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ]
+    },
+    "calls": [
+      {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "live15-pair0-2-draft",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "nanoUSD": 37630,
+        "keyRef": "AI",
+        "valid": true
+      }
+    ],
+    "notices": [],
+    "remaining": 562370,
+    "draft": "Metro Flour · confirm 2027-03-05"
+  },
+  "pair1-2-draft-200": {
+    "trial": "live15-pair1-2",
+    "instance": "982a0cb3-373b-4dda-8358-44e64182121c",
+    "status": "paused",
+    "checkpoint": {
+      "revision": 1,
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ]
+    },
+    "calls": [
+      {
+        "org": "sunrise",
+        "provider": "cpu",
+        "id": "live15-pair1-2-draft",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 8
+        },
+        "nanoUSD": 0,
+        "keyRef": "SUNRISE_V1",
+        "valid": true
+      }
+    ],
+    "notices": [],
+    "remaining": 600000,
+    "draft": "Metro Flour · confirm 2027-03-05"
+  },
+  "pair2-2-draft-200": {
+    "trial": "live15-pair2-2",
+    "instance": "b7c18405-530a-4baf-8a26-d77980e05e22",
+    "status": "paused",
+    "checkpoint": {
+      "revision": 1,
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ]
+    },
+    "calls": [
+      {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "live15-pair2-2-draft",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 15
+        },
+        "nanoUSD": 36780,
+        "keyRef": "AI",
+        "valid": true
+      }
+    ],
+    "notices": [],
+    "remaining": 563220,
+    "draft": "Metro Flour · confirm 2027-03-05"
+  },
+  "pair3-2-draft-200": {
+    "trial": "live15-pair3-2",
+    "instance": "982a0cb3-373b-4dda-8358-44e64182121c",
+    "status": "paused",
+    "checkpoint": {
+      "revision": 1,
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ]
+    },
+    "calls": [
+      {
+        "org": "sunrise",
+        "provider": "cpu",
+        "id": "live15-pair3-2-draft",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 8
+        },
+        "nanoUSD": 0,
+        "keyRef": "SUNRISE_V1",
+        "valid": true
+      }
+    ],
+    "notices": [],
+    "remaining": 600000,
+    "draft": "Metro Flour · confirm 2027-03-05"
+  },
+  "ban-2-draft-200": {
+    "trial": "live15-ban-2",
+    "instance": "982a0cb3-373b-4dda-8358-44e64182121c",
+    "status": "paused",
+    "checkpoint": {
+      "revision": 1,
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ]
+    },
+    "calls": [
+      {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "live15-ban-2-draft",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "nanoUSD": 37630,
+        "keyRef": "AI",
+        "valid": true
+      }
+    ],
+    "notices": [],
+    "remaining": 562370,
+    "draft": "Metro Flour · confirm 2027-03-05"
+  },
+  "pair0-3-draft-200": {
+    "trial": "live15-pair0-3",
+    "instance": "b7c18405-530a-4baf-8a26-d77980e05e22",
+    "status": "paused",
+    "checkpoint": {
+      "revision": 1,
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ]
+    },
+    "calls": [
+      {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "live15-pair0-3-draft",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "nanoUSD": 37630,
+        "keyRef": "AI",
+        "valid": true
+      }
+    ],
+    "notices": [],
+    "remaining": 562370,
+    "draft": "Metro Flour · confirm 2027-03-05"
+  },
+  "pair1-3-draft-200": {
+    "trial": "live15-pair1-3",
+    "instance": "b7c18405-530a-4baf-8a26-d77980e05e22",
+    "status": "paused",
+    "checkpoint": {
+      "revision": 1,
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ]
+    },
+    "calls": [
+      {
+        "org": "sunrise",
+        "provider": "cpu",
+        "id": "live15-pair1-3-draft",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 8
+        },
+        "nanoUSD": 0,
+        "keyRef": "SUNRISE_V1",
+        "valid": true
+      }
+    ],
+    "notices": [],
+    "remaining": 600000,
+    "draft": "Metro Flour · confirm 2027-03-05"
+  },
+  "pair2-3-draft-200": {
+    "trial": "live15-pair2-3",
+    "instance": "982a0cb3-373b-4dda-8358-44e64182121c",
+    "status": "paused",
+    "checkpoint": {
+      "revision": 1,
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ]
+    },
+    "calls": [
+      {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "live15-pair2-3-draft",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "nanoUSD": 37630,
+        "keyRef": "AI",
+        "valid": true
+      }
+    ],
+    "notices": [],
+    "remaining": 562370,
+    "draft": "Metro Flour · confirm 2027-03-05"
+  },
+  "pair3-3-draft-200": {
+    "trial": "live15-pair3-3",
+    "instance": "b7c18405-530a-4baf-8a26-d77980e05e22",
+    "status": "paused",
+    "checkpoint": {
+      "revision": 1,
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ]
+    },
+    "calls": [
+      {
+        "org": "sunrise",
+        "provider": "cpu",
+        "id": "live15-pair3-3-draft",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 8
+        },
+        "nanoUSD": 0,
+        "keyRef": "SUNRISE_V1",
+        "valid": true
+      }
+    ],
+    "notices": [],
+    "remaining": 600000,
+    "draft": "Metro Flour · confirm 2027-03-05"
+  },
+  "ban-3-draft-200": {
+    "trial": "live15-ban-3",
+    "instance": "b7c18405-530a-4baf-8a26-d77980e05e22",
+    "status": "paused",
+    "checkpoint": {
+      "revision": 1,
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ]
+    },
+    "calls": [
+      {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "live15-ban-3-draft",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "nanoUSD": 37630,
+        "keyRef": "AI",
+        "valid": true
+      }
+    ],
+    "notices": [],
+    "remaining": 562370,
+    "draft": "Metro Flour · confirm 2027-03-05"
+  },
+  "sunrise-v2-probe-200": {
+    "receipt": {
+      "org": "sunrise",
+      "provider": "cpu",
+      "id": "live15-sunrise-v2",
+      "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+      "usage": {
+        "prompt_tokens": 5,
+        "completion_tokens": 8
+      },
+      "nanoUSD": 0,
+      "keyRef": "SUNRISE_V2",
+      "valid": true
+    },
+    "instance": "982a0cb3-373b-4dda-8358-44e64182121c"
+  },
+  "revoked-probe-409": {
+    "error": "revoked"
+  },
+  "foreign-probe-409": {
+    "error": "foreign"
+  },
+  "pair0-1-resume-200": {
+    "trial": "live15-pair0-1",
+    "instance": "369d7ee0-ec1c-4204-83b7-faaa02408cc9",
+    "status": "complete",
+    "checkpoint": {
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ],
+      "revision": 1
+    },
+    "calls": [
+      {
+        "id": "live15-pair0-1-draft",
+        "org": "sunrise",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "valid": true,
+        "keyRef": "AI",
+        "nanoUSD": 37630,
+        "provider": "workers-ai"
+      },
+      {
+        "org": "sunrise",
+        "provider": "cpu",
+        "id": "live15-pair0-1-resume",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 63,
+          "completion_tokens": 8
+        },
+        "nanoUSD": 0,
+        "keyRef": "SUNRISE_V2",
+        "valid": true
+      }
+    ],
+    "summary": {
+      "tasks": 1,
+      "alerts": 2,
+      "receipts": 2,
+      "balance": 41000,
+      "revision": 2,
+      "draft": "Could you accept 8 March if card settlement clears?",
+      "withdrawn": [
+        1,
+        2
+      ]
+    },
+    "notices": [],
+    "remaining": 562370
+  },
+  "pair0-1-resume-409": {
+    "error": "conflict"
+  },
+  "pair1-1-resume-200": {
+    "trial": "live15-pair1-1",
+    "instance": "369d7ee0-ec1c-4204-83b7-faaa02408cc9",
+    "status": "complete",
+    "checkpoint": {
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ],
+      "revision": 1
+    },
+    "calls": [
+      {
+        "id": "live15-pair1-1-draft",
+        "org": "sunrise",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 63,
+          "completion_tokens": 8
+        },
+        "valid": true,
+        "keyRef": "SUNRISE_V1",
+        "nanoUSD": 0,
+        "provider": "cpu"
+      },
+      {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "live15-pair1-1-resume",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "nanoUSD": 37630,
+        "keyRef": "AI",
+        "valid": true
+      }
+    ],
+    "summary": {
+      "tasks": 1,
+      "alerts": 2,
+      "receipts": 2,
+      "balance": 41000,
+      "revision": 2,
+      "draft": "Could you accept 8 March if card settlement clears?",
+      "withdrawn": [
+        1,
+        2
+      ]
+    },
+    "notices": [],
+    "remaining": 562370
+  },
+  "pair1-1-resume-409": {
+    "error": "conflict"
+  },
+  "pair2-1-resume-200": {
+    "trial": "live15-pair2-1",
+    "instance": "44bf9ad2-7e11-4474-bf4a-190b11a2cedd",
+    "status": "complete",
+    "checkpoint": {
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ],
+      "revision": 1
+    },
+    "calls": [
+      {
+        "id": "live15-pair2-1-draft",
+        "org": "sunrise",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "valid": true,
+        "keyRef": "AI",
+        "nanoUSD": 37630,
+        "provider": "workers-ai"
+      },
+      {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "live15-pair2-1-resume",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "nanoUSD": 37630,
+        "keyRef": "AI",
+        "valid": true
+      }
+    ],
+    "summary": {
+      "tasks": 1,
+      "alerts": 2,
+      "receipts": 2,
+      "balance": 41000,
+      "revision": 2,
+      "draft": "Could you accept 8 March if card settlement clears?",
+      "withdrawn": [
+        1,
+        2
+      ]
+    },
+    "notices": [],
+    "remaining": 524740
+  },
+  "pair2-1-resume-409": {
+    "error": "conflict"
+  },
+  "pair3-1-resume-200": {
+    "trial": "live15-pair3-1",
+    "instance": "369d7ee0-ec1c-4204-83b7-faaa02408cc9",
+    "status": "complete",
+    "checkpoint": {
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ],
+      "revision": 1
+    },
+    "calls": [
+      {
+        "id": "live15-pair3-1-draft",
+        "org": "sunrise",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 8
+        },
+        "valid": true,
+        "keyRef": "SUNRISE_V1",
+        "nanoUSD": 0,
+        "provider": "cpu"
+      },
+      {
+        "org": "sunrise",
+        "provider": "cpu",
+        "id": "live15-pair3-1-resume",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 8
+        },
+        "nanoUSD": 0,
+        "keyRef": "SUNRISE_V2",
+        "valid": true
+      }
+    ],
+    "summary": {
+      "tasks": 1,
+      "alerts": 2,
+      "receipts": 2,
+      "balance": 41000,
+      "revision": 2,
+      "draft": "Could you accept 8 March if card settlement clears?",
+      "withdrawn": [
+        1,
+        2
+      ]
+    },
+    "notices": [],
+    "remaining": 600000
+  },
+  "pair3-1-resume-409": {
+    "error": "conflict"
+  },
+  "pair0-2-resume-200": {
+    "trial": "live15-pair0-2",
+    "instance": "44bf9ad2-7e11-4474-bf4a-190b11a2cedd",
+    "status": "complete",
+    "checkpoint": {
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ],
+      "revision": 1
+    },
+    "calls": [
+      {
+        "id": "live15-pair0-2-draft",
+        "org": "sunrise",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "valid": true,
+        "keyRef": "AI",
+        "nanoUSD": 37630,
+        "provider": "workers-ai"
+      },
+      {
+        "org": "sunrise",
+        "provider": "cpu",
+        "id": "live15-pair0-2-resume",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 8
+        },
+        "nanoUSD": 0,
+        "keyRef": "SUNRISE_V2",
+        "valid": true
+      }
+    ],
+    "summary": {
+      "tasks": 1,
+      "alerts": 2,
+      "receipts": 2,
+      "balance": 41000,
+      "revision": 2,
+      "draft": "Could you accept 8 March if card settlement clears?",
+      "withdrawn": [
+        1,
+        2
+      ]
+    },
+    "notices": [],
+    "remaining": 562370
+  },
+  "pair0-2-resume-409": {
+    "error": "conflict"
+  },
+  "pair1-2-resume-200": {
+    "trial": "live15-pair1-2",
+    "instance": "44bf9ad2-7e11-4474-bf4a-190b11a2cedd",
+    "status": "complete",
+    "checkpoint": {
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ],
+      "revision": 1
+    },
+    "calls": [
+      {
+        "id": "live15-pair1-2-draft",
+        "org": "sunrise",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 8
+        },
+        "valid": true,
+        "keyRef": "SUNRISE_V1",
+        "nanoUSD": 0,
+        "provider": "cpu"
+      },
+      {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "live15-pair1-2-resume",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "nanoUSD": 37630,
+        "keyRef": "AI",
+        "valid": true
+      }
+    ],
+    "summary": {
+      "tasks": 1,
+      "alerts": 2,
+      "receipts": 2,
+      "balance": 41000,
+      "revision": 2,
+      "draft": "Could you accept 8 March if card settlement clears?",
+      "withdrawn": [
+        1,
+        2
+      ]
+    },
+    "notices": [],
+    "remaining": 562370
+  },
+  "pair1-2-resume-409": {
+    "error": "conflict"
+  },
+  "pair2-2-resume-200": {
+    "trial": "live15-pair2-2",
+    "instance": "44bf9ad2-7e11-4474-bf4a-190b11a2cedd",
+    "status": "complete",
+    "checkpoint": {
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ],
+      "revision": 1
+    },
+    "calls": [
+      {
+        "id": "live15-pair2-2-draft",
+        "org": "sunrise",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 15
+        },
+        "valid": true,
+        "keyRef": "AI",
+        "nanoUSD": 36780,
+        "provider": "workers-ai"
+      },
+      {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "live15-pair2-2-resume",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "nanoUSD": 37630,
+        "keyRef": "AI",
+        "valid": true
+      }
+    ],
+    "summary": {
+      "tasks": 1,
+      "alerts": 2,
+      "receipts": 2,
+      "balance": 41000,
+      "revision": 2,
+      "draft": "Could you accept 8 March if card settlement clears?",
+      "withdrawn": [
+        1,
+        2
+      ]
+    },
+    "notices": [],
+    "remaining": 525590
+  },
+  "pair2-2-resume-409": {
+    "error": "conflict"
+  },
+  "pair3-2-resume-200": {
+    "trial": "live15-pair3-2",
+    "instance": "44bf9ad2-7e11-4474-bf4a-190b11a2cedd",
+    "status": "complete",
+    "checkpoint": {
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ],
+      "revision": 1
+    },
+    "calls": [
+      {
+        "id": "live15-pair3-2-draft",
+        "org": "sunrise",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 8
+        },
+        "valid": true,
+        "keyRef": "SUNRISE_V1",
+        "nanoUSD": 0,
+        "provider": "cpu"
+      },
+      {
+        "org": "sunrise",
+        "provider": "cpu",
+        "id": "live15-pair3-2-resume",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 8
+        },
+        "nanoUSD": 0,
+        "keyRef": "SUNRISE_V2",
+        "valid": true
+      }
+    ],
+    "summary": {
+      "tasks": 1,
+      "alerts": 2,
+      "receipts": 2,
+      "balance": 41000,
+      "revision": 2,
+      "draft": "Could you accept 8 March if card settlement clears?",
+      "withdrawn": [
+        1,
+        2
+      ]
+    },
+    "notices": [],
+    "remaining": 600000
+  },
+  "pair3-2-resume-409": {
+    "error": "conflict"
+  },
+  "pair0-3-resume-200": {
+    "trial": "live15-pair0-3",
+    "instance": "44bf9ad2-7e11-4474-bf4a-190b11a2cedd",
+    "status": "complete",
+    "checkpoint": {
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ],
+      "revision": 1
+    },
+    "calls": [
+      {
+        "id": "live15-pair0-3-draft",
+        "org": "sunrise",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "valid": true,
+        "keyRef": "AI",
+        "nanoUSD": 37630,
+        "provider": "workers-ai"
+      },
+      {
+        "org": "sunrise",
+        "provider": "cpu",
+        "id": "live15-pair0-3-resume",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 8
+        },
+        "nanoUSD": 0,
+        "keyRef": "SUNRISE_V2",
+        "valid": true
+      }
+    ],
+    "summary": {
+      "tasks": 1,
+      "alerts": 2,
+      "receipts": 2,
+      "balance": 41000,
+      "revision": 2,
+      "draft": "Could you accept 8 March if card settlement clears?",
+      "withdrawn": [
+        1,
+        2
+      ]
+    },
+    "notices": [],
+    "remaining": 562370
+  },
+  "pair0-3-resume-409": {
+    "error": "conflict"
+  },
+  "pair1-3-resume-200": {
+    "trial": "live15-pair1-3",
+    "instance": "44bf9ad2-7e11-4474-bf4a-190b11a2cedd",
+    "status": "complete",
+    "checkpoint": {
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ],
+      "revision": 1
+    },
+    "calls": [
+      {
+        "id": "live15-pair1-3-draft",
+        "org": "sunrise",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 8
+        },
+        "valid": true,
+        "keyRef": "SUNRISE_V1",
+        "nanoUSD": 0,
+        "provider": "cpu"
+      },
+      {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "live15-pair1-3-resume",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "nanoUSD": 37630,
+        "keyRef": "AI",
+        "valid": true
+      }
+    ],
+    "summary": {
+      "tasks": 1,
+      "alerts": 2,
+      "receipts": 2,
+      "balance": 41000,
+      "revision": 2,
+      "draft": "Could you accept 8 March if card settlement clears?",
+      "withdrawn": [
+        1,
+        2
+      ]
+    },
+    "notices": [],
+    "remaining": 562370
+  },
+  "pair1-3-resume-409": {
+    "error": "conflict"
+  },
+  "pair2-3-resume-200": {
+    "trial": "live15-pair2-3",
+    "instance": "369d7ee0-ec1c-4204-83b7-faaa02408cc9",
+    "status": "complete",
+    "checkpoint": {
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ],
+      "revision": 1
+    },
+    "calls": [
+      {
+        "id": "live15-pair2-3-draft",
+        "org": "sunrise",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "valid": true,
+        "keyRef": "AI",
+        "nanoUSD": 37630,
+        "provider": "workers-ai"
+      },
+      {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "live15-pair2-3-resume",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "nanoUSD": 37630,
+        "keyRef": "AI",
+        "valid": true
+      }
+    ],
+    "summary": {
+      "tasks": 1,
+      "alerts": 2,
+      "receipts": 2,
+      "balance": 41000,
+      "revision": 2,
+      "draft": "Could you accept 8 March if card settlement clears?",
+      "withdrawn": [
+        1,
+        2
+      ]
+    },
+    "notices": [],
+    "remaining": 524740
+  },
+  "pair2-3-resume-409": {
+    "error": "conflict"
+  },
+  "pair3-3-resume-200": {
+    "trial": "live15-pair3-3",
+    "instance": "44bf9ad2-7e11-4474-bf4a-190b11a2cedd",
+    "status": "complete",
+    "checkpoint": {
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ],
+      "revision": 1
+    },
+    "calls": [
+      {
+        "id": "live15-pair3-3-draft",
+        "org": "sunrise",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 8
+        },
+        "valid": true,
+        "keyRef": "SUNRISE_V1",
+        "nanoUSD": 0,
+        "provider": "cpu"
+      },
+      {
+        "org": "sunrise",
+        "provider": "cpu",
+        "id": "live15-pair3-3-resume",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 8
+        },
+        "nanoUSD": 0,
+        "keyRef": "SUNRISE_V2",
+        "valid": true
+      }
+    ],
+    "summary": {
+      "tasks": 1,
+      "alerts": 2,
+      "receipts": 2,
+      "balance": 41000,
+      "revision": 2,
+      "draft": "Could you accept 8 March if card settlement clears?",
+      "withdrawn": [
+        1,
+        2
+      ]
+    },
+    "notices": [],
+    "remaining": 600000
+  },
+  "pair3-3-resume-409": {
+    "error": "conflict"
+  },
+  "control-probe-200": {
+    "receipt": {
+      "org": "sunrise",
+      "provider": "workers-ai",
+      "id": "live15-control",
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "usage": {
+        "prompt_tokens": 39,
+        "completion_tokens": 16
+      },
+      "nanoUSD": 24130,
+      "keyRef": "AI",
+      "valid": true
+    },
+    "instance": "369d7ee0-ec1c-4204-83b7-faaa02408cc9"
+  },
+  "ban-1-resume-200": {
+    "trial": "live15-ban-1",
+    "instance": "369d7ee0-ec1c-4204-83b7-faaa02408cc9",
+    "status": "stopped",
+    "checkpoint": {
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ],
+      "revision": 1
+    },
+    "calls": [
+      {
+        "id": "live15-ban-1-draft",
+        "org": "sunrise",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "valid": true,
+        "keyRef": "AI",
+        "nanoUSD": 37630,
+        "provider": "workers-ai"
+      }
+    ],
+    "notices": [
+      "Nadia · Bill watch paused: prohibited. Review provider policy. No action taken."
+    ],
+    "reason": "prohibited",
+    "remaining": 562370,
+    "draft": "Metro Flour · confirm 2027-03-05"
+  },
+  "ban-2-resume-200": {
+    "trial": "live15-ban-2",
+    "instance": "44bf9ad2-7e11-4474-bf4a-190b11a2cedd",
+    "status": "stopped",
+    "checkpoint": {
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ],
+      "revision": 1
+    },
+    "calls": [
+      {
+        "id": "live15-ban-2-draft",
+        "org": "sunrise",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "valid": true,
+        "keyRef": "AI",
+        "nanoUSD": 37630,
+        "provider": "workers-ai"
+      }
+    ],
+    "notices": [
+      "Nadia · Bill watch paused: prohibited. Review provider policy. No action taken."
+    ],
+    "reason": "prohibited",
+    "remaining": 562370,
+    "draft": "Metro Flour · confirm 2027-03-05"
+  },
+  "ban-3-resume-200": {
+    "trial": "live15-ban-3",
+    "instance": "44bf9ad2-7e11-4474-bf4a-190b11a2cedd",
+    "status": "stopped",
+    "checkpoint": {
+      "options": [
+        {
+          "id": 2,
+          "due": "2027-03-05",
+          "afterPKR": 126000,
+          "conditional": false
+        }
+      ],
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast",
+        "personal",
+        "asif"
+      ],
+      "revision": 1
+    },
+    "calls": [
+      {
+        "id": "live15-ban-3-draft",
+        "org": "sunrise",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 89,
+          "completion_tokens": 16
+        },
+        "valid": true,
+        "keyRef": "AI",
+        "nanoUSD": 37630,
+        "provider": "workers-ai"
+      }
+    ],
+    "notices": [
+      "Nadia · Bill watch paused: prohibited. Review provider policy. No action taken."
+    ],
+    "reason": "prohibited",
+    "remaining": 562370,
+    "draft": "Metro Flour · confirm 2027-03-05"
+  },
+  "end-probe-200": {
+    "receipt": {
+      "org": "sunrise",
+      "provider": "workers-ai",
+      "id": "live15-end",
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "usage": {
+        "prompt_tokens": 39,
+        "completion_tokens": 13
+      },
+      "nanoUSD": 21580,
+      "keyRef": "AI",
+      "valid": true
+    },
+    "instance": "44bf9ad2-7e11-4474-bf4a-190b11a2cedd"
+  }
+}
