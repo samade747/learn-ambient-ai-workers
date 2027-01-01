@@ -1,0 +1,14 @@
+[
+  {
+    "plan": "incumbent",
+    "days": 7,
+    "passed": 7,
+    "qualified": true
+  },
+  {
+    "plan": "challenger",
+    "days": 7,
+    "passed": 1,
+    "qualified": false
+  }
+]

@@ -1,0 +1,62 @@
+name: Step 16 model league and inherited safety
+on:
+  push:
+    branches: [main, step-16/league]
+    paths: ['step-16-many-models-and-the-league/**', '.github/workflows/ambient-step-16.yml']
+  pull_request:
+    branches: [main]
+    paths: ['step-16-many-models-and-the-league/**', '.github/workflows/ambient-step-16.yml']
+permissions:
+  contents: read
+jobs:
+  safety:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: step-16-many-models-and-the-league
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npm test
+      - run: node scripts/kill.mjs
+      - run: npm run evals && git diff --exit-code -- evals
+      - run: npm run build
+      - run: npm ci --prefix sources --no-audit --no-fund
+      - run: cd sources && npm run typecheck && npm test && npm run build
+      - run: bash scripts/drill.sh && git diff --exit-code -- fixtures/computer/close.xml
+      - name: Verify workbook with the actual Sandbox SDK image
+        run: |
+          docker build -t close-job .
+          node -e "console.log(JSON.stringify({input:require('./fixtures/computer/v1.json')}))" | docker run --rm -i --network none --read-only --cap-drop ALL --entrypoint /usr/local/bin/node close-job /opt/jobs/reconcile-bank.mjs > "$RUNNER_TEMP/close.xml"
+          cmp "$RUNNER_TEMP/close.xml" fixtures/computer/close.xml
+  held-out:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/step-16/league' && startsWith(github.event.head_commit.message, 'Run sealed league')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write
+    defaults:
+      run:
+        working-directory: step-16-many-models-and-the-league
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: node scripts/league.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: league
+          path: step-16-many-models-and-the-league/league.json
+          if-no-files-found: error

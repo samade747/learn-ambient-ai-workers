@@ -1,0 +1,11 @@
+# Step 16 · Ledger Desk
+
+The Worker inherits Step 15's durable books, approvals, isolated browser, sandbox gates, credential references and model egress ledger. The new league is an isolated simulation. It cannot call a connector or approve a payment.
+
+## Where the decisions live
+
+- src/league.ts validates the caller. The synthetic shadow requires the Sunrise bearer credential and drill key. The sealed cases require an expiring GitHub Actions OIDC token for the named repository, actor, push branch, workflow and audience. They reside outside Git in a Cloudflare Worker secret. The operator generated synthetic cases privately before implementation. Only CI requests the sealed list. Exports omit source text, amounts, expected labels and model answers for that list.
+- src/models/routes.js maps each duty to an incumbent and challenger. Only the port selects models. Only an approved incumbent can receive failover from the challenger after a transport outage. One escalation is allowed. Prohibited and malformed responses stop. Each outbound operation is checked again against Neon policy, qualification, reference and budget in src/models/port.ts before transport. Attempts have distinct IDs. Sunrise can use both providers. Crescent cannot start a Sunrise league or send a request through it.
+- The classifier sees the source label. The next call sees exactly duty, kind and verified integer amount. A Zod schema rejects extra fields. Scout chooses a constrained heading. The renderer supplies the exact amount and owner reminder. A quiet case has no draft. Neither stage receives a prior conversation. A live comparison measures template selection, not free-form negotiation.
+- scripts/league.mjs pairs identical fixture seeds across routes and records token usage and latency. Scout receives the seed. CPU Qwen uses greedy decoding. The seed indexes the shared case repetition and does not imply stochastic independence. scripts/qualify.mjs uses the same floors on the simulated week. All output stays in evidence.
+- The free deployment leaves the inherited cron bindings off. Prior Workers retain their schedules. Browser and workbook adapters keep their original safety gates. Cloudflare Containers and R2 are not enabled by this step.

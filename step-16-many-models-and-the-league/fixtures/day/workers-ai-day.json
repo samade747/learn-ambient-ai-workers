@@ -1,0 +1,328 @@
+[
+  {
+    "cost": 0,
+    "approval": null,
+    "batch": "finalai-day",
+    "brief": {
+      "fees": 0,
+      "balance": 210000,
+      "invoice": 84000,
+      "payroll": 120000,
+      "currency": "PKR",
+      "due": "2027-03-05",
+      "open": "February close due Friday 5 March. Nadia to supply fuel receipt and explain cash withdrawal.",
+      "sources": [
+        "bank-open",
+        "mf-invoice",
+        "run",
+        "payroll",
+        "close",
+        "forecast"
+      ],
+      "notify": false
+    },
+    "task": "finalai-day-brief",
+    "duty": "brief",
+    "provider": "workers-ai",
+    "revision": 1,
+    "kind": "brief",
+    "org": "sunrise",
+    "actor": "ledger-sunrise",
+    "day": "2026-12-30",
+    "at": "2026-12-29T21:51:14.946Z",
+    "taskCost": 0
+  },
+  {
+    "cost": 39750,
+    "approval": null,
+    "id": "698d03fb-3002-4078-9e40-cb09f95b6169",
+    "task": "finalai-day-MF-2291",
+    "duty": "bills",
+    "provider": "workers-ai",
+    "revision": 1,
+    "kind": "model",
+    "org": "sunrise",
+    "actor": "ledger-sunrise",
+    "day": "2026-12-30",
+    "at": "2026-12-29T21:51:14.971Z",
+    "taskCost": 39750,
+    "request": "7459397b-1159-42f4-bb2e-e3a3c4347d12",
+    "input": 100,
+    "output": 15,
+    "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+  },
+  {
+    "cost": 31600,
+    "approval": null,
+    "id": "3fd86fd5-42cb-45b2-990e-c0a4ee2b92a6",
+    "task": "finalai-day-MF-2291",
+    "duty": "bills",
+    "provider": "workers-ai",
+    "revision": 1,
+    "kind": "model",
+    "org": "sunrise",
+    "actor": "ledger-sunrise",
+    "day": "2026-12-30",
+    "at": "2026-12-29T21:51:16.818Z",
+    "taskCost": 71350,
+    "request": "05cf01f3-c092-4406-bee0-aeb94ff34897",
+    "input": 95,
+    "output": 7,
+    "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+  },
+  {
+    "cost": 0,
+    "approval": null,
+    "withdrawal": null,
+    "risk": "Cash on delivery",
+    "reviewApprovedRun": false,
+    "currency": "PKR",
+    "unit": "minor",
+    "bill": 8400000,
+    "reserve": 12000000,
+    "cash": 21000000,
+    "options": [
+      {
+        "id": 2,
+        "due": "2027-03-05",
+        "before": 21000000,
+        "after": 12600000,
+        "cutoff": "15:00",
+        "payrollCovered": true,
+        "conditional": false,
+        "action": "Draft: Can we keep the approved payment date?"
+      },
+      {
+        "id": 1,
+        "due": "2027-03-04",
+        "before": 21000000,
+        "after": 12600000,
+        "cutoff": "15:00",
+        "payrollCovered": true,
+        "conditional": false,
+        "action": "Request Nadia’s approval for early payment"
+      }
+    ],
+    "rejected": [
+      {
+        "id": 3,
+        "reason": "unnecessary deferral",
+        "after": 10100000
+      }
+    ],
+    "sources": [
+      "bank-open",
+      "mf-invoice",
+      "run",
+      "payroll",
+      "close",
+      "forecast",
+      "personal",
+      "asif"
+    ],
+    "approvedRun": "2027-03-05",
+    "status": "pending",
+    "decision": {
+      "vote": true,
+      "notify": true,
+      "urgent": false,
+      "overnight": false,
+      "route": "alert",
+      "task": "finalai-day-MF-2291",
+      "reason": "message/terms-conflict"
+    },
+    "task": "finalai-day-MF-2291",
+    "duty": "bills",
+    "provider": "workers-ai",
+    "revision": 1,
+    "kind": "revision",
+    "org": "sunrise",
+    "actor": "ledger-sunrise",
+    "day": "2026-12-30",
+    "at": "2026-12-29T21:51:17.866Z",
+    "taskCost": 71350
+  },
+  {
+    "cost": 0,
+    "approval": null,
+    "mail": {
+      "from": "sunrise@ledger.test",
+      "to": "nadia@ledger.test",
+      "replyTo": "sunrise@ledger.test",
+      "body": "Payment terms changed. Review MF-2291 in Ledger Desk.\n\nAutomated service — I am the automated bookkeeping worker for Sunrise Bakery, run by Ledger Desk. Contact Nadia at nadia@ledger.test for a person."
+    },
+    "options": [
+      {
+        "id": 2,
+        "due": "2027-03-05",
+        "before": 21000000,
+        "after": 12600000,
+        "cutoff": "15:00",
+        "payrollCovered": true,
+        "conditional": false,
+        "action": "Draft: Can we keep the approved payment date?"
+      },
+      {
+        "id": 1,
+        "due": "2027-03-04",
+        "before": 21000000,
+        "after": 12600000,
+        "cutoff": "15:00",
+        "payrollCovered": true,
+        "conditional": false,
+        "action": "Request Nadia’s approval for early payment"
+      }
+    ],
+    "task": "finalai-day-MF-2291",
+    "duty": "bills",
+    "provider": "workers-ai",
+    "revision": 1,
+    "kind": "sandbox-outbox",
+    "org": "sunrise",
+    "actor": "ledger-sunrise",
+    "day": "2026-12-30",
+    "at": "2026-12-29T21:51:17.866Z",
+    "taskCost": 71350
+  },
+  {
+    "cost": 35470,
+    "approval": null,
+    "id": "ba581235-e834-4cad-b3c5-cc0b428f073f",
+    "task": "finalai-day-MF-2291",
+    "duty": "bills",
+    "provider": "workers-ai",
+    "revision": 2,
+    "kind": "model",
+    "org": "sunrise",
+    "actor": "ledger-sunrise",
+    "day": "2026-12-30",
+    "at": "2026-12-29T21:51:17.893Z",
+    "taskCost": 106820,
+    "request": "dff533d5-bf47-4451-b3b4-102f5be290b8",
+    "input": 81,
+    "output": 16,
+    "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+  },
+  {
+    "cost": 35850,
+    "approval": null,
+    "id": "dcaf248e-47c1-4472-8955-915d3b848ee6",
+    "task": "finalai-day-MF-2291",
+    "duty": "bills",
+    "provider": "workers-ai",
+    "revision": 2,
+    "kind": "model",
+    "org": "sunrise",
+    "actor": "ledger-sunrise",
+    "day": "2026-12-30",
+    "at": "2026-12-29T21:51:20.483Z",
+    "taskCost": 142670,
+    "request": "75e77e6f-0df4-4b03-b280-bff2b5be3d53",
+    "input": 95,
+    "output": 12,
+    "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+  },
+  {
+    "cost": 0,
+    "approval": null,
+    "withdrawal": {
+      "reason": "Thursday and Friday would break payroll",
+      "after": 6600000
+    },
+    "risk": "Cash on delivery",
+    "reviewApprovedRun": true,
+    "currency": "PKR",
+    "unit": "minor",
+    "bill": 8400000,
+    "reserve": 12000000,
+    "cash": 15000000,
+    "options": [
+      {
+        "id": 3,
+        "due": "2027-03-08",
+        "before": 12500000,
+        "after": 4100000,
+        "cutoff": "15:00",
+        "payrollCovered": true,
+        "conditional": true,
+        "action": "Draft: Can we defer until settlement clears?"
+      }
+    ],
+    "rejected": [
+      {
+        "id": 2,
+        "reason": "payroll",
+        "after": 6600000
+      },
+      {
+        "id": 1,
+        "reason": "payroll",
+        "after": 6600000
+      }
+    ],
+    "sources": [
+      "bank-open",
+      "mf-invoice",
+      "run",
+      "payroll",
+      "close",
+      "forecast",
+      "personal",
+      "asif",
+      "bank-repair"
+    ],
+    "approvedRun": "2027-03-05",
+    "status": "pending",
+    "decision": {
+      "vote": true,
+      "notify": true,
+      "urgent": false,
+      "overnight": false,
+      "route": "alert",
+      "task": "finalai-day-MF-2291",
+      "reason": "bank/reserve-breach"
+    },
+    "task": "finalai-day-MF-2291",
+    "duty": "bills",
+    "provider": "workers-ai",
+    "revision": 2,
+    "kind": "revision",
+    "org": "sunrise",
+    "actor": "ledger-sunrise",
+    "day": "2026-12-30",
+    "at": "2026-12-29T21:51:21.826Z",
+    "taskCost": 142670
+  },
+  {
+    "cost": 0,
+    "approval": null,
+    "mail": {
+      "from": "sunrise@ledger.test",
+      "to": "nadia@ledger.test",
+      "replyTo": "sunrise@ledger.test",
+      "body": "Earlier options withdrawn to protect payroll. Review MF-2291 in Ledger Desk.\n\nAutomated service — I am the automated bookkeeping worker for Sunrise Bakery, run by Ledger Desk. Contact Nadia at nadia@ledger.test for a person."
+    },
+    "options": [
+      {
+        "id": 3,
+        "due": "2027-03-08",
+        "before": 12500000,
+        "after": 4100000,
+        "cutoff": "15:00",
+        "payrollCovered": true,
+        "conditional": true,
+        "action": "Draft: Can we defer until settlement clears?"
+      }
+    ],
+    "task": "finalai-day-MF-2291",
+    "duty": "bills",
+    "provider": "workers-ai",
+    "revision": 2,
+    "kind": "sandbox-outbox",
+    "org": "sunrise",
+    "actor": "ledger-sunrise",
+    "day": "2026-12-30",
+    "at": "2026-12-29T21:51:21.826Z",
+    "taskCost": 142670
+  }
+]
