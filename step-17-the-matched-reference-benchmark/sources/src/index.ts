@@ -1,3 +1,4 @@
+import inputs from "../../fixtures/matched/inputs.json";
 import { DurableObject } from "cloudflare:workers";
 import { z } from "zod";
 type Env = {
@@ -232,6 +233,15 @@ export class Portal extends DurableObject<Env> {
 }
 export default {
   async fetch(req: Request, env: Env) {
+    if (new URL(req.url).pathname === "/feed") {
+      if (req.method !== "GET" || !eq(req.headers.get("x-source"), env.SEAL))
+        return denied();
+      const name = new URL(req.url).searchParams.get("day");
+      if (!name || !Object.hasOwn(inputs, name)) return denied();
+      return Response.json(inputs[name], {
+        headers: { "cache-control": "no-store" },
+      });
+    }
     if (new URL(req.url).pathname === "/health")
       return Response.json({ portal: "Metro Flour", simulation: true });
     if (Number(req.headers.get("content-length")) > 16384) return denied();

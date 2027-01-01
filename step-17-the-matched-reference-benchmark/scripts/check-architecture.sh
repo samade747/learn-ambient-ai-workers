@@ -19,3 +19,4 @@ if grep -rEn 'getSandbox\(|@cloudflare/sandbox|box\.exec\(' src --exclude=machin
  echo "Only the isolated machine adapter may start a sandbox or run a job" >&2
  exit 1
 fi
+sha256sum -c benchmarks/product/inputs.sha256

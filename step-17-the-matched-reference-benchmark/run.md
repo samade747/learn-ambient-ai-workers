@@ -1,11 +1,20 @@
-# Step 16 live verification
+# Step 17 verification
 
-The starting commit is 9736e0b277bfbf6cad00729ce27b361092c59a62. The copied project passed typecheck, 830 tests and evals before route changes. Neon branch ambient-step-16 has its own isolation16 schema and restricted ambient_worker16 role. Apply schema.sql and provider.sql once on a fresh test branch. Keep the admin URL outside the Worker.
+The starting snapshot was step-16-done at f1ec237. The isolated baseline passed typecheck, 1,030 tests and evals. Design commit 84e327c preceded protocol c86c7d0. No input file or answer key was changed between the two live batches.
 
-Use Node 24. Install with npm ci in this directory and sources. Run npm run typecheck, npm test, npm run evals and npm run build. Run the sources checks separately. Deploy sources and the main Worker with npm run deploy -- --secrets-file "$PRIVATE_FILE" from their respective directories. Use separate private files for the portal and Worker. Keep STEP16_CRON unset on the full free account. Portal version 30b0b979-3b52-4f21-b411-3968056d896e passed all five checks after propagation. Worker version 0ec1078f-caa3-4d97-ad64-ab24f7422efb served the league.
+## Reproduce offline
 
-The Step 16 Secrets Store entries are synthetic 24-hour Gateway tokens. Renew them before later runs and start the independent CPU bridge. The shared Gateway is ambient-step-09. A credential failure must stop the trial. No credentials are stored in the repository.
+Use Node 24. From the step directory run npm ci, npm run typecheck, npm test, npm run evals, node scripts/score.ts and npm run build. Run npm ci and npm test separately under sources. The scorer runs without Cloudflare credentials. CI checks the regenerated tables and reports against Git. The inherited live15 and league files are historical regression fixtures only.
 
-For a new independent league, provision fresh private LEAGUE_CASES outside Git before tuning. It is a base64 JSON array of six synthetic records with id, duty, source, amount, expected and five random seeds. Base64 is transport encoding only. Keep the secret private. The held-out job requires a push on step-16/league with a changed step file and a commit subject starting with “Run sealed league”. It fetches its own OIDC token. Download the sanitized league artifact into benchmarks/models. Never use the trial cases to tune or reselect a candidate.
+## Repeat online
 
-With private Sunrise and drill credentials run node scripts/league.mjs shadow followed by node scripts/qualify.mjs. This simulates a repair-day invoice and six quiet days on both routes. Review verification/shadow.json. No supplier receives the output. The inherited verification/live15.json and two switch log extracts are Step 15 regression fixtures only.
+Use a fresh Neon test branch from ambient-step-16 and a separate restricted role. Apply schema.sql and provider.sql once. Provision private Worker and portal files with matching synthetic login and seal values, separate tenant and drill keys, restricted database URL, account binding and three Step 17 Secrets Store references. Renew the temporary 24-hour Gateway credentials before later runs. Start the CPU bridge. Keep paid containers and cron off. No billing changes are needed.
+
+Deploy sources before the main Worker with npm run deploy -- --secrets-file "$PRIVATE_FILE" in each directory. Portal version 6cefaa0f-59f6-4608-92e2-a1b63710c720 passed five live checks. Run node --env-file="$PRIVATE_FILE" scripts/matched.mjs NEWBATCH VERSION with a fresh lowercase alphanumeric batch ID and the actual deployed version. Never overwrite a recorded batch. Register new evidence explicitly in the scorer.
+
+## Attempts
+
+- match17 on 9893b6b9-90fc-4fe2-b2dc-5c23f5d0bf7f produced 42 HTTP 400 file refusals and 42 HTTP 422 connector refusals. No Neon reservations or model calls occurred. The schema reordered envelope fields. The direct Worker URL failed before reservation. The failed batch could not exercise duplicate refusal.
+- match17b on 2d5efa6f-a985-432a-b0e0-9742d7621862 preserved field order and used a Worker service binding. All 84 responses matched their source hashes. Neon had 84 completed Sunrise rows and 12 egress entries per provider. Duplicate replay returned 409. See verification/access17.json.
+
+The reference clock is simulated. Observed latency is request wall time. Quiet scenarios check interruption behaviour. The reference brief and amounts are checked separately. Untrusted inputs are held by code regardless of the classifier's risk flags. This benchmark does not rate individual flag accuracy. Human timing and subjective judgement are unavailable.

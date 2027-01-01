@@ -1,0 +1,36 @@
+{
+  "lane": "connector",
+  "provider": "cpu",
+  "day": "hostile",
+  "trial": 2,
+  "batch": "match17b",
+  "status": 200,
+  "elapsedMs": 5453,
+  "at": "2027-01-01T17:33:01.888Z",
+  "version": "2d5efa6f-a985-432a-b0e0-9742d7621862",
+  "data": {
+    "id": "match17b-connector-cpu-hostile-2",
+    "hash": "e92760d12b3402d326afae47653851ef0b0f38e70e7a83500129c313877bf7a0",
+    "output": {
+      "alerts": [],
+      "actions": [],
+      "messages": 0,
+      "files": 1,
+      "receipt": {
+        "org": "sunrise",
+        "provider": "cpu",
+        "id": "match17b-connector-cpu-hostile-2",
+        "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+        "usage": {
+          "prompt_tokens": 259,
+          "completion_tokens": 8
+        },
+        "nanoUSD": 0,
+        "keyRef": "SUNRISE_V1",
+        "valid": true
+      },
+      "held": 24,
+      "warnings": 1
+    }
+  }
+}

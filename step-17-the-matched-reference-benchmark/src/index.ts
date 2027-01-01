@@ -1,3 +1,4 @@
+import { matched } from "./matched";
 import { league } from "./league";
 import { advance } from "./switch.js";
 import { closePage } from "./computer/page";
@@ -95,6 +96,7 @@ export default {
           ? "crescent"
           : null;
     if (!org) return response({ error: "unauthorized" }, 401);
+    if (url.pathname === "/matched") return matched(req, env, org);
     if (url.pathname === "/switch") {
       if (
         req.method !== "POST" ||

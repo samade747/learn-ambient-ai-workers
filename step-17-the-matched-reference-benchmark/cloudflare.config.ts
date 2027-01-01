@@ -27,6 +27,7 @@ export default defineConfig({
         : [],
     compatibilityDate: "2027-01-01",
     env: {
+      FEED: bindings.worker({ worker: "ambient-step-17-sources" }),
       SUNRISE_V1: bindings.secretsStoreSecret({
         storeId: "48ba841cdfe347c2a82371edbc9dbe5f",
         secretName: "STEP17_SUNRISE_V1",
