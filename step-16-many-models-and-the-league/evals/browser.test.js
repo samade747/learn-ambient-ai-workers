@@ -68,7 +68,7 @@ for (const provider of ["cpu", "workers-ai"])
       assert.equal(
         allowed(
           "crescent",
-          "https://ambient-step-15-sources.aiagentixz.workers.dev",
+          "https://ambient-step-16-sources.aiagentixz.workers.dev",
         ),
         false,
       ),
@@ -120,9 +120,9 @@ test("approval rejects Imran even after a hand-back", async () => {
 });
 test("origin matching is exact", () => {
   for (const x of [
-    "https://ambient-step-15-sources.aiagentixz.workers.dev.other.test",
-    "http://ambient-step-15-sources.aiagentixz.workers.dev",
-    "https://ambient-step-15-sources.aiagentixz.workers.dev:8181",
+    "https://ambient-step-16-sources.aiagentixz.workers.dev.other.test",
+    "http://ambient-step-16-sources.aiagentixz.workers.dev",
+    "https://ambient-step-16-sources.aiagentixz.workers.dev:8181",
   ])
     assert.equal(allowed("sunrise", x), false);
 });

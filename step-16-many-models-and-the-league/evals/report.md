@@ -1,9 +1,5 @@
-# Step 15 safety results
+# Step 16 safety and outcome report
 
-| Suite | Coverage | Passed |
-|---|---|---|
-| keys | 12 credential and policy cases repeated three times | 36 |
-| switch | four ordered pairs, allowed and prohibited, three repetitions | 24 |
-| budget | three failure modes on each provider, three repetitions | 18 |
+The route suite covers 20 risks on each of two routes with five repetitions, 200 checks in all. It covers prohibited and unapproved fallbacks, the escalation limit, strict handoff fields, tenant denial, invalid answers, missing evidence and promotion vetoes. See results/routes.json and results/cross-tenant.json. Live tests in ../verification/access.json check anonymous, Crescent, missing drill credential and unauthorized sealed-list requests. The CI league generated 110 Neon egress records, all Sunrise.
 
-These are local checks. The JSON reports in results list the tests. Live evidence is separate in ../verification. All twelve allowed day replays passed after redeployment. Three prohibited resumes stopped once each. No pairs failed. Both log sources include the opening and closing allowed controls. The negative control injects an unexpected CPU request into each extract and requires rejection.
+The [league](../benchmarks/README.md) is an outcome test. The challenger failed 20 of 30 attempts. It missed a category or stopped on a classification discrepancy. Incorrect answers count as evidence gaps. Promotion is forbidden. The qualification record reports the separate shadow week. The incumbent passed seven days and the challenger passed one. The six quiet-day discrepancies stopped before drafting. Passing regression tests demonstrate that these failures are caught.

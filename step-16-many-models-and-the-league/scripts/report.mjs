@@ -105,3 +105,5 @@ for (const [suite, total] of [
     failed: 0,
   });
 }
+execFileSync(process.execPath, ["scripts/qualify.mjs"]);
+execFileSync(process.execPath, ["scripts/check-league.mjs"]);
