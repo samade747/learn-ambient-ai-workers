@@ -1,5 +1,6 @@
 #!/bin/bash
 set -euo pipefail
+mkdir -p verification
 work=$(mktemp -d)
 trap 'rm -f "$work"/{input.json,first.xml,second.xml,analysis.json,probe}; rmdir "$work"' EXIT
 sandbox(){
