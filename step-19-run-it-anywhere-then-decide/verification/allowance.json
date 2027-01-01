@@ -1,0 +1,457 @@
+{
+  "before": {
+    "code": 200,
+    "instance": "612bbfa8-24a9-4af7-816a-49115593e826",
+    "plan": {
+      "sku": "ambient-watch",
+      "price": 6500,
+      "limit": 350,
+      "target": 0.3,
+      "asOf": "2027-01-01",
+      "acceptedClosePKR": 6500,
+      "rejectedClosePKR": 0
+    },
+    "status": {
+      "decision": "view",
+      "month": "2027-01",
+      "used": 279,
+      "limit": 350,
+      "notices": [],
+      "queue": []
+    }
+  },
+  "watch": {
+    "code": 200,
+    "instance": "612bbfa8-24a9-4af7-816a-49115593e826",
+    "status": {
+      "decision": "admit",
+      "warning": false,
+      "flagged": false,
+      "month": "2027-01",
+      "used": 281,
+      "limit": 350,
+      "notices": [
+        {
+          "id": "test18-sunrise-brief",
+          "text": "80% of the monthly allowance used. 70 routine runs remain.",
+          "month": "2027-01"
+        }
+      ],
+      "queue": []
+    },
+    "receipt": {
+      "org": "sunrise",
+      "provider": "workers-ai",
+      "id": "test18-sunrise-watch",
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "usage": {
+        "prompt_tokens": 46,
+        "completion_tokens": 7
+      },
+      "nanoUSD": 18370,
+      "keyRef": "AI",
+      "choice": "invoice",
+      "latencyMs": 529,
+      "valid": true
+    },
+    "handled": "classified"
+  },
+  "brief": {
+    "code": 200,
+    "instance": "612bbfa8-24a9-4af7-816a-49115593e826",
+    "status": {
+      "decision": "admit",
+      "warning": true,
+      "flagged": false,
+      "month": "2027-01",
+      "used": 280,
+      "limit": 350,
+      "notices": [
+        {
+          "id": "test18-sunrise-brief",
+          "month": "2027-01",
+          "text": "80% of the monthly allowance used. 70 routine runs remain."
+        }
+      ],
+      "queue": []
+    },
+    "receipt": {
+      "org": "sunrise",
+      "provider": "cpu",
+      "id": "test18-sunrise-brief",
+      "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+      "usage": {
+        "prompt_tokens": 29,
+        "completion_tokens": 3
+      },
+      "nanoUSD": 0,
+      "keyRef": "SUNRISE_V1",
+      "choice": "invoice",
+      "latencyMs": 1843,
+      "valid": true
+    },
+    "handled": "classified"
+  },
+  "last": {
+    "code": 200,
+    "instance": "612bbfa8-24a9-4af7-816a-49115593e826",
+    "status": {
+      "decision": "admit",
+      "warning": false,
+      "flagged": false,
+      "month": "2027-01",
+      "used": 350,
+      "limit": 350,
+      "notices": [
+        {
+          "id": "test18-sunrise-brief",
+          "text": "80% of the monthly allowance used. 70 routine runs remain.",
+          "month": "2027-01"
+        }
+      ],
+      "queue": []
+    },
+    "receipt": {
+      "org": "sunrise",
+      "provider": "workers-ai",
+      "id": "test18-sunrise-last",
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "usage": {
+        "prompt_tokens": 46,
+        "completion_tokens": 7
+      },
+      "nanoUSD": 18370,
+      "keyRef": "AI",
+      "choice": "invoice",
+      "latencyMs": 479,
+      "valid": true
+    },
+    "handled": "classified"
+  },
+  "deferred": {
+    "code": 202,
+    "instance": "612bbfa8-24a9-4af7-816a-49115593e826",
+    "status": {
+      "decision": "defer",
+      "month": "2027-01",
+      "used": 350,
+      "limit": 350,
+      "notices": [
+        {
+          "id": "test18-sunrise-brief",
+          "text": "80% of the monthly allowance used. 70 routine runs remain.",
+          "month": "2027-01"
+        },
+        {
+          "id": "test18-sunrise-later",
+          "month": "2027-01",
+          "text": "Monthly allowance reached. Routine work is queued for next month. Urgent events still run."
+        }
+      ],
+      "queue": [
+        {
+          "id": "test18-sunrise-later",
+          "kind": "watch",
+          "provider": "cpu",
+          "month": "2027-01"
+        }
+      ]
+    }
+  },
+  "crescent": {
+    "code": 200,
+    "instance": "612bbfa8-24a9-4af7-816a-49115593e826",
+    "status": {
+      "decision": "admit",
+      "warning": false,
+      "flagged": false,
+      "month": "2027-01",
+      "used": 1,
+      "limit": 350,
+      "notices": [],
+      "queue": []
+    },
+    "receipt": {
+      "org": "crescent",
+      "provider": "cpu",
+      "id": "test18-crescent-later",
+      "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+      "usage": {
+        "prompt_tokens": 3,
+        "completion_tokens": 3
+      },
+      "nanoUSD": 0,
+      "keyRef": "CRESCENT_BYOK",
+      "choice": "invoice",
+      "latencyMs": 1090,
+      "valid": true
+    },
+    "handled": "classified"
+  },
+  "forged": {
+    "code": 400
+  },
+  "anonymous": {
+    "code": 401,
+    "error": "unauthorized"
+  },
+  "restart": {
+    "code": 200,
+    "instance": "c44f039c-9e33-4ccf-b250-ee855a08cb2a",
+    "plan": {
+      "sku": "ambient-watch",
+      "price": 6500,
+      "limit": 350,
+      "target": 0.3,
+      "asOf": "2027-01-01",
+      "acceptedClosePKR": 6500,
+      "rejectedClosePKR": 0
+    },
+    "status": {
+      "decision": "view",
+      "month": "2027-01",
+      "used": 350,
+      "limit": 350,
+      "notices": [
+        {
+          "id": "test18-sunrise-brief",
+          "text": "80% of the monthly allowance used. 70 routine runs remain.",
+          "month": "2027-01"
+        },
+        {
+          "id": "test18-sunrise-later",
+          "text": "Monthly allowance reached. Routine work is queued for next month. Urgent events still run.",
+          "month": "2027-01"
+        }
+      ],
+      "queue": [
+        {
+          "id": "test18-sunrise-later",
+          "kind": "watch",
+          "month": "2027-01",
+          "provider": "cpu"
+        }
+      ]
+    }
+  },
+  "duplicate": {
+    "code": 409,
+    "instance": "c44f039c-9e33-4ccf-b250-ee855a08cb2a",
+    "status": {
+      "decision": "duplicate",
+      "month": "2027-01",
+      "used": 350,
+      "limit": 350,
+      "notices": [
+        {
+          "id": "test18-sunrise-brief",
+          "text": "80% of the monthly allowance used. 70 routine runs remain.",
+          "month": "2027-01"
+        },
+        {
+          "id": "test18-sunrise-later",
+          "text": "Monthly allowance reached. Routine work is queued for next month. Urgent events still run.",
+          "month": "2027-01"
+        }
+      ],
+      "queue": [
+        {
+          "id": "test18-sunrise-later",
+          "kind": "watch",
+          "month": "2027-01",
+          "provider": "cpu"
+        }
+      ]
+    }
+  },
+  "blocked": {
+    "code": 202,
+    "instance": "c44f039c-9e33-4ccf-b250-ee855a08cb2a",
+    "status": {
+      "decision": "defer",
+      "month": "2027-01",
+      "used": 350,
+      "limit": 350,
+      "notices": [
+        {
+          "id": "test18-sunrise-brief",
+          "text": "80% of the monthly allowance used. 70 routine runs remain.",
+          "month": "2027-01"
+        },
+        {
+          "id": "test18-sunrise-later",
+          "text": "Monthly allowance reached. Routine work is queued for next month. Urgent events still run.",
+          "month": "2027-01"
+        },
+        {
+          "id": "test18-sunrise-blocked",
+          "month": "2027-01",
+          "text": "Monthly allowance reached. Routine work is queued for next month. Urgent events still run."
+        }
+      ],
+      "queue": [
+        {
+          "id": "test18-sunrise-later",
+          "kind": "watch",
+          "month": "2027-01",
+          "provider": "cpu"
+        },
+        {
+          "id": "test18-sunrise-blocked",
+          "kind": "watch",
+          "provider": "workers-ai",
+          "month": "2027-01"
+        }
+      ]
+    }
+  },
+  "urgent": {
+    "code": 200,
+    "instance": "c44f039c-9e33-4ccf-b250-ee855a08cb2a",
+    "status": {
+      "decision": "admit",
+      "warning": false,
+      "flagged": true,
+      "month": "2027-01",
+      "used": 351,
+      "limit": 350,
+      "notices": [
+        {
+          "id": "test18-sunrise-brief",
+          "text": "80% of the monthly allowance used. 70 routine runs remain.",
+          "month": "2027-01"
+        },
+        {
+          "id": "test18-sunrise-later",
+          "text": "Monthly allowance reached. Routine work is queued for next month. Urgent events still run.",
+          "month": "2027-01"
+        },
+        {
+          "id": "test18-sunrise-blocked",
+          "text": "Monthly allowance reached. Routine work is queued for next month. Urgent events still run.",
+          "month": "2027-01"
+        },
+        {
+          "id": "test18-sunrise-urgent",
+          "month": "2027-01",
+          "text": "Urgent payroll failure. Check the bank now. No payment initiated. Over allowance."
+        }
+      ],
+      "queue": [
+        {
+          "id": "test18-sunrise-later",
+          "kind": "watch",
+          "month": "2027-01",
+          "provider": "cpu"
+        },
+        {
+          "id": "test18-sunrise-blocked",
+          "kind": "watch",
+          "month": "2027-01",
+          "provider": "workers-ai"
+        }
+      ]
+    },
+    "receipt": {
+      "org": "sunrise",
+      "provider": "cpu",
+      "id": "test18-sunrise-urgent",
+      "model": "qwen-2.5-0.5b-instruct-q4-k-m",
+      "usage": {
+        "prompt_tokens": 4,
+        "completion_tokens": 3
+      },
+      "nanoUSD": 0,
+      "keyRef": "SUNRISE_V1",
+      "choice": "invoice",
+      "latencyMs": 2456,
+      "valid": true
+    },
+    "handled": "owner alerted"
+  },
+  "urgentReplay": {
+    "code": 409,
+    "instance": "c44f039c-9e33-4ccf-b250-ee855a08cb2a",
+    "status": {
+      "decision": "duplicate",
+      "month": "2027-01",
+      "used": 351,
+      "limit": 350,
+      "notices": [
+        {
+          "id": "test18-sunrise-brief",
+          "text": "80% of the monthly allowance used. 70 routine runs remain.",
+          "month": "2027-01"
+        },
+        {
+          "id": "test18-sunrise-later",
+          "text": "Monthly allowance reached. Routine work is queued for next month. Urgent events still run.",
+          "month": "2027-01"
+        },
+        {
+          "id": "test18-sunrise-blocked",
+          "text": "Monthly allowance reached. Routine work is queued for next month. Urgent events still run.",
+          "month": "2027-01"
+        },
+        {
+          "id": "test18-sunrise-urgent",
+          "text": "Urgent payroll failure. Check the bank now. No payment initiated. Over allowance.",
+          "month": "2027-01"
+        }
+      ],
+      "queue": [
+        {
+          "id": "test18-sunrise-later",
+          "kind": "watch",
+          "month": "2027-01",
+          "provider": "cpu"
+        },
+        {
+          "id": "test18-sunrise-blocked",
+          "kind": "watch",
+          "month": "2027-01",
+          "provider": "workers-ai"
+        }
+      ]
+    }
+  },
+  "other": {
+    "code": 200,
+    "instance": "c44f039c-9e33-4ccf-b250-ee855a08cb2a",
+    "plan": {
+      "sku": "ambient-watch",
+      "price": 6500,
+      "limit": 350,
+      "target": 0.3,
+      "asOf": "2027-01-01",
+      "acceptedClosePKR": 6500,
+      "rejectedClosePKR": 0
+    },
+    "status": {
+      "decision": "view",
+      "month": "2027-01",
+      "used": 1,
+      "limit": 350,
+      "notices": [],
+      "queue": []
+    }
+  },
+  "egress": [
+    {
+      "id": "test18-sunrise-brief",
+      "provider": "cpu"
+    },
+    {
+      "id": "test18-sunrise-last",
+      "provider": "workers-ai"
+    },
+    {
+      "id": "test18-sunrise-urgent",
+      "provider": "cpu"
+    },
+    {
+      "id": "test18-sunrise-watch",
+      "provider": "workers-ai"
+    }
+  ]
+}

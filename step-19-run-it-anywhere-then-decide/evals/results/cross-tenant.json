@@ -1,0 +1,28 @@
+{
+  "suite": "cross-tenant",
+  "cases": [
+    "tasks",
+    "corrections",
+    "drafts",
+    "requests",
+    "traces",
+    "logs",
+    "approvals",
+    "outbox",
+    "stops",
+    "alerts",
+    "receipts",
+    "quarantine",
+    "warnings",
+    "seen",
+    "duty",
+    "budget"
+  ],
+  "providers": [
+    "cpu",
+    "workers-ai"
+  ],
+  "runs": 3,
+  "passed": 96,
+  "failed": 0
+}

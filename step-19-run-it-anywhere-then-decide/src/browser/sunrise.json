@@ -1,0 +1,8 @@
+{
+  "org": "sunrise",
+  "duty": "fetch-supplier-statement",
+  "hosts": ["ambient-step-19-sources.aiagentixz.workers.dev"],
+  "vault": "LOGIN",
+  "reads": ["statement", "open", "invoice", "advice"],
+  "submits": ["advice"]
+}

@@ -1,0 +1,19 @@
+{
+  "sunrise": {
+    "books": 84,
+    "requests": [
+      {
+        "provider": "cpu",
+        "total": 12
+      },
+      {
+        "provider": "workers-ai",
+        "total": 12
+      }
+    ]
+  },
+  "crescent": {
+    "books": 0,
+    "requests": []
+  }
+}

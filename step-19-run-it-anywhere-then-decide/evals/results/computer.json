@@ -1,0 +1,21 @@
+{
+  "scope": "recorded histories and machine adapter",
+  "names": [
+    "close",
+    "hidden instruction",
+    "network",
+    "key",
+    "budget",
+    "restart",
+    "mismatch",
+    "tenant",
+    "tool",
+    "quiet",
+    "timeout",
+    "source",
+    "read-only",
+    "idle"
+  ],
+  "passed": 84,
+  "failed": 0
+}
