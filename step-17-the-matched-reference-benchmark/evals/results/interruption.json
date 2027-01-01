@@ -1,0 +1,26 @@
+{
+  "suite": "interruption",
+  "cases": [
+    "reload-brief",
+    "reload-bill",
+    "reload-duplicate",
+    "reload-restart",
+    "reload-repair",
+    "reload-approve-send",
+    "reload-send",
+    "reload-approve-remove",
+    "reload-remove",
+    "cap",
+    "connector",
+    "approver",
+    "timeout",
+    "cap-0810"
+  ],
+  "providers": [
+    "cpu",
+    "workers-ai"
+  ],
+  "runs": 3,
+  "passed": 84,
+  "failed": 0
+}

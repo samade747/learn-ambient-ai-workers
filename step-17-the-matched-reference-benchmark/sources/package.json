@@ -1,0 +1,24 @@
+{
+  "name": "ambient-portal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "vite build",
+    "deploy": "cf deploy",
+    "test": "node --test test.mjs"
+  },
+  "dependencies": {
+    "@cloudflare/vite-plugin": "^2.2.3",
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "@neondatabase/serverless": "^1.2.2",
+    "cf": "^1.4.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "prettier": "^3.5.0"
+  }
+}

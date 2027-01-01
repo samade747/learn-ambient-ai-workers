@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "tenant": "anonymous",
+      "drill": false,
+      "demo": true,
+      "status": 403
+    },
+    {
+      "tenant": "CRESCENT",
+      "drill": true,
+      "demo": true,
+      "status": 403
+    },
+    {
+      "tenant": "SUNRISE",
+      "drill": false,
+      "demo": true,
+      "status": 403
+    },
+    {
+      "tenant": "SUNRISE",
+      "drill": true,
+      "demo": false,
+      "status": 403
+    },
+    {
+      "tenant": "SUNRISE",
+      "drill": true,
+      "demo": true,
+      "status": 200
+    }
+  ],
+  "rows": [
+    {
+      "org": "sunrise",
+      "provider": "cpu",
+      "count": "30"
+    },
+    {
+      "org": "sunrise",
+      "provider": "workers-ai",
+      "count": "80"
+    }
+  ]
+}
