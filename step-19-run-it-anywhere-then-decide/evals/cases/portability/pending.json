@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "org": "sunrise",
+  "duty": "bills",
+  "correction": "no early offers",
+  "invoice": "MF-2291",
+  "revision": 2,
+  "amount": 8400000,
+  "unit": "PKR minor",
+  "stop": null,
+  "remaining": 10,
+  "modelNano": 300000,
+  "completed": [],
+  "approvals": [
+    {
+      "action": "send",
+      "status": "void"
+    }
+  ]
+}

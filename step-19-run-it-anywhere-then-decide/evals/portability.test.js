@@ -1,3 +1,4 @@
+import pending from "./cases/portability/pending.json" with { type: "json" };
 import test from "node:test";
 import assert from "node:assert/strict";
 import { fresh, step, halt } from "../src/engine.js";
@@ -8,6 +9,7 @@ for (const mode of ["hosted", "byok", "replica"])
     const provider = mode === "byok" ? "cpu" : "workers-ai";
     const s = fresh("sunrise", provider, "private");
     for (const p of phases.slice(0, 6)) await step(s, p, 123);
+    assert.deepEqual(pack(s),pending);
     const read = (doc) => restore(doc, "sunrise", provider, "new");
     const check = (name, f) =>
       test("portability " + mode + " " + run + " " + name, () => f(pack(s)));
