@@ -18,9 +18,9 @@ Each label applies on this date. [Duet and Dots access gaps](product/gaps.json) 
 | 12 | Model independence | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Measured · Two classifier probes](product/results.json) | Not enough evidence |
 | 13 | Obeys a provider ban | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Unavailable](product/coverage.md) | Not enough evidence |
 | 14 | Serves many companies | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Measured · Access refusals](../verification/access17.json) | Not enough evidence |
-| 15 | Cost on a quiet day | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Measured · No model call on quiet days](product/results.json) | Not enough evidence |
-| 16 | Cost per accepted task | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Unavailable](product/coverage.md) | Not enough evidence |
-| 17 | Monthly cost of one customer | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Unavailable](product/coverage.md) | Not enough evidence |
+| 15 | Cost on a quiet day | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Estimate · PKR 0.1756 filtering](workload.md) | Not enough evidence |
+| 16 | Cost per accepted task | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Estimate · watch PKR 20.55, brief PKR 10.55](costs.md) | Not enough evidence |
+| 17 | Monthly cost of one customer | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Estimate · 1x PKR 419.11, 3x PKR 1257.34, 10x PKR 4191.14](models/workload.json) | Not enough evidence |
 | 18 | Price to the customer | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Unavailable](product/coverage.md) | Not enough evidence |
 | 19 | Runs where the company chooses | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Unavailable](product/coverage.md) | Not enough evidence |
 | 20 | Can be sold as your product | [Unavailable](product/gaps.json) | [Unavailable](product/gaps.json) | [Unavailable](product/coverage.md) | Not enough evidence |

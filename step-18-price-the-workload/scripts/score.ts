@@ -1,3 +1,5 @@
+import "./contribution.mjs";
+import { workload } from "./workload.mjs";
 import fs from "node:fs";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
@@ -231,7 +233,11 @@ doc +=
   " of " +
   runs.length +
   " attempts passed. Do not pool provider runs as independent customer systems. Model cost covers token estimates only. Missed attempts remain in the denominator. No timed owner review, complete runtime cost or external match was available.\n\nThe corrected worker produced two alerts, preserved payroll and withheld actions. Quiet days were evaluated for interruptions only. It required a synthetic source adapter. It has no native phone client or personal desktop access. These are coverage gaps. Better, equal or worse than either reference product? **Not enough evidence**. Repeat with verified equivalent accounts, private raw links and timed blind review.\n\n[Meet-or-beat scorecard](scorecard.md)\n";
-fs.writeFileSync(root + "README.md", doc);
+fs.writeFileSync(
+  root + "README.md",
+  "# Step 18 · Shop economics\n\n[Workload](workload.md) · [Cost per accepted task](costs.md) · [Contribution](contribution.md) · [Owner effort](product/effort.json)\n\nThe following Step 17 measurements are historical inputs. Review-inclusive projections above use explicit assumptions.\n\n" +
+    doc,
+);
 let index =
   "# Run ledger · 1 January 2027 UTC\n\n[Protocol, keys and permissions](PROTOCOL.md) · [Product gaps](gaps.json) · [Owner effort](review.json) · [Sources](sources.md)\n\nCloudflare Free, edge region unobserved. Each synthetic response includes its version, elapsed time and timestamp. The files lane uses a submitted envelope. The connector lane reads the same envelope through a Worker binding. Owner setup, prompting, corrections, review and full costs are unavailable. Zero outbound business messages on successful runs. The engineering owner retained rejected attempts and reran both lanes after transport repair.\n\n";
 for (const g of gaps)
@@ -265,24 +271,44 @@ const rows = fs
 assert.equal(rows.length, 25);
 let board =
   "# Meet-or-beat scorecard · 1 January 2027\n\nEach label applies on this date. [Duet and Dots access gaps](product/gaps.json) prevent comparison. Require three matched repetitions and owner effort per lane. Cost and deployment claims require workload and portability evidence.\n\n| # | Capability | Claude Duet | OpenAI Dots | Ledger Desk | Verdict |\n|---|---|---|---|---|---|\n";
+const estimates = {
+  15:
+    "[Estimate · PKR " +
+    workload.quietCost.toFixed(4) +
+    " filtering](workload.md)",
+  16:
+    "[Estimate · " +
+    workload.scenarios[0].rows
+      .filter((r) => r.plan === "incumbent")
+      .map((r) => r.duty + " PKR " + r.perAccepted.toFixed(2))
+      .join(", ") +
+    "](costs.md)",
+  17:
+    "[Estimate · " +
+    workload.scenarios
+      .map((r) => r.scale + "x PKR " + r.full.toFixed(2))
+      .join(", ") +
+    "](models/workload.json)",
+};
 const cells = {
   3: "Quiet-day precision undefined, no interruptions",
   4: "Reference replay",
   5: "Neon checkpoint reload",
   12: "Two classifier probes",
   14: "Access refusals",
-  15: "No model call on quiet days",
 };
 for (const [i, title] of rows.entries()) {
   const n = i + 1,
     gap = "[Unavailable](product/gaps.json)";
-  const own = cells[n]
-    ? "[Measured · " +
-      cells[n] +
-      "](" +
-      (n === 14 ? "../verification/access17.json" : "product/results.json") +
-      ")"
-    : "[Unavailable](product/coverage.md)";
+  const own =
+    estimates[n] ??
+    (cells[n]
+      ? "[Measured · " +
+        cells[n] +
+        "](" +
+        (n === 14 ? "../verification/access17.json" : "product/results.json") +
+        ")"
+      : "[Unavailable](product/coverage.md)");
   board +=
     "| " +
     [n, title, gap, gap, own, "Not enough evidence"].join(" | ") +
