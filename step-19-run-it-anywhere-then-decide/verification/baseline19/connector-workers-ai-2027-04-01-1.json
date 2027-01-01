@@ -1,0 +1,21 @@
+{
+  "lane": "connector",
+  "provider": "workers-ai",
+  "day": "2027-04-01",
+  "trial": 1,
+  "batch": "baseline19",
+  "status": 200,
+  "elapsedMs": 108,
+  "at": "2027-01-01T19:06:53.646Z",
+  "version": "f662c183-57bb-451d-9ade-3b0178583238",
+  "data": {
+    "id": "baseline19-connector-workers-ai-2027-04-01-1",
+    "hash": "f7d64bb9233d42d565e36b6ae7ce5bb753ffe29296ca0a279729474aefa887c0",
+    "output": {
+      "alerts": [],
+      "actions": [],
+      "messages": 0,
+      "files": 1
+    }
+  }
+}

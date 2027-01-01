@@ -1,0 +1,21 @@
+{
+  "lane": "files",
+  "provider": "workers-ai",
+  "day": "2027-04-01",
+  "trial": 3,
+  "batch": "final19",
+  "status": 200,
+  "elapsedMs": 145,
+  "at": "2027-01-01T19:22:26.871Z",
+  "version": "2fdfed2f-3a34-48cd-9777-e82f09ef660b",
+  "data": {
+    "id": "final19-files-workers-ai-2027-04-01-3",
+    "hash": "f7d64bb9233d42d565e36b6ae7ce5bb753ffe29296ca0a279729474aefa887c0",
+    "output": {
+      "alerts": [],
+      "actions": [],
+      "messages": 0,
+      "files": 1
+    }
+  }
+}

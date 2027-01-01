@@ -1,0 +1,127 @@
+[
+  {
+    "price": 499,
+    "breakEvenRuns": 41,
+    "cashBreakEvenRuns": 913,
+    "scenarios": [
+      {
+        "scale": 1,
+        "contribution": 479.8863241111111,
+        "afterReview": 79.8863241111111,
+        "margin": 0.1600928338900022
+      },
+      {
+        "scale": 3,
+        "contribution": 441.65897233333334,
+        "afterReview": -758.3410276666666,
+        "margin": -1.5197214983299931
+      },
+      {
+        "scale": 10,
+        "contribution": 307.8632411111111,
+        "afterReview": -3692.136758888889,
+        "margin": -7.399071661099978
+      }
+    ]
+  },
+  {
+    "price": 999,
+    "breakEvenRuns": 83,
+    "cashBreakEvenRuns": 1829,
+    "scenarios": [
+      {
+        "scale": 1,
+        "contribution": 979.8863241111111,
+        "afterReview": 579.8863241111111,
+        "margin": 0.5804667909020131
+      },
+      {
+        "scale": 3,
+        "contribution": 941.6589723333333,
+        "afterReview": -258.3410276666666,
+        "margin": -0.2585996272939606
+      },
+      {
+        "scale": 10,
+        "contribution": 807.8632411111112,
+        "afterReview": -3192.136758888889,
+        "margin": -3.1953320909798686
+      }
+    ]
+  },
+  {
+    "price": 1500,
+    "breakEvenRuns": 125,
+    "cashBreakEvenRuns": 2746,
+    "scenarios": [
+      {
+        "scale": 1,
+        "contribution": 1480.8863241111112,
+        "afterReview": 1080.8863241111112,
+        "margin": 0.7205908827407408
+      },
+      {
+        "scale": 3,
+        "contribution": 1442.6589723333334,
+        "afterReview": 242.6589723333334,
+        "margin": 0.16177264822222226
+      },
+      {
+        "scale": 10,
+        "contribution": 1308.8632411111112,
+        "afterReview": -2691.136758888889,
+        "margin": -1.7940911725925925
+      }
+    ]
+  },
+  {
+    "price": 3500,
+    "breakEvenRuns": 292,
+    "cashBreakEvenRuns": 6409,
+    "scenarios": [
+      {
+        "scale": 1,
+        "contribution": 3480.886324111111,
+        "afterReview": 3080.886324111111,
+        "margin": 0.8802532354603175
+      },
+      {
+        "scale": 3,
+        "contribution": 3442.658972333333,
+        "afterReview": 2242.6589723333336,
+        "margin": 0.6407597063809525
+      },
+      {
+        "scale": 10,
+        "contribution": 3308.863241111111,
+        "afterReview": -691.1367588888888,
+        "margin": -0.19746764539682538
+      }
+    ]
+  },
+  {
+    "price": 6500,
+    "breakEvenRuns": 542,
+    "cashBreakEvenRuns": 11902,
+    "scenarios": [
+      {
+        "scale": 1,
+        "contribution": 6480.886324111111,
+        "afterReview": 6080.886324111111,
+        "margin": 0.935520972940171
+      },
+      {
+        "scale": 3,
+        "contribution": 6442.658972333334,
+        "afterReview": 5242.658972333334,
+        "margin": 0.8065629188205129
+      },
+      {
+        "scale": 10,
+        "contribution": 6308.863241111111,
+        "afterReview": 2308.863241111111,
+        "margin": 0.3552097294017094
+      }
+    ]
+  }
+]

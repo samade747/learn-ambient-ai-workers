@@ -1,0 +1,21 @@
+{
+  "lane": "connector",
+  "provider": "cpu",
+  "day": "2027-04-02",
+  "trial": 1,
+  "batch": "baseline19",
+  "status": 200,
+  "elapsedMs": 158,
+  "at": "2027-01-01T19:06:53.913Z",
+  "version": "f662c183-57bb-451d-9ade-3b0178583238",
+  "data": {
+    "id": "baseline19-connector-cpu-2027-04-02-1",
+    "hash": "2c01ebc22a95a5b007056d56cbf3d89fb9ab1de9c5ebd673c3262236d3dc0e11",
+    "output": {
+      "alerts": [],
+      "actions": [],
+      "messages": 0,
+      "files": 1
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "lane": "connector",
+  "provider": "workers-ai",
+  "day": "2027-03-11",
+  "trial": 1,
+  "batch": "baseline19",
+  "status": 200,
+  "elapsedMs": 284,
+  "at": "2027-01-01T19:06:53.361Z",
+  "version": "f662c183-57bb-451d-9ade-3b0178583238",
+  "data": {
+    "id": "baseline19-connector-workers-ai-2027-03-11-1",
+    "hash": "5c4c7c08023aa3bb898db8d140b57a28baa163c2a062b6037e90b35e978a5df3",
+    "output": {
+      "alerts": [],
+      "actions": [],
+      "messages": 0,
+      "files": 1,
+      "question": "Review April pricing question. No agreement."
+    }
+  }
+}

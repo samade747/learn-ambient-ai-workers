@@ -1,0 +1,23 @@
+[
+  {
+    "scale": 1,
+    "label": "Estimate",
+    "ownerMinutes": 40,
+    "accountantMinutes": 0,
+    "scope": "Bill watch and morning brief only. No close work."
+  },
+  {
+    "scale": 3,
+    "label": "Estimate",
+    "ownerMinutes": 120,
+    "accountantMinutes": 0,
+    "scope": "Bill watch and morning brief only. No close work."
+  },
+  {
+    "scale": 10,
+    "label": "Estimate",
+    "ownerMinutes": 400,
+    "accountantMinutes": 0,
+    "scope": "Bill watch and morning brief only. No close work."
+  }
+]

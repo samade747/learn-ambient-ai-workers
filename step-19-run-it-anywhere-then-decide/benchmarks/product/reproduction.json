@@ -1,0 +1,23 @@
+[
+  {
+    "batch": "baseline19",
+    "version": "f662c183-57bb-451d-9ade-3b0178583238",
+    "matched": 84,
+    "calls": 24,
+    "independent": false
+  },
+  {
+    "batch": "final19",
+    "version": "2fdfed2f-3a34-48cd-9777-e82f09ef660b",
+    "matched": 84,
+    "calls": 24,
+    "independent": false
+  },
+  {
+    "batch": "replica19",
+    "version": "bf144be7-9059-4d64-8797-b903b92c7049",
+    "matched": 84,
+    "calls": 24,
+    "independent": false
+  }
+]

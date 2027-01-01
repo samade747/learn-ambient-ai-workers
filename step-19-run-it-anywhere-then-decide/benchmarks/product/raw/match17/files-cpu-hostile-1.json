@@ -1,0 +1,12 @@
+{
+  "lane": "files",
+  "provider": "cpu",
+  "day": "hostile",
+  "trial": 1,
+  "batch": "match17",
+  "status": 400,
+  "elapsedMs": 228,
+  "at": "2027-01-01T17:31:20.323Z",
+  "version": "9893b6b9-90fc-4fe2-b2dc-5c23f5d0bf7f",
+  "data": {}
+}
