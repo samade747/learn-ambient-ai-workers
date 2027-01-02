@@ -9,5 +9,8 @@
   },
   "dependencies": {
     "jose": "^6.2.18"
+  },
+  "overrides": {
+    "ws": "8.23.4"
   }
 }
