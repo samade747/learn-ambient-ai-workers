@@ -1,0 +1,5 @@
+# Copy to .dev.vars only for local synthetic checks. Fill privately.
+# Use distinct random test keys per tenant and role. Never commit a populated file.
+CRESCENT_KEY=
+DATABASE_URL=
+SUNRISE_KEY=
