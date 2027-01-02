@@ -1,0 +1,10 @@
+# Copy to .dev.vars only for local synthetic checks. Fill privately.
+# Use distinct random test keys per tenant and role. Never commit a populated file.
+# Cloudflare bindings are configured separately in cloudflare.config.ts.
+AI_ACCOUNT=
+CRESCENT_CPU_TOKEN=
+CRESCENT_KEY=
+DATABASE_URL=
+DRILL_KEY=
+SUNRISE_CPU_TOKEN=
+SUNRISE_KEY=
