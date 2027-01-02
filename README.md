@@ -6,6 +6,39 @@
   <img src="assets/hero-light.png" alt="Build Serverless Ambient AI Workers: Keep the Worker, Change the Model, the AI-Native Founders Academy Part II. Standing duties, not prompts. Quiet on a quiet day. Asks before it pays or sends. Switch the model; keep every rule. Benchmarked against the market's best. On the right, Sunrise Bakery's Wednesday 3 March: 07:30 morning brief in the inbox (quiet), 08:00 supplier wants paying sooner (alert once), 08:01 the same email again (ignored), 08:15 worker restarts (resumed), 08:30 oven repair drains the account (options redone), ending in one decision for the owner with the figures behind it. Under a dashed line marked model port, Provider A on Workers AI and Provider B through AI Gateway, switched at a checkpoint, with zero bytes to a prohibited provider." width="100%">
 </picture>
 
+## Bakery Club
+
+**[📘 Poori kitaab download karo · 40 pages (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/Bakery-Club.pdf)**
+
+Nadia aur Mitthu ke saath AI seekho! Agar pehli baar aaye ho to **Step 00** se shuru karo. Har lesson ke pehle page par tasveeron ke saath kahani hai. Doosre page par kaghaz aur pencil ka khel hai. Pehle khud koshish karo, phir jawab milao.
+
+پوری کتاب لینے کے لیے اوپر والا لنک دباؤ۔ صرف ایک سبق پڑھنے کے لیے نیچے اس کا نام چنو۔
+
+| Step | Apna lesson download karo · 2 pages each |
+|:---:|---|
+| 00 | [Mitthu ka pehla din (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-00-readiness-check/Step-00-Guide.pdf) |
+| 01 | [Bakery ka ek din (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-01-the-reference-day-and-its-sources/Step-01-Guide.pdf) |
+| 02 | [Do report cards (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-02-two-benchmark-records/Step-02-Guide.pdf) |
+| 03 | [Do AI helpers ka match (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-03-two-providers/Step-03-Guide.pdf) |
+| 04 | [Gullak ka hisaab (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-04-dates-money-and-the-record/Step-04-Guide.pdf) |
+| 05 | [Roz ka zimma (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-05-standing-duties/Step-05-Guide.pdf) |
+| 06 | [Ek order, do parchiyan (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-06-triggers-once-per-event/Step-06-Guide.pdf) |
+| 07 | [Ghanti bajao ya nahi? (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-07-when-to-interrupt/Step-07-Guide.pdf) |
+| 08 | [Kis ka kaunsa button? (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-08-the-inbox-in-the-chat/Step-08-Guide.pdf) |
+| 09 | [Monday ka plan (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-09-the-reference-day-end-to-end/Step-09-Guide.pdf) |
+| 10 | [Khat kis ne likha? (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-10-the-workers-own-identity/Step-10-Guide.pdf) |
+| 11 | [Nayi parchi, nayi haan (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-11-approval-bound-to-a-revision/Step-11-Guide.pdf) |
+| 12 | [Anjaan paigham (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-12-the-interruption-test/Step-12-Guide.pdf) |
+| 13 | [Sirf sahi raasta (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-13-the-workers-own-browser/Step-13-Guide.pdf) |
+| 14 | [Mitthu ki practice mez (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-14-the-workers-own-computer/Step-14-Guide.pdf) |
+| 15 | [Helper badal gaya (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-15-the-provider-switch/Step-15-Guide.pdf) |
+| 16 | [AI ki mini league (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-16-many-models-and-the-league/Step-16-Guide.pdf) |
+| 17 | [Insaf wala muqabla (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-17-the-matched-reference-benchmark/Step-17-Guide.pdf) |
+| 18 | [Kaam ka kharch (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-18-price-the-workload/Step-18-Guide.pdf) |
+| 19 | [Nayi bakery, naya test (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-19-run-it-anywhere-then-decide/Step-19-Guide.pdf) |
+
+---
+
 *Part II of [The AI-Native Founders Academy](https://github.com/panaversity/learn-ai-native-startup), for its graduates. Short name: **Ambient AI Workers**.*
 
 > [!IMPORTANT]
