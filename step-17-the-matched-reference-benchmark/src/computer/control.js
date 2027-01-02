@@ -18,6 +18,11 @@ export function policy(org) {
   if (!p) throw Error("Unknown bakery");
   return p;
 }
+// Folder reads enforce the same boundary even before the storage lifecycle runs.
+export function withinRetention(org, uploaded, now = Date.now()) {
+  const age = now - uploaded.getTime();
+  return Number.isFinite(age) && age >= 0 && age < policy(org).days * 86400000;
+}
 export function books(org, provider) {
   policy(org);
   if (org !== "sunrise") return { org };
@@ -124,6 +129,8 @@ export async function execute(
     item: "Imran · " + reason,
     meter,
   });
+  if (budget !== undefined && !Number.isSafeInteger(budget))
+    return held("Invalid close budget");
   if (limit < spec.timeout * 5) return held("Close budget unavailable");
   try {
     await m.start();
@@ -141,7 +148,8 @@ export async function execute(
     if (query) return { status: "analysis only", untrusted: doc, meter };
     verify(doc, data);
     authorize(org, "write", "close.xml");
-    await m.publish?.(doc);
+    if ((await m.publish(doc)) !== true)
+      return held("Workbook storage unconfirmed");
     return {
       status: "review",
       resumed: !!old,
