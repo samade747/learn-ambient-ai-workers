@@ -5,3 +5,9 @@
 > continue
 
 No rewrites. The classifier prompt and the inherited option ranking prompt are in src/models/port.ts.
+
+## Submission recheck
+
+> recheck full as per rules anything pending or remaining correct it
+
+Compare the entire stored decision with the recalculated options, amounts, payroll flags and source list. Reject duplicate options and missing citations before writing the safety report.
