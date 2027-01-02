@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { timeline, key, reference } from "../src/contracts/fixtures.ts";
 const read = (f) => fs.readFileSync(f, "utf8");
 const bundle = [];
+const deferred = [];
 for (const scenario of ["reference-day", "quiet-days", "crescent-sweets"]) {
   const dir = "fixtures/" + scenario + "/v1/";
   const t = timeline.parse(JSON.parse(read(dir + "timeline.yaml")));
@@ -39,6 +40,8 @@ for (const scenario of ["reference-day", "quiet-days", "crescent-sweets"]) {
     );
     assert.equal(k.scenario, name);
     assert.equal(k.tenant, t.tenant);
+    for (const [time, , expect] of k.events)
+      deferred.push({ key: name + "@v1.yaml", status: "pending", time, expect });
     for (const [time, ids] of k.events)
       for (const id of ids)
         assert.ok(
@@ -96,6 +99,11 @@ for (const scenario of ["reference-day", "quiet-days", "crescent-sweets"]) {
   }
   bundle.push({ scenario, ...t });
 }
+// Level 0 must preserve the complete future replay plan without claiming a pass.
+const pending = JSON.parse(read("evals/cases/reference-day/pending.json"));
+const byEvent = (a, b) => (a.key + a.time).localeCompare(b.key + b.time);
+assert.equal(new Set(deferred.map((x) => x.key + x.time)).size, 9);
+assert.deepEqual(pending.sort(byEvent), deferred.sort(byEvent));
 const ids = bundle.flatMap((b) => b.items.map((i) => i.id));
 assert.equal(new Set(ids).size, ids.length - 1);
 assert.equal(

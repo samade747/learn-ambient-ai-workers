@@ -11,3 +11,9 @@
 3. “add yourself which is better”
 
    Chose OpenAI as an independent catalog candidate based on documented features and price tiers. No live inference.
+
+### CTO follow-up · technical verification
+
+> Ab CTO audit mein jo 92 flags aur technical kamiyaan hain unmein se jo aap khud fix kr sakte hain wo rules ke mutabiq step by step fix kro, test krke meri fork mein alag alag push kro aur btao mere liye kia baqi hai.
+
+Codex linked each deferred case to its frozen key, time and expectation. The Step 01 brief keeps these cases pending until later steps.
