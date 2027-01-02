@@ -1,3 +1,4 @@
-# Provision both sandbox Workers with matching, distinct local test credentials.
-SUNRISE_KEY=
+# Copy to .dev.vars only for local synthetic checks. Fill privately.
+# Use distinct random test keys per tenant and role. Never commit a populated file.
 CRESCENT_KEY=
+SUNRISE_KEY=
