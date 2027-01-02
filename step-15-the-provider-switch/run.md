@@ -20,3 +20,7 @@ With the CPU bridge active and the test tenant idle, use a new lowercase alphanu
 6. Run node scripts/zero.mjs to verify the committed live15 snapshot. For another snapshot change the file and prefix in the verifier together. Never reuse a previous prefix because the runner reads saved receipts.
 
 The prohibited interval lasted from 12:17:10.212 through 12:17:12.253 UTC. Both sources show two allowed requests and zero requests to Qwen. The three secret values were checked against the four isolation15 tables, recent Gateway logs and exported evidence. No matches were found. The live trace is a rendering of saved receipts. See verification/live15.json for the underlying records.
+
+## Cloudflare Free · 2 January 2027
+
+[Live verification report and captured responses](verification/free121ea37/README.md) for version `85daa84a-4408-480f-ad73-65c68464bc1a`. Run `cd verification/free121ea37 && sha256sum -c SHA256SUMS` from this step to verify the files.
