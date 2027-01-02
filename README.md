@@ -6,36 +6,38 @@
   <img src="assets/hero-light.png" alt="Build Serverless Ambient AI Workers: Keep the Worker, Change the Model, the AI-Native Founders Academy Part II. Standing duties, not prompts. Quiet on a quiet day. Asks before it pays or sends. Switch the model; keep every rule. Benchmarked against the market's best. On the right, Sunrise Bakery's Wednesday 3 March: 07:30 morning brief in the inbox (quiet), 08:00 supplier wants paying sooner (alert once), 08:01 the same email again (ignored), 08:15 worker restarts (resumed), 08:30 oven repair drains the account (options redone), ending in one decision for the owner with the figures behind it. Under a dashed line marked model port, Provider A on Workers AI and Provider B through AI Gateway, switched at a checkpoint, with zero bytes to a prohibited provider." width="100%">
 </picture>
 
-## Bakery Club
+## Professional engineering guides
 
-**[📘 Poori kitaab download karo · 40 pages (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/Bakery-Club.pdf)**
+**[Download the complete 80-page handbook (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/Ambient-AI-Workers-Guide.pdf)** · Roman Urdu with English technical terms and Urdu review questions
 
-Nadia aur Mitthu ke saath AI seekho! Agar pehli baar aaye ho to **Step 00** se shuru karo. Har lesson ke pehle page par tasveeron ke saath kahani hai. Doosre page par kaghaz aur pencil ka khel hai. Pehle khud koshish karo, phir jawab milao.
+Har step ki alag PDF mein business problem, faida, workflow diagram, source files, practical commands, expected results, troubleshooting aur submission checklist hain. Code links commit `4586697` par khulte hain taake guide ke examples dobara chal saken.
 
-پوری کتاب لینے کے لیے اوپر والا لنک دباؤ۔ صرف ایک سبق پڑھنے کے لیے نیچے اس کا نام چنو۔
+**استعمال کا طریقہ** — پہلے مسئلہ سمجھیں، پھر کوڈ اور ٹیسٹ دیکھیں۔ ہر دعوے کا ثبوت آخر میں چیک کریں۔
 
-| Step | Apna lesson download karo · 2 pages each |
-|:---:|---|
-| 00 | [Mitthu ka pehla din (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-00-readiness-check/Step-00-Guide.pdf) |
-| 01 | [Bakery ka ek din (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-01-the-reference-day-and-its-sources/Step-01-Guide.pdf) |
-| 02 | [Do report cards (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-02-two-benchmark-records/Step-02-Guide.pdf) |
-| 03 | [Do AI helpers ka match (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-03-two-providers/Step-03-Guide.pdf) |
-| 04 | [Gullak ka hisaab (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-04-dates-money-and-the-record/Step-04-Guide.pdf) |
-| 05 | [Roz ka zimma (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-05-standing-duties/Step-05-Guide.pdf) |
-| 06 | [Ek order, do parchiyan (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-06-triggers-once-per-event/Step-06-Guide.pdf) |
-| 07 | [Ghanti bajao ya nahi? (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-07-when-to-interrupt/Step-07-Guide.pdf) |
-| 08 | [Kis ka kaunsa button? (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-08-the-inbox-in-the-chat/Step-08-Guide.pdf) |
-| 09 | [Monday ka plan (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-09-the-reference-day-end-to-end/Step-09-Guide.pdf) |
-| 10 | [Khat kis ne likha? (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-10-the-workers-own-identity/Step-10-Guide.pdf) |
-| 11 | [Nayi parchi, nayi haan (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-11-approval-bound-to-a-revision/Step-11-Guide.pdf) |
-| 12 | [Anjaan paigham (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-12-the-interruption-test/Step-12-Guide.pdf) |
-| 13 | [Sirf sahi raasta (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-13-the-workers-own-browser/Step-13-Guide.pdf) |
-| 14 | [Mitthu ki practice mez (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-14-the-workers-own-computer/Step-14-Guide.pdf) |
-| 15 | [Helper badal gaya (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-15-the-provider-switch/Step-15-Guide.pdf) |
-| 16 | [AI ki mini league (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-16-many-models-and-the-league/Step-16-Guide.pdf) |
-| 17 | [Insaf wala muqabla (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-17-the-matched-reference-benchmark/Step-17-Guide.pdf) |
-| 18 | [Kaam ka kharch (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-18-price-the-workload/Step-18-Guide.pdf) |
-| 19 | [Nayi bakery, naya test (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-19-run-it-anywhere-then-decide/Step-19-Guide.pdf) |
+Use synthetic data. A passing local test does not authorize deployment or supplier actions. [Read the release decision](step-19-run-it-anywhere-then-decide/RELEASE-REVIEW.md) before planning a pilot.
+
+| Step | Download guide | Workflow | Original brief |
+| --- | --- | --- | --- |
+| 00 | [Readiness & access (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-00-readiness-check/Step-00-Guide.pdf) | Baseline → Isolation → Readiness | [Step 00](step-00-readiness-check/README.md) |
+| 01 | [Reference day & sources (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-01-the-reference-day-and-its-sources/Step-01-Guide.pdf) | Promise → Sources → Answer | [Step 01](step-01-the-reference-day-and-its-sources/README.md) |
+| 02 | [Two benchmark records (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-02-two-benchmark-records/Step-02-Guide.pdf) | Capture → Score → Publish | [Step 02](step-02-two-benchmark-records/README.md) |
+| 03 | [Provider qualification (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-03-two-providers/Step-03-Guide.pdf) | Adapter → Validate → Compare | [Step 03](step-03-two-providers/README.md) |
+| 04 | [Dates, money & recovery (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-04-dates-money-and-the-record/Step-04-Guide.pdf) | Normalize → Decide → Recover | [Step 04](step-04-dates-money-and-the-record/README.md) |
+| 05 | [Standing duties (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-05-standing-duties/Step-05-Guide.pdf) | Define → Discover → Persist | [Step 05](step-05-standing-duties/README.md) |
+| 06 | [Event handling & retries (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-06-triggers-once-per-event/Step-06-Guide.pdf) | Envelope → Identify → Consume | [Step 06](step-06-triggers-once-per-event/README.md) |
+| 07 | [Alert decisions (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-07-when-to-interrupt/Step-07-Guide.pdf) | Classify → Time window → Evaluate | [Step 07](step-07-when-to-interrupt/README.md) |
+| 08 | [Role-based inbox (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-08-the-inbox-in-the-chat/Step-08-Guide.pdf) | Authenticate → Filter → Render | [Step 08](step-08-the-inbox-in-the-chat/README.md) |
+| 09 | [Reference-day integration (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-09-the-reference-day-end-to-end/Step-09-Guide.pdf) | Remember → Resume → Verify | [Step 09](step-09-the-reference-day-end-to-end/README.md) |
+| 10 | [Worker identity (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-10-the-workers-own-identity/Step-10-Guide.pdf) | Route → Prepare → Deliver | [Step 10](step-10-the-workers-own-identity/README.md) |
+| 11 | [Approval by revision (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-11-approval-bound-to-a-revision/Step-11-Guide.pdf) | Authorize → Bind → Reconcile | [Step 11](step-11-approval-bound-to-a-revision/README.md) |
+| 12 | [Interruption & isolation (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-12-the-interruption-test/Step-12-Guide.pdf) | Inspect → Stop → Test | [Step 12](step-12-the-interruption-test/README.md) |
+| 13 | [Browser handoff (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-13-the-workers-own-browser/Step-13-Guide.pdf) | Session → Fixed flow → Duty | [Step 13](step-13-the-workers-own-browser/README.md) |
+| 14 | [Sandbox reconciliation (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-14-the-workers-own-computer/Step-14-Guide.pdf) | Policy → Isolation → Reconcile | [Step 14](step-14-the-workers-own-computer/README.md) |
+| 15 | [Provider switching (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-15-the-provider-switch/Step-15-Guide.pdf) | Policy → Adapter → Resume | [Step 15](step-15-the-provider-switch/README.md) |
+| 16 | [Model promotion (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-16-many-models-and-the-league/Step-16-Guide.pdf) | Routes → League → Decision | [Step 16](step-16-many-models-and-the-league/README.md) |
+| 17 | [Matched benchmarking (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-17-the-matched-reference-benchmark/Step-17-Guide.pdf) | Protocol → Run → Score | [Step 17](step-17-the-matched-reference-benchmark/README.md) |
+| 18 | [Pricing & usage limits (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-18-price-the-workload/Step-18-Guide.pdf) | Allowance → Meter → Cost | [Step 18](step-18-price-the-workload/README.md) |
+| 19 | [Portability & release (PDF)](https://github.com/samade747/learn-ambient-ai-workers/raw/refs/heads/main/step-19-run-it-anywhere-then-decide/Step-19-Guide.pdf) | Validate → Transfer → Reproduce | [Step 19](step-19-run-it-anywhere-then-decide/README.md) |
 
 ---
 
