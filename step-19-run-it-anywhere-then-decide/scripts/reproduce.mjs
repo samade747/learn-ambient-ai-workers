@@ -15,6 +15,7 @@ for (const batch of ["baseline19", "final19", "replica19"]) {
     const ref = read(expected + f),
       x = read(root + f);
     assert.equal(x.status, 200);
+    assert.ok(Number.isFinite(x.elapsedMs) && x.elapsedMs >= 0 && x.elapsedMs <= 30000);
     assert.equal(x.batch, batch);
     for (const key of ["day", "trial", "provider", "lane"])
       assert.equal(x[key], ref[key]);
@@ -41,7 +42,9 @@ for (const batch of ["baseline19", "final19", "replica19"]) {
             : "SUNRISE_V1"
           : "AI",
       );
-      assert.ok(receipt.usage.completion_tokens > 0);
+      assert.ok(Number.isSafeInteger(receipt.nanoUSD) && receipt.nanoUSD >= 0);
+      for (const tokens of [receipt.usage.prompt_tokens, receipt.usage.completion_tokens])
+        assert.ok(Number.isSafeInteger(tokens) && tokens > 0);
       calls.push({ batch, file: f, ...receipt });
       count++;
     }
@@ -56,21 +59,20 @@ for (const batch of ["baseline19", "final19", "replica19"]) {
     independent: false,
   });
 }
-for (const [path, data] of [
-  ["models/reproduction", calls],
-  ["product/reproduction", summary],
-])
-  fs.writeFileSync(
-    "benchmarks/" + path + ".json",
-    JSON.stringify(data, null, 2) + "\n",
-  );
-console.log(summary);
+// Different deployments are required even for a same-account rehearsal.
+assert.equal(new Set(summary.map((row) => row.version)).size, 3);
 const drift = fs
   .readFileSync("verification/drift19.jsonl", "utf8")
   .trim()
   .split("\n")
   .map(JSON.parse);
 assert.equal(drift.length, 12);
+for (const row of drift) {
+  assert.equal(typeof row.pass, "boolean");
+  assert.equal(row.model, "qwen-2.5-0.5b-instruct-q4-k-m");
+}
+// Preserve the measured failure count behind the release hold.
+assert.equal(drift.filter((row) => row.org === "sunrise" && row.pass).length, 2);
 const scores = (org) =>
   drift.filter((x) => x.org === org).map((x) => [x.index, x.pass]);
 assert.deepEqual(scores("sunrise"), scores("crescent"));
@@ -124,3 +126,14 @@ for (const p of ["workers-ai", "cpu"]) {
       expectedAudit.push(["replica", "SUNRISE", "/state" + to, op, status]);
 }
 assert.deepEqual(transfer.audit, expectedAudit);
+
+// Publish only after drift, restore and approval evidence has passed.
+for (const [path, data] of [
+  ["models/reproduction", calls],
+  ["product/reproduction", summary],
+])
+  fs.writeFileSync(
+    "benchmarks/" + path + ".json",
+    JSON.stringify(data, null, 2) + "\n",
+  );
+console.log(summary);

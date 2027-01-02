@@ -121,6 +121,7 @@ assert.deepEqual(
 assert.equal(access.replay, 409);
 assert.equal(access.anonymousFeed, 403);
 const dates = ["match17", "match17b"];
+const correctedVersions = new Set<string>();
 for (const batch of dates)
   for (const lane of lanes)
     for (const provider of providers)
@@ -133,17 +134,24 @@ for (const batch of dates)
           assert.equal([x.lane, x.provider, x.day, x.trial].join("-"), name);
           const id = batch + "-" + name;
           const { receipt, ...masked } = x.data.output ?? {};
+          if (batch === "match17b") {
+            assert.equal(x.status, 200);
+            assert.ok(Number.isFinite(x.elapsedMs) && x.elapsedMs >= 0 && x.elapsedMs <= 30000);
+            assert.ok(typeof x.version === "string" && x.version.length > 0);
+            correctedVersions.add(x.version);
+            // Only reference and hostile cases use inference. Quiet work is deterministic.
+            assert.equal(Boolean(receipt), day === ref || day === "hostile", id);
+          }
           if (x.status === 200) {
             assert.equal(x.data.id, id);
             assert.equal(x.data.hash, hash(inputs[day]));
             if (receipt) {
               assert.equal(receipt.id, id);
+              assert.ok(Number.isSafeInteger(receipt.nanoUSD) && receipt.nanoUSD >= 0);
+              for (const tokens of [receipt.usage.prompt_tokens, receipt.usage.completion_tokens])
+                assert.ok(Number.isSafeInteger(tokens) && tokens > 0);
               assert.equal(receipt.provider, provider);
               assert.equal(receipt.org, "sunrise");
-              assert.ok(
-                Number.isInteger(receipt.usage.prompt_tokens) &&
-                  receipt.usage.completion_tokens > 0,
-              );
               models.push({ raw, at: x.at, lane, day, trial, ...receipt });
             }
           }
@@ -169,6 +177,13 @@ for (const batch of dates)
             nanoUSD: receipt?.nanoUSD ?? (x.status === 200 ? 0 : null),
           });
         }
+// Validate the complete corrected batch before replacing the previous report.
+assert.equal(correctedVersions.size, 1);
+const corrected = runs.filter((r) => r.batch === "match17b");
+assert.equal(corrected.length, 84);
+assert.equal(new Set(corrected.map((r) => r.id)).size, 84);
+assert.ok(corrected.every((r) => r.accepted));
+assert.equal(models.filter((r) => r.raw.startsWith("raw/match17b/")).length, 24);
 write(p + "results.json", runs);
 write(
   p + "blind-sample.json",
@@ -325,4 +340,3 @@ for (const [i, title] of rows.entries()) {
 }
 fs.writeFileSync(root + "scorecard.md", board);
 console.log({ passed, attempts: runs.length, modelCalls: models.length });
-assert.ok(runs.filter((r) => r.batch === "match17b").every((r) => r.accepted));
