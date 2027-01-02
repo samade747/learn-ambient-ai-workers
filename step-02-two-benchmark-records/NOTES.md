@@ -28,3 +28,13 @@ Holdout location: /workspace/ambient-private/holdout.git (empty bare Git reposit
 ## Course status
 
 The Step 01 tag and learner design commit were absent. The local checksum freeze preceded the measured capture, after the inherited smoke tests. It cannot supply the requested Git chronology. The workflow was exercised locally. Personal hours, reflection, practice answers and final Git milestones remain open.
+
+## Recovery chronology
+
+The first version of this step's NOTES.md in the fork is in recovery commit
+[4f165e1](https://github.com/samade747/learn-ambient-ai-workers/commit/4f165e1).
+It arrived with the implementation. No earlier learner design-call commit was
+found for this step. The local gate above remains an engineering default.
+A later learner decision must carry its actual date and explain the trade-off
+between repeatability and review time. It cannot establish pre-build chronology.
+Ask the assessor how to handle this missing prerequisite before claiming credit.
