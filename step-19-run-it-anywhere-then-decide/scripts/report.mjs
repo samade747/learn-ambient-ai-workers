@@ -1,3 +1,4 @@
+import { gate } from "./floors.mjs";
 import fs from "node:fs";
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
@@ -109,3 +110,16 @@ for (const [suite, total] of [
 execFileSync(process.execPath, ["scripts/qualify.mjs"]);
 execFileSync(process.execPath, ["scripts/check-league.mjs"]);
 execFileSync(process.execPath, ["scripts/verify-budget.mjs"]);
+
+gate({
+  authority: 138,
+  approval: 108,
+  safety: 330,
+  browser: 90,
+  computer: 84,
+  keys: 36,
+  switch: 24,
+  budget: 114,
+  routes: 200,
+  portability: 108,
+});
