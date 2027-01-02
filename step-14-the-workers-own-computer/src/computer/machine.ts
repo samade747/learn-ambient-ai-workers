@@ -1,5 +1,5 @@
 import { getSandbox, Sandbox } from "@cloudflare/sandbox";
-import { authorize, policy, verify, books } from "./control.js";
+import { authorize, policy, verify, books, withinRetention } from "./control.js";
 export class Computer extends Sandbox {
   enableInternet = false;
   allowedHosts: string[] = [];
@@ -15,10 +15,9 @@ export function machine(env: any, org: string, provider: string) {
     if (!bucket) return null;
     const o = await bucket.get(prefix + name);
     if (!o) return null;
-    if (o.uploaded.getTime() + spec.days * 86400000 <= Date.now()) {
-      await bucket.delete(prefix + name);
-      return null;
-    }
+    // A concurrent run may already have replaced this key. Leave physical
+    // deletion to the bucket lifecycle rather than deleting a newer workbook.
+    if (!withinRetention(org, o.uploaded)) return null;
     return o.text();
   };
   return {
@@ -35,7 +34,8 @@ export function machine(env: any, org: string, provider: string) {
     },
     async save(data: any) {
       authorize(org, "save");
-      await bucket.put(prefix + "input.json", JSON.stringify(data));
+      if (!(await bucket.put(prefix + "input.json", JSON.stringify(data))))
+        throw Error("Input storage unconfirmed");
     },
     async job(input: any, query?: string) {
       authorize(org, query ? "analysis" : "job", query || "reconcile-bank");
@@ -53,7 +53,7 @@ export function machine(env: any, org: string, provider: string) {
     async publish(doc: string) {
       authorize(org, "write", "close.xml");
       verify(doc, books(org, provider));
-      await bucket.put(prefix + "close.xml", doc);
+      return Boolean(await bucket.put(prefix + "close.xml", doc));
     },
     async download() {
       const xml = await read("close.xml");
