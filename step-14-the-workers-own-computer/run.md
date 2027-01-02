@@ -9,3 +9,7 @@ POST /close with Imran's bearer key and JSON containing op review, prepare, bala
 The active deployment uses the account without Containers or R2. Before setting STEP14_CONTAINERS=enabled, provision a private ambient-step-14-folders bucket with a seven-day lifecycle and confirm the spending limit. Test enabled mode on a fresh simulation period or branch so the persisted unavailable result is preserved. The internal meter uses an estimated five nanoUSD per millisecond. Verify actual plan rates and resource caps before paid use.
 
 The hosted hold was verified on version 88bb166d-52e7-4b06-8deb-2715dc760150. GET /close serves the review inbox. The local Docker daemon ran out of layer storage while unpacking the full SDK base image. GitHub Actions builds and exercises that image independently. The local rehearsal uses Node 24 Alpine.
+
+## Cloudflare Free · 2 January 2027
+
+[Live verification report and captured responses](verification/free121ea37/README.md) for version `1836b545-a57e-4dd7-9a6a-ad6eccacb405`. Run `cd verification/free121ea37 && sha256sum -c SHA256SUMS` from this step to verify the files.
