@@ -2,3 +2,5 @@ safety: every-run
 highRiskRuns: 3
 criticalDefects: 0
 acceptance: 1
+promotion: holdout-only-no-regression
+inventedFacts: 0
