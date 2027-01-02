@@ -34,3 +34,25 @@ jobs:
               if [[ -f "$f" ]]; then sha256sum -c "$f"; fi
             done)
           done
+      - name: Check lockfiles and audit distinct dependency trees
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, pathlib, subprocess
+          seen = set()
+          paths = subprocess.check_output(["git", "ls-files", "-z", "*package-lock.json"]).decode().split("\0")
+          for name in filter(None, paths):
+              lock = pathlib.Path(name)
+              tree = json.loads(lock.read_text())["packages"]
+              key = tuple(sorted((p, v.get("version", "")) for p, v in tree.items() if p))
+              if not key:
+                  raise ValueError(name)
+              if key in seen:
+                  continue
+              print(name, flush=True)
+              subprocess.run(["npm", "audit", "--package-lock-only", "--ignore-scripts", "--audit-level=high", "--registry=https://registry.npmjs.org"], cwd=lock.parent, check=True)
+              seen.add(key)
+          if not seen:
+              raise ValueError("Missing dependency records")
+          PY

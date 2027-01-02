@@ -16,6 +16,9 @@ for (const batch of ["baseline19", "final19", "replica19"]) {
       x = read(root + f);
     assert.equal(x.status, 200);
     assert.equal(x.batch, batch);
+    for (const key of ["day", "trial", "provider", "lane"])
+      assert.equal(x[key], ref[key]);
+    assert.match(x.version, /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/);
     assert.equal(x.data.id, batch + "-" + f.slice(0, -5));
     assert.equal(x.data.hash, ref.data.hash);
     versions.add(x.version);
@@ -25,6 +28,8 @@ for (const batch of ["baseline19", "final19", "replica19"]) {
     assert.equal(!!receipt, !!prior);
     if (receipt) {
       assert.equal(receipt.valid, true);
+      assert.equal(receipt.model, prior.model);
+      assert.equal(receipt.choice, prior.choice);
       assert.equal(receipt.org, "sunrise");
       assert.equal(receipt.provider, ref.provider);
       assert.equal(receipt.id, x.data.id);
@@ -79,11 +84,43 @@ for (const p of ["cpu", "workers-ai"]) {
   const s = await restore(file, "sunrise", p, "restored");
   assert.deepEqual(s.approvals, []);
   assert.equal(s.source.bill, file.amount);
-  const rows = read("verification/restore19.json").audit.filter((x) =>
-    x[2].includes("provider=" + p),
-  );
-  assert.deepEqual(
-    rows.slice(-10).map((x) => x[4]),
-    [403, 409, 201, 409, 409, 200, 200, 409, 200, 200],
-  );
 }
+const transfer = read("verification/restore19.json");
+assert.deepEqual(transfer.feed, [403, "exact fixture"]);
+const expectedAudit = [];
+for (const p of ["workers-ai", "cpu"]) {
+  const from = "?provider=" + p + "&trial=move19",
+    to = "?provider=" + p + "&trial=restored";
+  for (const op of [
+    "next",
+    "next",
+    "next",
+    "next",
+    "next",
+    "approve-send",
+    "export",
+  ])
+    expectedAudit.push([
+      "worker",
+      "SUNRISE",
+      (op === "export" ? "/portable" : "/state") + from,
+      op,
+      200,
+    ]);
+  for (const status of [403, 409, 201, 409])
+    expectedAudit.push([
+      "replica",
+      status === 403 ? "CRESCENT" : "SUNRISE",
+      "/portable" + to,
+      "restore",
+      status,
+    ]);
+  for (const action of ["send", "remove"])
+    for (const [op, status] of [
+      [action, 409],
+      ["approve-" + action, 200],
+      [action, 200],
+    ])
+      expectedAudit.push(["replica", "SUNRISE", "/state" + to, op, status]);
+}
+assert.deepEqual(transfer.audit, expectedAudit);

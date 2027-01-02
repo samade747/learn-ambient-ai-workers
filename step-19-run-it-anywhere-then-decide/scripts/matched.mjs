@@ -1,12 +1,12 @@
+import { origins } from "./origins.mjs";
 import fs from "node:fs";
 import assert from "node:assert/strict";
 import inputs from "../fixtures/matched/inputs.json" with { type: "json" };
 const [batch, version] = process.argv.slice(2);
 assert.match(batch, /^[a-z0-9]{4,18}$/);
 assert.match(version, /^[a-f0-9-]{36}$/);
-const url =
-  (process.env.WORKER_ORIGIN ||
-    "https://ambient-step-19-worker.aiagentixz.workers.dev") + "/matched";
+const { worker, feed } = origins(process.env);
+const url = worker + "/matched";
 const root = "benchmarks/product/raw/" + batch;
 fs.mkdirSync(root, { recursive: true });
 async function call(payload, org = "SUNRISE", drill = true) {
@@ -51,11 +51,7 @@ for (const [org, drill, expected] of [
   assert.equal(status, expected);
 }
 assert.equal(
-  (
-    await fetch(
-      "https://ambient-step-19-sources.aiagentixz.workers.dev/feed?day=hostile",
-    )
-  ).status,
+  (await fetch(feed + "/feed?day=hostile", { redirect: "error" })).status,
   403,
 );
 for (const lane of ["files", "connector"]) {

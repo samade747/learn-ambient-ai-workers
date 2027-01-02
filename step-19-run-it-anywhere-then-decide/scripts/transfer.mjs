@@ -1,3 +1,4 @@
+import { transferOrigins } from "./origins.mjs";
 import fs from "node:fs";
 import { parseEnv } from "node:util";
 import assert from "node:assert/strict";
@@ -5,12 +6,11 @@ import inputs from "../fixtures/matched/inputs.json" with { type: "json" };
 const [source, target] = process.argv
   .slice(2)
   .map((p) => parseEnv(fs.readFileSync(p, "utf8")));
-const base = "https://ambient-step-19-",
-  suffix = ".aiagentixz.workers.dev";
+const endpoints = transferOrigins(source, target);
 const audit = [];
 async function call(env, path, body, status, org = "SUNRISE") {
   const host = env === source ? "worker" : "replica";
-  const r = await fetch(base + host + suffix + path, {
+  const r = await fetch(endpoints[host] + path, {
     method: "POST",
     redirect: "error",
     headers: {
@@ -26,7 +26,7 @@ async function call(env, path, body, status, org = "SUNRISE") {
   return r.json();
 }
 const feed = (key) =>
-  fetch(base + "sources" + suffix + "/feed?day=hostile", {
+  fetch(endpoints.feed + "/feed?day=hostile", {
     redirect: "error",
     headers: { "x-source": key },
   });
@@ -38,9 +38,7 @@ for (const provider of ["workers-ai", "cpu"]) {
   const state = async (env) =>
     (
       await fetch(
-        base +
-          (env === source ? "worker" : "replica") +
-          suffix +
+        endpoints[env === source ? "worker" : "replica"] +
           "/state" +
           (env === source ? from : to),
         {
