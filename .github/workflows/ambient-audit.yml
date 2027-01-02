@@ -1,0 +1,36 @@
+name: Steps 00–19 repository checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Check the two bootcamp tools
+        run: |
+          python3 skills/work-checker/scripts/check.py selftest
+          python3 skills/practice-questions/scripts/practice.py selftest
+      - name: Verify the step folders and frozen fixtures
+        shell: bash
+        run: |
+          set -euo pipefail
+          for n in {00..19}; do
+            dirs=(step-"$n"-*/)
+            test "${#dirs[@]}" -eq 1
+            test -s "${dirs[0]}README.md"
+            test -s "${dirs[0]}NOTES.md"
+            (cd "${dirs[0]}" && for f in *.sha256 benchmarks/product/inputs.sha256; do
+              if [[ -f "$f" ]]; then sha256sum -c "$f"; fi
+            done)
+          done
