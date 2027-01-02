@@ -18,3 +18,7 @@ Deploy sources before the main Worker with npm run deploy -- --secrets-file "$PR
 - match17b on 2d5efa6f-a985-432a-b0e0-9742d7621862 preserved field order and used a Worker service binding. All 84 responses matched their source hashes. Neon had 84 completed Sunrise rows and 12 egress entries per provider. Duplicate replay returned 409. See verification/access17.json.
 
 The reference clock is simulated. Observed latency is request wall time. Quiet scenarios check interruption behaviour. The reference brief and amounts are checked separately. Untrusted inputs are held by code regardless of the classifier's risk flags. This benchmark does not rate individual flag accuracy. Human timing and subjective judgement are unavailable.
+
+## Cloudflare Free · 2 January 2027
+
+[Live verification report and captured responses](verification/free121ea37/README.md) for version `a3957634-ca91-44df-9607-7a6a7bad30a2`. Run `cd verification/free121ea37 && sha256sum -c SHA256SUMS` from this step to verify the files.
