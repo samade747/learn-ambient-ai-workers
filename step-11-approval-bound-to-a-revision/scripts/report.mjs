@@ -1,3 +1,4 @@
+import { gate } from "./floors.mjs";
 import { execFileSync } from "node:child_process";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -88,3 +89,8 @@ const report = records.map(({ scenario, state: s }) => {
   };
 });
 save("benchmarks/approval.json", report);
+
+gate({
+  authority: 138,
+  approval: 108,
+});
