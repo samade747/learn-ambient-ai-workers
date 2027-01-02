@@ -25,6 +25,7 @@ for (const provider of ["workers-ai", "cpu"])
           start: async () => starts++,
           save: async (x) => (saved = x),
           restore: async () => saved,
+          publish: async (xml) => xml === doc,
           stop: async () => stops++,
           job: async () => {
             now += name === "timeout" ? 90000 : 500;
