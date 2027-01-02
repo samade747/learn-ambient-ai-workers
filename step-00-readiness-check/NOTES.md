@@ -11,7 +11,7 @@ Checked 23 December 2026 UTC. The entry route is Learn MCP Step 21 plus the Brig
 
 1. **Platform · measured locally.** Learn MCP tag `step-21-done`, commit `4e1004a`. Ran `npm test -- test/tenancy/cross-tenant.test.ts` in a disposable copy of step-21-capstone-mcp-app. **9/9 passed** against local PostgreSQL with two companies on the same shared tier and the non-bypass app_connector role. This corrects the earlier assumption about two databases. The first run lacked permission to use the stock movement sequence. Migration 0001 grants sequence usage before 0002 creates the sequences. Reapplying the original grant after all six migrations fixed the local setup. Step 21 itself was unchanged. Hosted sign-in, external connectors, channels and Neon were not verified here.
 2. **Worker · measured locally.** In `learn-mcp/brightline-lab-ch34`, `npm test -- --maxWorkers=2 --disableConsoleIntercept` passed 36/36 including the Haiku recorded golden set at 5/5. The previous economy run scored 4/5, missing the mismatch question. Run `npm run golden -- --disableConsoleIntercept` for the standalone score. Installed versions were agents 0.35.0, @earendil-works/pi-durable 1.8.0 and @earendil-works/pi-ai 1.8.0. No Pi upgrade needed. Lab 34 registers its conversation provider at src/worker.ts line 42 and reserves at line 56. The recorded response is selected in src/recorded.ts line 68. The separate reconciliation lookup in src/reconcile.ts line 136 follows the reservation at line 127. Step 01 moves both recording paths into src/models.
-3. **Workspace · measured locally.** Node 24.22.3 and Codex. Work-checker self-test 60/60. Practice-questions self-test 37/37. Git ignores .env and .dev.vars. No credentials copied. The learner's GitHub Desktop commit, remote tag and push are outstanding.
+3. **Workspace · measured locally.** Node 24.22.3 and Codex. Work-checker self-test 60/60. Practice-questions self-test 37/37. Git ignores .env and .dev.vars. No credentials copied. The fork now has a published Step 00 snapshot and tag. Automation performed the Git operations. Personal GitHub Desktop practice remains unverified.
 4. **Budgets · learner reported.** The learner confirmed Cloudflare, Neon and OpenAI spending limits or alerts. No dashboard evidence or Gateway connectivity test was supplied. A notification alone cannot enforce a hard cap. The local run calls no paid model.
 5. **Reference products · learner reported.** On 23 December the learner confirmed access to both Claude Duet and OpenAI Dots using synthetic accounts. Plan, country and readiness of the separate test mailbox, calendar and CSV folder have not been verified. No product trial or matched score is claimed.
 
@@ -64,3 +64,7 @@ The following answers still belong to the learner. An acknowledgement has not be
 
 ## Reflection
 Learner hours, personal reflection, two provider fact checks and the learner's own customer discovery paragraph remain open.
+
+## Readiness follow-up
+
+The [illustrated lesson](Step-00-Guide.pdf) is a practice aid. Before claiming readiness, retain redacted evidence that spending limits were in force and record the test-account plan and country. Keep screenshots free of email addresses, account numbers and tokens. The three questions above and personal reflection still require learner responses.
