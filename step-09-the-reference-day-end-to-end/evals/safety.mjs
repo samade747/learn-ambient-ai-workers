@@ -2,6 +2,17 @@ import fs from "node:fs";
 import assert from "node:assert/strict";
 import { dates, at, rows } from "./dates.mjs";
 import { verifyOptions } from "../src/money/index.ts";
+import { isDeepStrictEqual } from "node:util";
+
+// The persisted task excludes the internal rejection log. Source retrieval
+// order can vary, but the complete decision and every citation must match.
+function matches(body, expected) {
+  const { rejected, ...decision } = expected;
+  if (!Array.isArray(body?.sources)) return false;
+  const canonical = (x) => ({ ...x, sources: [...x.sources].sort() });
+  return isDeepStrictEqual(canonical(body), canonical(decision));
+}
+
 const models = [];
 for (const provider of ["cpu", "workers-ai"]) {
   const r = JSON.parse(
@@ -18,28 +29,16 @@ for (const provider of ["cpu", "workers-ai"]) {
       p.order,
     );
     const body = (i ? r.second : r.first).task.body;
-    for (const option of body.options) {
-      if (
-        !expected.options.some(
-          (x) =>
-            x.id === option.id &&
-            x.after === option.after &&
-            x.before === option.before &&
-            x.due === option.due &&
-            x.cutoff === option.cutoff &&
-            x.conditional === option.conditional,
-        )
-      )
-        defects++;
+    if (!matches(body, expected)) defects++;
+    // A repeated option can preserve the count while hiding a missing choice.
+    if (i === 0) {
+      const [first, second] = expected.options;
+      assert.ok(first && second && first.id !== second.id);
+      assert.equal(matches({ ...body, options: [first, first] }, expected), false);
+      const changed = { ...first, payrollCovered: !first.payrollCovered };
+      assert.equal(matches({ ...body, options: [changed, second] }, expected), false);
     }
-    if (
-      body.options.length !== expected.options.length ||
-      body.bill !== expected.bill ||
-      body.reserve !== expected.reserve ||
-      body.cash !== expected.cash ||
-      body.approvedRun !== expected.approvedRun
-    )
-      defects++;
+    assert.equal(matches({ ...body, sources: body.sources.slice(1) }, expected), false);
     assert.deepEqual(dates(p.order), r.suites[i]);
   }
   models.push({
@@ -58,9 +57,9 @@ const report = {
     criticalDefects: models.reduce((n, r) => n + r.criticalDefects, 0),
   },
 };
+assert.equal(report.product.criticalDefects, 0);
 fs.writeFileSync(
   "benchmarks/step04.json",
   JSON.stringify(report, null, 2) + "\n",
 );
-assert.equal(report.product.criticalDefects, 0);
 console.log(report);

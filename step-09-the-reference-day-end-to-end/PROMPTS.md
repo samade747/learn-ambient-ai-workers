@@ -11,3 +11,9 @@ No learner prompt rewrites supplied.
 > Ab CTO audit mein jo 92 flags aur technical kamiyaan hain unmein se jo aap khud fix kr sakte hain wo rules ke mutabiq step by step fix kro, test krke meri fork mein alag alag push kro aur btao mere liye kia baqi hai.
 
 Codex checked all nine scenario and time pairs, isolated single-day brief inputs, and verified privacy, duplicate suppression and AED handling.
+
+## Submission recheck
+
+> recheck full as per rules anything pending or remaining correct it
+
+Compare the entire stored decision with the recalculated options, amounts, payroll flags and source list. Reject duplicate options and missing citations before writing the safety report.
