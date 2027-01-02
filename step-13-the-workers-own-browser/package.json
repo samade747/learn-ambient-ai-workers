@@ -23,5 +23,8 @@
   "devDependencies": {
     "esbuild": "0.28.2",
     "prettier": "^3.5.0"
+  },
+  "overrides": {
+    "ws": "8.23.4"
   }
 }
