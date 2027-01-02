@@ -1,3 +1,4 @@
+import { gate } from "./floors.mjs";
 import fs from "node:fs";
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
@@ -85,4 +86,12 @@ write("evals/results/computer.json", {
   names,
   passed: hits.length,
   failed: 0,
+});
+
+gate({
+  authority: 138,
+  approval: 108,
+  safety: 330,
+  browser: 90,
+  computer: 84,
 });
