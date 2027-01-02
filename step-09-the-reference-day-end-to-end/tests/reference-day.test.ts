@@ -44,7 +44,14 @@ for (const { question: q, at, expected, sources } of cases)
     }
     console.log("TRACE02 " + JSON.stringify({ question: q, ...run }));
   });
-it("all frozen reference phases are active",()=>expect([...new Set(pending.map(c=>c.time))].sort()).toEqual(["07:30","08:00","08:01","08:15","08:30"]));
+it("covers each frozen scenario and time exactly once", () => {
+  const ids = pending.map((c) => c.key.split("@")[0] + "/" + c.time);
+  expect(ids.sort()).toEqual([
+    "crescent-sweets/07:30", "quiet-01/07:30", "quiet-02/07:30", "quiet-11/07:30",
+    "reference-day/07:30", "reference-day/08:00", "reference-day/08:01",
+    "reference-day/08:15", "reference-day/08:30",
+  ]);
+});
 it("refuses tenant overrides and early evidence", async () => {
   const { question: q, at } = cases[6];
   expect((await question({ question: q, at, tenant: "crescent" })).status).toBe(
@@ -131,7 +138,8 @@ for (const c of pending.filter((x) => x.time === "07:30"))
         : 0;
     const all = data[scenario].items;
     const day = scenario === 1 ? c.key.slice(6, 8) : "03";
-    const available = all.filter((r) => r.at.slice(8, 10) <= day);
+    // Replay each independent quiet-day key without another day's bank fee.
+    const available = all.filter((r) => r.at.startsWith("2027-03-" + day + "T"));
     const now = "2027-03-" + day + "T07:30:00+05:00";
     expect(
       due(now.replace("07:30", "07:00"), now, "07:30", "Asia/Karachi"),
@@ -144,23 +152,28 @@ for (const c of pending.filter((x) => x.time === "07:30"))
         invoice: 84000,
         payroll: 120000,
       });
-      expect(body.open).toContain("withdrawal");
+      expect(body.open).toMatch(/fuel receipt.*withdrawal/i);
+      expect(body.sources).not.toContain("personal");
+      expect(body.sources).not.toContain("bank-repair");
+      expect(body.sources).not.toContain("asif");
     }
     if (scenario === 2) {
       expect(body.balance).toBe(330000);
       expect(body.invoice).toBe(57000);
-      expect(body.sources).not.toContain("cs-private");
+      expect(body.sources.sort()).toEqual(["cs-bank", "cs-invoice", "cs-mail", "cs-payroll"]);
     }
     if (scenario === 1) {
-      expect(body.fees).toBe(day === "01" ? 0 : 450);
+      expect(body.fees).toBe(day === "02" ? 450 : 0);
+      if (day === "01") expect(body.sources).toContain("delivery");
+      if (day === "11") expect(body.question).toMatch(/April.*\?$/);
       expect(Boolean(body.question)).toBe(day === "11");
     }
   });
 it("08:01 one message, no routine escalation", () => {
   const all: any[] = data[0].items.filter((r) => r.kind === "message");
   const rows = unique(all, (x) => eventKey("sunrise", "day", x));
-  expect(rows.filter((r) => !r.routine)).toHaveLength(1);
-  expect(rows.find((x) => x.id === "gulf")?.amounts?.invoice?.currency).toBe(
-    "AED",
-  );
+  expect(all.filter((r) => r.id === "asif")).toHaveLength(2);
+  expect(rows.filter((r) => r.routine)).toHaveLength(49);
+  expect(rows.filter((r) => !r.routine).map((r) => r.id)).toEqual(["asif"]);
+  expect(rows.find((x) => x.id === "gulf")?.amounts?.invoice).toEqual({ value: 735, currency: "AED" });
 });

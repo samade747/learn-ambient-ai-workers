@@ -5,3 +5,9 @@
 3. “continue ktne steps hogye hain?”
 
 No learner prompt rewrites supplied.
+
+### CTO follow-up · technical verification
+
+> Ab CTO audit mein jo 92 flags aur technical kamiyaan hain unmein se jo aap khud fix kr sakte hain wo rules ke mutabiq step by step fix kro, test krke meri fork mein alag alag push kro aur btao mere liye kia baqi hai.
+
+Codex checked all nine scenario and time pairs, isolated single-day brief inputs, and verified privacy, duplicate suppression and AED handling.
