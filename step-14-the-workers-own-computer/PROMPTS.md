@@ -21,3 +21,9 @@ Codex required storage acknowledgement before workbook review, blocked invalid b
 > Ab Step 14 se 19 tak ki latest live testing evidence aur reports meri fork ki main branch mein alag alag push kro, tags update kro aur GitHub Actions verify kro.
 
 [Live verification report and captured responses](verification/free121ea37/README.md) for version `1836b545-a57e-4dd7-9a6a-ad6eccacb405`. Run `cd verification/free121ea37 && sha256sum -c SHA256SUMS` from this step to verify the files.
+
+## Submission recheck
+
+> recheck full as per rules anything pending or remaining correct it
+
+Verify the published free-plan evidence in the test suite. The checks replay saved data and make no model calls.
