@@ -1,3 +1,9 @@
-# Provision both sandbox Workers with matching, distinct local test credentials.
-SUNRISE_KEY=
+# Copy to .dev.vars only for local synthetic checks. Fill privately.
+# Use distinct random test keys per tenant and role. Never commit a populated file.
+# Cloudflare bindings are configured separately in cloudflare.config.ts.
+APPROVAL_SECRET=
+BASE_URL=
 CRESCENT_KEY=
+DATABASE_URL=
+SUNRISE_KEY=
+WEBHOOK_SECRET=
