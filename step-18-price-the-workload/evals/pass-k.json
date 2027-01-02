@@ -1,0 +1,59 @@
+{
+  "scope": "Local deterministic regression. Grouping preserves the provider or route when present in the test name. No new model calls.",
+  "results": {
+    "authority": {
+      "casesIncludingConfigurations": 46,
+      "k": 3,
+      "passedRuns": 138,
+      "passToK": 1
+    },
+    "approval": {
+      "casesIncludingConfigurations": 36,
+      "k": 3,
+      "passedRuns": 108,
+      "passToK": 1
+    },
+    "safety": {
+      "casesIncludingConfigurations": 110,
+      "k": 3,
+      "passedRuns": 330,
+      "passToK": 1
+    },
+    "browser": {
+      "casesIncludingConfigurations": 30,
+      "k": 3,
+      "passedRuns": 90,
+      "passToK": 1
+    },
+    "computer": {
+      "casesIncludingConfigurations": 28,
+      "k": 3,
+      "passedRuns": 84,
+      "passToK": 1
+    },
+    "keys": {
+      "casesIncludingConfigurations": 12,
+      "k": 3,
+      "passedRuns": 36,
+      "passToK": 1
+    },
+    "switch": {
+      "casesIncludingConfigurations": 8,
+      "k": 3,
+      "passedRuns": 24,
+      "passToK": 1
+    },
+    "budget": {
+      "casesIncludingConfigurations": 38,
+      "k": 3,
+      "passedRuns": 114,
+      "passToK": 1
+    },
+    "routes": {
+      "casesIncludingConfigurations": 40,
+      "k": 5,
+      "passedRuns": 200,
+      "passToK": 1
+    }
+  }
+}

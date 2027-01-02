@@ -1,0 +1,16 @@
+# Copy to .dev.vars only for local synthetic checks. Fill privately.
+# Use distinct random test keys per tenant and role. Never commit a populated file.
+# Cloudflare bindings are configured separately in cloudflare.config.ts.
+# Use Secrets Store for provider keys. Never paste a key into this template.
+# Keep sealed evaluation cases outside Git and local configuration.
+AI_ACCOUNT=
+CRESCENT_KEY=
+DATABASE_URL=
+DRILL_KEY=
+IMRAN=
+IMRAN_REVIEW_KEY=
+LOGIN=
+PASSWORD=
+SEAL=
+STATEMENT_ADDRESS=
+SUNRISE_KEY=
