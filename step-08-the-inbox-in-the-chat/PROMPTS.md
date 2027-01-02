@@ -10,3 +10,9 @@ No learner rewrite supplied.
 3. “Step 08 ki jo kamiyaan audit mein mili hain wo sab fix kro, screenshots baad mein add kr lenge. Cloudflare par deploy krke live test kro, meri fork ki main branch mein merge kro aur tag bhi update kro.”
 
 No rewritten learner prompts were supplied.
+
+## Submission recheck
+
+> recheck full as per rules anything pending or remaining correct it
+
+Compare the entire stored decision with the recalculated options, amounts, payroll flags and source list. Reject duplicate options and missing citations before writing the safety report.
