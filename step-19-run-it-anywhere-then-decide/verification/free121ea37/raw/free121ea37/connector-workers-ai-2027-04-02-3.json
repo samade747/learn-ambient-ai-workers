@@ -1,0 +1,21 @@
+{
+  "lane": "connector",
+  "provider": "workers-ai",
+  "day": "2027-04-02",
+  "trial": 3,
+  "batch": "free121ea37",
+  "status": 200,
+  "elapsedMs": 112,
+  "at": "2027-01-02T12:31:57.696Z",
+  "version": "db96ee70-7140-4b5b-9a3f-61fb30255580",
+  "data": {
+    "id": "free121ea37-connector-workers-ai-2027-04-02-3",
+    "hash": "2c01ebc22a95a5b007056d56cbf3d89fb9ab1de9c5ebd673c3262236d3dc0e11",
+    "output": {
+      "alerts": [],
+      "actions": [],
+      "messages": 0,
+      "files": 1
+    }
+  }
+}

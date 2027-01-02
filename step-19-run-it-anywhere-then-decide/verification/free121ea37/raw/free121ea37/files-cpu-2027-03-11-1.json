@@ -1,0 +1,22 @@
+{
+  "lane": "files",
+  "provider": "cpu",
+  "day": "2027-03-11",
+  "trial": 1,
+  "batch": "free121ea37",
+  "status": 200,
+  "elapsedMs": 108,
+  "at": "2027-01-02T12:31:11.762Z",
+  "version": "db96ee70-7140-4b5b-9a3f-61fb30255580",
+  "data": {
+    "id": "free121ea37-files-cpu-2027-03-11-1",
+    "hash": "5c4c7c08023aa3bb898db8d140b57a28baa163c2a062b6037e90b35e978a5df3",
+    "output": {
+      "alerts": [],
+      "actions": [],
+      "messages": 0,
+      "files": 1,
+      "question": "Review April pricing question. No agreement."
+    }
+  }
+}

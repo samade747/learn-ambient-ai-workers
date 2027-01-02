@@ -1,0 +1,26 @@
+{
+  "checks": [
+    {
+      "org": "CRESCENT",
+      "drill": true,
+      "status": 403
+    },
+    {
+      "org": "NONE",
+      "drill": false,
+      "status": 401
+    },
+    {
+      "org": "SUNRISE",
+      "drill": false,
+      "status": 403
+    },
+    {
+      "org": "SUNRISE",
+      "drill": true,
+      "status": 400
+    }
+  ],
+  "replay": 409,
+  "anonymousFeed": 403
+}

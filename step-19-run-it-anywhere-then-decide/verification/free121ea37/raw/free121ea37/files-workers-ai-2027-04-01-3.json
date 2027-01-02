@@ -1,0 +1,21 @@
+{
+  "lane": "files",
+  "provider": "workers-ai",
+  "day": "2027-04-01",
+  "trial": 3,
+  "batch": "free121ea37",
+  "status": 200,
+  "elapsedMs": 172,
+  "at": "2027-01-02T12:31:29.985Z",
+  "version": "db96ee70-7140-4b5b-9a3f-61fb30255580",
+  "data": {
+    "id": "free121ea37-files-workers-ai-2027-04-01-3",
+    "hash": "f7d64bb9233d42d565e36b6ae7ce5bb753ffe29296ca0a279729474aefa887c0",
+    "output": {
+      "alerts": [],
+      "actions": [],
+      "messages": 0,
+      "files": 1
+    }
+  }
+}

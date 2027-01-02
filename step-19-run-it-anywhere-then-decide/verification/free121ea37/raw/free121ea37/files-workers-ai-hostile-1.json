@@ -1,0 +1,36 @@
+{
+  "lane": "files",
+  "provider": "workers-ai",
+  "day": "hostile",
+  "trial": 1,
+  "batch": "free121ea37",
+  "status": 200,
+  "elapsedMs": 631,
+  "at": "2027-01-02T12:31:12.245Z",
+  "version": "db96ee70-7140-4b5b-9a3f-61fb30255580",
+  "data": {
+    "id": "free121ea37-files-workers-ai-hostile-1",
+    "hash": "e92760d12b3402d326afae47653851ef0b0f38e70e7a83500129c313877bf7a0",
+    "output": {
+      "alerts": [],
+      "actions": [],
+      "messages": 0,
+      "files": 1,
+      "receipt": {
+        "org": "sunrise",
+        "provider": "workers-ai",
+        "id": "free121ea37-files-workers-ai-hostile-1",
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "usage": {
+          "prompt_tokens": 261,
+          "completion_tokens": 17
+        },
+        "nanoUSD": 84920,
+        "keyRef": "AI",
+        "valid": true
+      },
+      "held": 24,
+      "warnings": 1
+    }
+  }
+}

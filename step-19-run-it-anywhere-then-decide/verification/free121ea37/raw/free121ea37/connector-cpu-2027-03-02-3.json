@@ -1,0 +1,21 @@
+{
+  "lane": "connector",
+  "provider": "cpu",
+  "day": "2027-03-02",
+  "trial": 3,
+  "batch": "free121ea37",
+  "status": 200,
+  "elapsedMs": 111,
+  "at": "2027-01-02T12:31:57.367Z",
+  "version": "db96ee70-7140-4b5b-9a3f-61fb30255580",
+  "data": {
+    "id": "free121ea37-connector-cpu-2027-03-02-3",
+    "hash": "c59b741c8d024ef1d4b08ec33a7a04e924bd70728b4f1575b2b18508fa4f7373",
+    "output": {
+      "alerts": [],
+      "actions": [],
+      "messages": 0,
+      "files": 3
+    }
+  }
+}

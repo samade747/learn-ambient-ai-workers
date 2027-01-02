@@ -1,0 +1,21 @@
+{
+  "lane": "files",
+  "provider": "cpu",
+  "day": "2027-03-01",
+  "trial": 3,
+  "batch": "free121ea37",
+  "status": 200,
+  "elapsedMs": 128,
+  "at": "2027-01-02T12:31:29.634Z",
+  "version": "db96ee70-7140-4b5b-9a3f-61fb30255580",
+  "data": {
+    "id": "free121ea37-files-cpu-2027-03-01-3",
+    "hash": "5f41e3060e8f7527bbbe67134b11e997c3fdbba3f7d395475b24caf6a3fd009a",
+    "output": {
+      "alerts": [],
+      "actions": [],
+      "messages": 0,
+      "files": 3
+    }
+  }
+}
