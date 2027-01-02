@@ -20,3 +20,9 @@ The benchmark checks now validate corrected batch size, receipt counts and cost 
 > Ab Step 14 se 19 tak ki latest live testing evidence aur reports meri fork ki main branch mein alag alag push kro, tags update kro aur GitHub Actions verify kro.
 
 [Live verification report and captured responses](verification/free121ea37/README.md) for version `a3957634-ca91-44df-9607-7a6a7bad30a2`. Run `cd verification/free121ea37 && sha256sum -c SHA256SUMS` from this step to verify the files.
+
+## Submission recheck
+
+> recheck full as per rules anything pending or remaining correct it
+
+Verify the published free-plan evidence in the test suite. The checks replay saved data and make no model calls.
