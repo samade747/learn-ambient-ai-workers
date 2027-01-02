@@ -1,3 +1,4 @@
+import { gate } from "./floors.mjs";
 import fs from "node:fs";
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
@@ -104,3 +105,14 @@ for (const [suite, total] of [
     failed: 0,
   });
 }
+
+gate({
+  authority: 138,
+  approval: 108,
+  safety: 330,
+  browser: 90,
+  computer: 84,
+  keys: 36,
+  switch: 24,
+  budget: 18,
+});
