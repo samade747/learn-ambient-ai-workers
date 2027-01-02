@@ -1,0 +1,11 @@
+{
+  "scope": "Local deterministic regression. Grouping preserves the provider or route when present in the test name. No new model calls.",
+  "results": {
+    "identity": {
+      "casesIncludingConfigurations": 28,
+      "k": 3,
+      "passedRuns": 84,
+      "passToK": 1
+    }
+  }
+}
