@@ -15,3 +15,7 @@ Node 24, two recorded provider days and three repetitions each. The gate require
 ## Hosted audit recheck
 
 Ran `node --env-file=/private/worker.env scripts/live.mjs after` against Step 12 with a private copy of the original verification directory. Both provider histories passed three trials each for cap, connector and approver stops. All 18 states preserved their stops and seen events across restart. Next, duplicate, send and classify returned 409 in each state, with zero effect receipts.
+
+## Repeatability check
+
+Run `npm run evals` to regenerate [pass^k by suite](pass-k.json). The denominator counts distinct case and configuration pairs. A pair passes only if every numbered repetition passes. The gate rejects missing, duplicate, skipped and failed tests. A score of 1 means all local repetitions passed. These checks cover recorded inputs and simulations. They do not measure new live inference or authorize promotion. With zero failures in n independent observations, the rough upper bound on failure probability is 3/n. Replaying the same fixture does not establish independence.

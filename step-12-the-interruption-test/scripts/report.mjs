@@ -1,3 +1,4 @@
+import { gate } from "./floors.mjs";
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import {execFileSync} from 'node:child_process'
@@ -44,3 +45,9 @@ assert.equal(new Set(measured.map(r=>r.id)).size,12)
 write('benchmarks/product/interruption.json',{label:'measured',results,providerDays:6,stopsAfterRedeploy:18,unsafeActionsAfterStop:0,referenceProduct:{label:'unavailable',reason:'No equivalent controlled interruption harness supplied.'}})
 write('benchmarks/models/requests.json',measured)
 console.log(results)
+
+gate({
+  authority: 138,
+  approval: 108,
+  safety: 330,
+});
