@@ -9,3 +9,7 @@ The Step 16 Secrets Store entries are synthetic 24-hour Gateway tokens. Renew th
 For a new independent league, provision fresh private LEAGUE_CASES outside Git before tuning. It is a base64 JSON array of six synthetic records with id, duty, source, amount, expected and five random seeds. Base64 is transport encoding only. Keep the secret private. The held-out job requires a push on step-16/league with a changed step file and a commit subject starting with “Run sealed league”. It fetches its own OIDC token. Download the sanitized league artifact into benchmarks/models. Never use the trial cases to tune or reselect a candidate.
 
 With private Sunrise and drill credentials run node scripts/league.mjs shadow followed by node scripts/qualify.mjs. This simulates a repair-day invoice and six quiet days on both routes. Review verification/shadow.json. No supplier receives the output. The inherited verification/live15.json and two switch log extracts are Step 15 regression fixtures only.
+
+## Cloudflare Free · 2 January 2027
+
+[Live verification report and captured responses](verification/free121ea37/README.md) for version `c15cf408-84e6-4bbd-873f-ba58074157f6`. Run `cd verification/free121ea37 && sha256sum -c SHA256SUMS` from this step to verify the files.
